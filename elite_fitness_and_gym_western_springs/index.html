@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Elite Fitness And Gym — Private Strength Gym &amp; Personal Training in Western Springs, IL</title>
+  <meta name="description" content="Elite Fitness And Gym in Western Springs, IL offers a private strength and conditioning facility with indoor turf, Nautilus and Precor strength equipment, Jacob&#x27;s Ladder, boxing bags, and 1-on-1 personal training.">
+  <meta property="og:title" content="Elite Fitness And Gym — Western Springs, IL">
+  <meta property="og:description" content="Elite Fitness And Gym in Western Springs, IL offers a private strength and conditioning facility with indoor turf, Nautilus and Precor strength equipment, Jacob&#x27;s Ladder, boxing bags, and 1-on-1 personal training.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "ExerciseGym", "name": "Elite Fitness And Gym", "url": "https://www.elitefitnessandgym.com/", "telephone": "(708) 246-4521", "email": "FITNESSTRAINING@COMCAST.NET", "description": "Elite Fitness And Gym in Western Springs, IL offers a private strength and conditioning facility with indoor turf, Nautilus and Precor strength equipment, Jacob's Ladder, boxing bags, and 1-on-1 personal training.", "address": {"@type": "PostalAddress", "streetAddress": "Western Springs, IL \u2022 Turf, Strength & Personal Training", "addressLocality": "Western Springs", "addressRegion": "IL", "addressCountry": "US"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I tour the gym before signing up?", "acceptedAnswer": {"@type": "Answer", "text": "Yes! Use the 10-second form above or call (708) 246-4521 to schedule a quick walk-through in Western Springs."}}, {"@type": "Question", "name": "Do I need to be in shape before starting personal training?", "acceptedAnswer": {"@type": "Answer", "text": "Not at all \u2014 we build every program around your current fitness level, joint history, and goals."}}, {"@type": "Question", "name": "What equipment do you have on the floor?", "acceptedAnswer": {"@type": "Answer", "text": "Indoor conditioning turf, battle ropes, Nautilus & Precor strength machines, Jacob's Ladder, Concept2 rower, bands, and TITLE heavy bags."}}]}]</script>
+  <script src="../assets/three.min.js"></script>
+  <script src="../assets/gsap.min.js"></script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: #0b111d;
+      
+      color: #f1f5f9;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+      position: relative;
+    }
+    .ambient-spot {
+      position: fixed; inset: 0; pointer-events: none; z-index: 0;
+      background: radial-gradient(620px circle at var(--mx, 68%) var(--my, 32%), rgba(59,130,246,0.20), transparent 62%);
+    }
+    .shell { max-width: 1280px; margin: 0 auto; position: relative; z-index: 1; }
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center; gap: 18px;
+      padding: 18px 44px; border-bottom: 1px solid rgba(255,255,255,0.10);
+    }
+    .brand-wrap { display: flex; align-items: center; gap: 13px; text-decoration: none; color: #f1f5f9; }
+    .brand-name { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: -0.3px; }
+    .brand-sub { display: block; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 11px; text-transform: uppercase; letter-spacing: 1.1px; color: #94a3b8; margin-top: 1px; }
+    .nav-links { display: flex; align-items: center; gap: 22px; font-size: 13px; font-weight: 600; }
+    .nav-links a { color: #94a3b8; text-decoration: none; transition: color .2s; }
+    .nav-links a:hover { color: #84cc16; }
+    .btn-call {
+      background: #84cc16; color: #0b111d; text-decoration: none;
+      padding: 10px 20px; border-radius: 999px; font-weight: 800; font-size: 13px;
+      box-shadow: 0 8px 22px -6px rgba(132,204,22,0.30);
+      transition: transform .2s, box-shadow .2s;
+    }
+    .btn-call:hover { transform: translateY(-2px); }
+    .hero-stage { display:grid;grid-template-columns:1.06fr 0.94fr;gap:34px;align-items:center;min-height:640px;padding:20px 44px 26px; }
+    .buried-pill {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 13px; border-radius: 999px; max-width: 100%;
+      background: rgba(17, 25, 42, 0.92); border: 1px solid rgba(255,255,255,0.10);
+      color: #84cc16; font-size: 11px; font-weight: 800; letter-spacing: 0.55px;
+      text-transform: uppercase; margin-bottom: 12px;
+    }
+    .dict-line {
+      font-family: 'Space Grotesk', sans-serif; font-style: italic; font-size: 15.5px;
+      color: #84cc16; margin-bottom: 8px;
+    }
+    h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 50px;
+      line-height: 1.04; letter-spacing: -0.9px; margin-bottom: 13px;
+    }
+    h1 em, h1 span { color: #84cc16; font-style: italic; }
+    .lead-p { font-size: 14.8px; line-height: 1.58; color: #94a3b8; margin-bottom: 14px; max-width: 585px; }
+    .owner-quote {
+      border-left: 3px solid #84cc16; padding: 8px 13px; margin-bottom: 14px;
+      background: rgba(17, 25, 42, 0.92); border-radius: 0 10px 10px 0;
+      font-size: 13px; font-style: italic; color: #f1f5f9; line-height: 1.48;
+    }
+    .owner-quote footer { font-style: normal; font-weight: 700; font-size: 11px; color: #84cc16; margin-top: 3px; }
+    .owner-photo-wrap { width: 100%; height: 100%; position: relative; overflow: hidden; border-radius: 18px; }
+    .photo-cap {
+      position: absolute; bottom: 10px; left: 10px; right: 10px;
+      background: rgba(10, 14, 22, 0.82); backdrop-filter: blur(10px);
+      color: #f8fafc; padding: 6px 10px; border-radius: 8px;
+      font-size: 11px; font-weight: 600; text-align: center;
+    }
+    .ten-sec-box {
+      background: rgba(17, 25, 42, 0.92); border: 1px solid rgba(255,255,255,0.10);
+      border-top: 3px solid #84cc16; border-radius: 15px;
+      padding: 14px 16px; box-shadow: 0 16px 38px -18px rgba(0,0,0,0.25);
+    }
+    .ts-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 9px; flex-wrap: wrap; }
+    .ts-kicker { font-size: 11.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; color: #f1f5f9; }
+    .ts-badge { font-size: 11px; font-weight: 700; color: #84cc16; }
+    .ts-form { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 8px; }
+    .ts-form select, .ts-form input {
+      width: 100%; min-width: 0;
+      padding: 9px 11px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.10);
+      background: rgba(15,23,42,0.78);
+      color: #f1f5f9; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 12.5px;
+    }
+    .btn-sheen {
+      background: linear-gradient(135deg, #84cc16, #4d7c0f);
+      color: #0b111d; border: none; border-radius: 9px; padding: 10px 18px;
+      font-weight: 800; font-size: 13px; cursor: pointer; white-space: nowrap;
+      box-shadow: 0 10px 24px -8px rgba(132,204,22,0.30);
+      transition: transform .18s;
+    }
+    .btn-sheen:hover { transform: translateY(-2px); }
+    .pillar-strip {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid rgba(255,255,255,0.10); border-bottom: 1px solid rgba(255,255,255,0.10);
+      background: rgba(17, 25, 42, 0.92);
+    }
+    .pillar-cell {
+      padding: 18px 34px; border-right: 1px solid rgba(255,255,255,0.10);
+      display: flex; gap: 13px; align-items: flex-start;
+    }
+    .pillar-cell:last-child { border-right: none; }
+    .p-idx { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 18px; color: #84cc16; }
+    .pillar-cell strong { display: block; font-size: 14px; margin-bottom: 3px; }
+    .pillar-cell span { font-size: 12.5px; color: #94a3b8; line-height: 1.45; }
+
+    .below-fold { max-width: 1200px; margin: 0 auto; padding: 56px 44px 72px; position: relative; z-index: 1; }
+    .sec-head { margin-bottom: 26px; }
+    .sec-eyebrow { font-size: 11.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 1.2px; color: #84cc16; margin-bottom: 6px; }
+    .sec-title { font-family: 'Space Grotesk', sans-serif; font-size: 34px; letter-spacing: -0.6px; }
+    .origin-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 32px; margin-bottom: 54px; align-items: start; }
+    .origin-p { font-size: 15.5px; line-height: 1.72; color: #94a3b8; margin-bottom: 16px; }
+    .pol-box { background: rgba(17, 25, 42, 0.92); border: 1px solid rgba(255,255,255,0.10); border-radius: 18px; padding: 22px 24px; display: flex; flex-direction: column; gap: 14px; }
+    .pol-item { display: flex; gap: 11px; align-items: flex-start; }
+    .pol-dot { color: #84cc16; font-weight: 900; font-size: 15px; margin-top: 1px; }
+    .pol-item strong { display: block; font-size: 14px; margin-bottom: 2px; }
+    .pol-item p { font-size: 12.8px; color: #94a3b8; line-height: 1.5; }
+    .svc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 54px; }
+    .svc-card {
+      background: rgba(17, 25, 42, 0.92); border: 1px solid rgba(255,255,255,0.10); border-radius: 16px;
+      padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+      transition: transform .2s, border-color .2s;
+    }
+    .svc-card:hover { transform: translateY(-4px); border-color: #84cc16; }
+    .svc-card h3 { font-family: 'Space Grotesk', sans-serif; font-size: 20px; }
+    .svc-card p { font-size: 13.5px; color: #94a3b8; line-height: 1.55; }
+    .svc-card a { color: #84cc16; font-weight: 800; font-size: 13px; text-decoration: none; }
+    .faq-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 52px; }
+    .faq-d { background: rgba(17, 25, 42, 0.92); border: 1px solid rgba(255,255,255,0.10); border-radius: 12px; padding: 16px 18px; }
+    .faq-d summary { font-weight: 700; font-size: 14.5px; cursor: pointer; }
+    .faq-d p { margin-top: 10px; font-size: 13.5px; color: #94a3b8; line-height: 1.6; }
+    .site-foot {
+      border-top: 1px solid rgba(255,255,255,0.10); padding-top: 28px;
+      display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 24px; font-size: 13.5px; color: #94a3b8;
+    }
+    .site-foot strong { color: #f1f5f9; display: block; margin-bottom: 6px; font-size: 15px; }
+    .site-foot a { color: #84cc16; text-decoration: none; display: block; margin-top: 4px; font-weight: 600; }
+    #live-toast {
+      position: fixed; bottom: 26px; right: 26px; z-index: 999;
+      background: #0f172a; color: #f8fafc; border: 1px solid #84cc16;
+      padding: 14px 20px; border-radius: 12px; font-size: 13.5px; font-weight: 700;
+      box-shadow: 0 18px 40px rgba(0,0,0,0.45); display: none;
+    }
+    @media (max-width: 1024px) {
+      .hero-stage, .origin-grid, .svc-grid, .faq-wrap, .site-foot, .pillar-strip, .ts-form { grid-template-columns: 1fr !important; }
+      .topbar { padding: 14px 20px; flex-wrap: wrap; }
+      .hero-stage, .below-fold { padding-left: 20px !important; padding-right: 20px !important; }
+    }
+  </style>
+</head>
+<body>
+  
+    <svg width="0" height="0" style="position:absolute;pointer-events:none;" aria-hidden="true">
+      <defs>
+        <clipPath id="maskCloud" clipPathUnits="objectBoundingBox">
+          <path d="M0.22,0.92 C0.08,0.92 0.01,0.79 0.03,0.62 C0.05,0.48 0.13,0.39 0.21,0.36 C0.22,0.16 0.36,0.03 0.54,0.05 C0.68,0.06 0.78,0.17 0.81,0.30 C0.92,0.33 0.99,0.46 0.98,0.62 C0.97,0.80 0.86,0.92 0.71,0.92 Z"/>
+        </clipPath>
+        <clipPath id="maskPetal" clipPathUnits="objectBoundingBox">
+          <path d="M0.50,0.03 C0.80,0.07 0.97,0.33 0.94,0.65 C0.91,0.88 0.73,0.97 0.48,0.97 C0.21,0.97 0.04,0.81 0.04,0.54 C0.04,0.25 0.23,0.03 0.50,0.03 Z"/>
+        </clipPath>
+        <clipPath id="maskGem" clipPathUnits="objectBoundingBox">
+          <polygon points="0.18,0.03 0.82,0.03 0.98,0.22 0.98,0.78 0.82,0.97 0.18,0.97 0.02,0.78 0.02,0.22"/>
+        </clipPath>
+      </defs>
+    </svg>
+    
+  <div class="ambient-spot"></div>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand-wrap" href="#">
+        <svg width="38" height="38" viewBox="0 0 40 40" fill="none"><rect x="2" y="2" width="36" height="36" rx="10" fill="#1d4ed8" stroke="#84cc16" stroke-width="2"/><path d="M11 20h18M14 14v12M26 14v12" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round"/></svg>
+        <div>
+          <span class="brand-name">Elite Fitness And Gym</span>
+          <span class="brand-sub">Western Springs, IL • Strength Floor, Turf Lane &amp; Personal Training</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#story">The Facility</a>
+        <a href="#services">Training Programs</a>
+        <a href="#faq">Gym FAQs</a>
+      </nav>
+      <a class="btn-call" href="tel:+17082464521">Call Gym: (708) 246-4521</a>
+    </header>
+
+    <main class="hero-stage">
+      
+        <div class="story-col" style="min-width:0;display:flex;flex-direction:column;justify-content:center;">
+          <div class="buried-pill">✦ Western Springs Private Training Gym • Turf Conditioning, Free Weights &amp; Coaching</div>
+          <h1>Real Strength, Turf &amp; <em>Personal Coaching.</em></h1>
+          <p class="lead-p">Skip the crowded mega-gyms. Elite Fitness And Gym in Western Springs delivers a clean, serious training floor — indoor turf lane, Jacob&#x27;s Ladder, rowing, Nautilus &amp; Precor strength, heavy bags, and hands-on personal training built for real results.</p>
+          
+        <blockquote class="owner-quote">
+          “Serious equipment, dedicated indoor turf, and personalized coaching right in Western Springs — zero big-box crowds, zero waiting for a rack.”
+          <footer>— Elite Fitness And Gym • Western Springs, IL</footer>
+        </blockquote>
+        
+          
+    <div class="ten-sec-box" id="action-box">
+      <div class="ts-top">
+        <span class="ts-kicker">10-Second Free Gym Tour or Personal Training Intro</span>
+        <span class="ts-badge">No Crowds • Western Springs</span>
+      </div>
+      <form class="ts-form" onsubmit="window.__showToast(event, 'Tour request sent — Elite Fitness And Gym (708-246-4521) will call/text to set your time!')">
+        <select aria-label="Select Need"><option value="1-on-1 Personal Training Intro">1-on-1 Personal Training Intro</option><option value="Private Gym Membership Tour">Private Gym Membership Tour</option><option value="Athletic Turf &amp; Conditioning">Athletic Turf &amp; Conditioning</option><option value="Strength &amp; Weight-Loss Program">Strength &amp; Weight-Loss Program</option></select>
+        <input type="text" placeholder="Your Name" required />
+        <input type="tel" placeholder="Mobile Phone #" required />
+        <button type="submit" class="btn-sheen">Book Free Tour →</button>
+      </form>
+    </div>
+    
+        </div>
+        <div class="vitrine-panel" style="min-width:0;background:rgba(17, 25, 42, 0.92);border:1px solid rgba(255,255,255,0.10);border-radius:26px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;">
+          <div style="height:285px;position:relative;">
+        <div class="owner-photo-wrap">
+          <img src="media/photo_1.jpg" alt="Elite Fitness And Gym" style="width:100%;height:100%;object-fit:cover;object-position:center top;border-radius: 22px;display:block;"/>
+          
+        </div>
+        </div>
+          <div style="display:grid;grid-template-columns:180px 1fr;align-items:center;gap:14px;border-top:1px solid rgba(255,255,255,0.14);padding-top:12px;">
+            <canvas id="glb-canvas" style="width:180px;height:170px;"></canvas>
+            <div>
+              <div style="font-family:'Space Grotesk', sans-serif;font-size:20px;font-weight:700;color:#f1f5f9;margin-bottom:5px;">Iron Strength Emblem</div>
+              <div style="font-size:12.5px;line-height:1.48;color:#94a3b8;">Turf conditioning, Nautilus &amp; Precor strength, Jacob&#x27;s Ladder &amp; 1-on-1 training in Western Springs.</div>
+            </div>
+          </div>
+        </div>
+        
+    </main>
+
+    <section class="pillar-strip">
+      <div class="pillar-cell"><span class="p-idx">01</span><div><strong>Dedicated Indoor Turf</strong><span>Battle ropes, sleds, mobility lanes, bands &amp; functional conditioning space.</span></div></div><div class="pillar-cell"><span class="p-idx">02</span><div><strong>Pro-Grade Strength Floor</strong><span>Nautilus, Precor, Concept2 rowing, Jacob&#x27;s Ladder &amp; TITLE heavy boxing bags.</span></div></div><div class="pillar-cell"><span class="p-idx">03</span><div><strong>Hands-On Local Coaching</strong><span>Accountable Western Springs personal training tailored to your age &amp; goals.</span></div></div>
+    </section>
+  </div>
+
+  <section class="below-fold">
+    <div class="origin-grid" id="story">
+      <div>
+        <div class="sec-head">
+          <div class="sec-eyebrow">Western Springs’ No-Nonsense Training Floor</div>
+          <h2 class="sec-title">Everything You Need to Train Hard — None of the Big-Box Clutter</h2>
+        </div>
+        <p class="origin-p">Elite Fitness And Gym was built for Western Springs, La Grange, and Hinsdale residents who want a spotless, well-equipped strength and conditioning gym where coaches actually know your name.</p><p class="origin-p">From our wide indoor green turf lane and Concept2 ergs to Nautilus &amp; Precor strength machines, Jacob&#x27;s Ladder, and TITLE boxing bags, every square foot is built to help you get stronger safely and consistently.</p>
+      </div>
+      <aside class="pol-box">
+        <div class="sec-eyebrow">Why Members Stay</div>
+        <div class="pol-item"><span class="pol-dot">✓</span><div><strong>Spotless, Uncrowded Floor</strong><p>Never fight for a bench or wander past rows of unused treadmills.</p></div></div><div class="pol-item"><span class="pol-dot">✓</span><div><strong>All Ages &amp; Fitness Levels</strong><p>Smart progressive strength for busy adults, athletes, and active seniors.</p></div></div><div class="pol-item"><span class="pol-dot">✓</span><div><strong>Direct Owner Coaching</strong><p>Talk directly with real trainers — call (708) 246-4521 anytime.</p></div></div>
+      </aside>
+    </div>
+
+    <div id="services">
+      <div class="sec-head">
+        <div class="sec-eyebrow">Training &amp; Membership</div>
+        <h2 class="sec-title">Built for Strength, Conditioning &amp; Longevity</h2>
+      </div>
+      <div class="svc-grid">
+        <div class="svc-card"><h3>1-on-1 Personal Training</h3><p>Custom strength, fat-loss, and mobility programming with hands-on form coaching.</p><a href="#action-box">Book Free Tour →</a></div><div class="svc-card"><h3>Indoor Turf &amp; Functional Work</h3><p>Battle ropes, resistance bands, core work, and athletic footwork on dedicated turf.</p><a href="#action-box">Book Free Tour →</a></div><div class="svc-card"><h3>Strength &amp; Resistance Floor</h3><p>Commercial Nautilus and Precor machines plus free weights for balanced strength.</p><a href="#action-box">Book Free Tour →</a></div><div class="svc-card"><h3>High-Output Cardio &amp; Conditioning</h3><p>Jacob&#x27;s Ladder, Concept2 rowing, and interval conditioning built to torch calories.</p><a href="#action-box">Book Free Tour →</a></div><div class="svc-card"><h3>Boxing Bag Conditioning</h3><p>TITLE heavy bag work for stress relief, cardio, and rotational core power.</p><a href="#action-box">Book Free Tour →</a></div><div class="svc-card"><h3>Sports &amp; Youth Conditioning</h3><p>Safe movement mechanics and strength building for local Western Springs athletes.</p><a href="#action-box">Book Free Tour →</a></div>
+      </div>
+    </div>
+
+    <div id="faq">
+      <div class="sec-head">
+        <div class="sec-eyebrow">Clear Answers &amp; Client Expectations</div>
+        <h2 class="sec-title">Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-wrap">
+        <details class="faq-d" open><summary>Can I tour the gym before signing up?</summary><p>Yes! Use the 10-second form above or call (708) 246-4521 to schedule a quick walk-through in Western Springs.</p></details><details class="faq-d" ><summary>Do I need to be in shape before starting personal training?</summary><p>Not at all — we build every program around your current fitness level, joint history, and goals.</p></details><details class="faq-d" ><summary>What equipment do you have on the floor?</summary><p>Indoor conditioning turf, battle ropes, Nautilus &amp; Precor strength machines, Jacob&#x27;s Ladder, Concept2 rower, bands, and TITLE heavy bags.</p></details>
+      </div>
+    </div>
+
+    <footer class="site-foot">
+      <div>
+        <strong>Elite Fitness And Gym</strong>
+        <div>Western Springs, IL • Turf, Strength &amp; Personal Training</div>
+        <div style="margin-top:6px;">Western Springs Private Strength &amp; Conditioning Facility</div>
+      </div>
+      <div>
+        <strong>Direct Contact</strong>
+        <a href="tel:+17082464521">Phone: (708) 246-4521</a>
+        <a href="mailto:FITNESSTRAINING@COMCAST.NET">Email: FITNESSTRAINING@COMCAST.NET</a>
+      </div>
+      <div>
+        <strong>Local &amp; AI-Verified Presence</strong>
+        <div>Elite Fitness And Gym • Western Springs, IL • Turf, Strength &amp; Personal Training • (708) 246-4521</div>
+      </div>
+    </footer>
+  </section>
+
+  <div id="live-toast"></div>
+
+  <script>
+    window.addEventListener('mousemove', (e) => {
+      document.documentElement.style.setProperty('--mx', (e.clientX / window.innerWidth * 100).toFixed(1) + '%');
+      document.documentElement.style.setProperty('--my', (e.clientY / window.innerHeight * 100).toFixed(1) + '%');
+    });
+    window.__showToast = function(ev, msg) {
+      ev.preventDefault();
+      const t = document.getElementById('live-toast');
+      t.textContent = '✓ ' + msg;
+      t.style.display = 'block';
+      setTimeout(() => { t.style.display = 'none'; }, 4500);
+    };
+    
+    (function() {
+      const canvas = document.getElementById('glb-canvas');
+      if (!canvas || typeof THREE === 'undefined') return;
+      const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true, preserveDrawingBuffer: true });
+      const W = canvas.clientWidth || 440, H = canvas.clientHeight || 400;
+      renderer.setSize(W, H, false);
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 0.90;
+
+      const scene = new THREE.Scene();
+      const camera = new THREE.PerspectiveCamera(36, W / H, 0.1, 100);
+      camera.position.set(0, 0.15, 5.4);
+
+      scene.add(new THREE.AmbientLight(0xffffff, 0.42));
+      const keyL = new THREE.DirectionalLight(0xfff8eb, 2.0);
+      keyL.position.set(3.6, 4.4, 4.8);
+      scene.add(keyL);
+      const fillL = new THREE.DirectionalLight(0x2563eb, 1.25);
+      fillL.position.set(-4.0, 1.5, 3.0);
+      scene.add(fillL);
+      const rimL = new THREE.PointLight(0x38bdf8, 1.35, 16);
+      rimL.position.set(0.5, -3.2, -2.5);
+      scene.add(rimL);
+
+      const mPri = new THREE.MeshStandardMaterial({ color: 0x2563eb, metalness: 0.48, roughness: 0.24 });
+      const mSec = new THREE.MeshStandardMaterial({ color: 0x84cc16, metalness: 0.35, roughness: 0.28 });
+      const mMet = new THREE.MeshStandardMaterial({ color: 0xe2e8f0, metalness: 0.84, roughness: 0.18 });
+      const mGem = new THREE.MeshPhysicalMaterial({ color: 0xf8fafc, metalness: 0.08, roughness: 0.06, clearcoat: 1.0, reflectivity: 1.0 });
+      const mDark = new THREE.MeshStandardMaterial({ color: 0x1e293b, metalness: 0.62, roughness: 0.30 });
+
+      const root = new THREE.Group();
+      const gOuter = new THREE.Group();
+      const gMid = new THREE.Group();
+      const gCore = new THREE.Group();
+      root.add(gOuter); root.add(gMid); root.add(gCore);
+      scene.add(root);
+
+      const mode = "mendoza_shield";
+
+      if (mode === "shine_compass") {
+        // Ascending Compass Rose & Family Pathway Rings (John F. Shine Immigration)
+        gOuter.add(new THREE.Mesh(new THREE.TorusGeometry(1.58, 0.038, 20, 96), mMet));
+        const r2 = new THREE.Mesh(new THREE.TorusGeometry(1.32, 0.028, 18, 90), mPri);
+        r2.rotation.x = 0.65; gMid.add(r2);
+        for (let i = 0; i < 4; i++) {
+          const needle = new THREE.Mesh(new THREE.ConeGeometry(0.19, 1.12, 4), i % 2 === 0 ? mMet : mPri);
+          needle.rotation.z = i * Math.PI / 2;
+          needle.position.set(Math.sin(-i * Math.PI / 2) * 0.56, Math.cos(i * Math.PI / 2) * 0.56, 0);
+          gCore.add(needle);
+        }
+        for (let i = 0; i < 4; i++) {
+          const sub = new THREE.Mesh(new THREE.ConeGeometry(0.11, 0.72, 4), mSec);
+          const a = Math.PI / 4 + i * Math.PI / 2;
+          sub.rotation.z = -a;
+          sub.position.set(Math.sin(a) * 0.42, Math.cos(a) * 0.42, 0.06);
+          gCore.add(sub);
+        }
+        gCore.add(new THREE.Mesh(new THREE.OctahedronGeometry(0.28, 1), mMet));
+      } else if (mode === "wakenight_scales") {
+        // Stabilized Equilibrium Scales & Sanctuary Shield Rings (Wakenight Family Law)
+        const pillar = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.14, 2.35, 28), mMet);
+        pillar.position.y = -0.15; gCore.add(pillar);
+        const base = new THREE.Mesh(new THREE.CylinderGeometry(0.55, 0.68, 0.16, 32), mDark);
+        base.position.y = -1.32; gCore.add(base);
+        const beam = new THREE.Mesh(new THREE.BoxGeometry(2.35, 0.08, 0.10), mMet);
+        beam.position.y = 0.88; gMid.add(beam);
+        [-1.08, 1.08].forEach((xPos) => {
+          const hanger = new THREE.Mesh(new THREE.CylinderGeometry(0.016, 0.016, 0.88, 12), mMet);
+          hanger.position.set(xPos, 0.42, 0); gMid.add(hanger);
+          const pan = new THREE.Mesh(new THREE.CylinderGeometry(0.42, 0.22, 0.13, 28), mPri);
+          pan.position.set(xPos, -0.04, 0); gMid.add(pan);
+        });
+        const halo = new THREE.Mesh(new THREE.TorusGeometry(1.62, 0.03, 16, 96), mPri);
+        halo.rotation.y = 0.45; halo.rotation.x = 0.35; gOuter.add(halo);
+        const halo2 = new THREE.Mesh(new THREE.TorusGeometry(1.48, 0.022, 16, 96), mMet);
+        halo2.rotation.x = 1.15; gOuter.add(halo2);
+      } else if (mode === "teil_armillary") {
+        // Global Trade Armillary Sphere & 6-Continent Meridian Gyroscope (TEIL Firms)
+        for (let i = 0; i < 4; i++) {
+          const mer = new THREE.Mesh(new THREE.TorusGeometry(1.38, 0.032, 18, 96), i === 0 ? mMet : mPri);
+          mer.rotation.y = (i * Math.PI) / 4;
+          gMid.add(mer);
+        }
+        const eq = new THREE.Mesh(new THREE.TorusGeometry(1.56, 0.045, 20, 96), mMet);
+        eq.rotation.x = Math.PI / 2.2; gOuter.add(eq);
+        const coreGlobe = new THREE.Mesh(new THREE.IcosahedronGeometry(0.62, 2), mSec);
+        gCore.add(coreGlobe);
+        for (let i = 0; i < 6; i++) {
+          const node = new THREE.Mesh(new THREE.SphereGeometry(0.09, 16, 16), mMet);
+          const a = (i / 6) * Math.PI * 2;
+          node.position.set(Math.cos(a) * 1.56, Math.sin(a) * 0.25, Math.sin(a) * 1.56);
+          gOuter.add(node);
+        }
+      } else if (mode === "mendoza_shield") {
+        // Kinetic Advocate Shield Crest & Balancing Justice Column (Alex Mendoza Law)
+        const shShape = new THREE.Shape();
+        shShape.moveTo(0, 1.25); shShape.quadraticCurveTo(1.05, 1.15, 1.0, 0.2);
+        shShape.quadraticCurveTo(0.85, -0.78, 0, -1.32);
+        shShape.quadraticCurveTo(-0.85, -0.78, -1.0, 0.2);
+        shShape.quadraticCurveTo(-1.05, 1.15, 0, 1.25);
+        const shGeo = new THREE.ExtrudeGeometry(shShape, { depth: 0.22, bevelEnabled: true, bevelThickness: 0.07, bevelSize: 0.06, bevelSegments: 4 });
+        shGeo.center();
+        gCore.add(new THREE.Mesh(shGeo, mPri));
+        const star = new THREE.Mesh(new THREE.OctahedronGeometry(0.42, 0), mMet);
+        star.position.z = 0.22; gMid.add(star);
+        const o1 = new THREE.Mesh(new THREE.TorusGeometry(1.58, 0.036, 18, 96), mMet);
+        o1.rotation.x = 0.72; gOuter.add(o1);
+        const o2 = new THREE.Mesh(new THREE.TorusGeometry(1.44, 0.025, 18, 96), mSec);
+        o2.rotation.y = 0.85; gOuter.add(o2);
+      } else if (mode === "dinatale_column") {
+        // Fluted Classical Courthouse Column & Brass Balance Rings (DiNatale Law North Riverside)
+        const shaft = new THREE.Mesh(new THREE.CylinderGeometry(0.44, 0.50, 2.05, 16), mSec);
+        gCore.add(shaft);
+        const cap = new THREE.Mesh(new THREE.BoxGeometry(1.24, 0.22, 1.24), mMet);
+        cap.position.y = 1.12; gCore.add(cap);
+        const plinth = new THREE.Mesh(new THREE.BoxGeometry(1.32, 0.24, 1.32), mMet);
+        plinth.position.y = -1.12; gCore.add(plinth);
+        [-0.45, 0.45].forEach((x) => {
+          const vol = new THREE.Mesh(new THREE.TorusGeometry(0.18, 0.055, 14, 32), mPri);
+          vol.position.set(x, 0.96, 0.52); gCore.add(vol);
+        });
+        const r1 = new THREE.Mesh(new THREE.TorusGeometry(1.58, 0.034, 18, 96), mMet);
+        r1.rotation.x = 1.08; gOuter.add(r1);
+        const r2 = new THREE.Mesh(new THREE.TorusGeometry(1.42, 0.026, 18, 96), mPri);
+        r2.rotation.y = 0.78; gMid.add(r2);
+      } else if (mode === "jw_bridal_bands") {
+        // Brilliant-Cut Diamond Suspended Inside Intertwined Gold & Platinum Bands (James & Williams)
+        const band1 = new THREE.Mesh(new THREE.TorusGeometry(1.28, 0.105, 28, 96), mMet);
+        band1.rotation.x = 0.42; gOuter.add(band1);
+        const band2 = new THREE.Mesh(new THREE.TorusGeometry(1.12, 0.088, 28, 96), mSec);
+        band2.rotation.y = 0.78; band2.rotation.x = -0.35; gMid.add(band2);
+        const crown = new THREE.Mesh(new THREE.CylinderGeometry(0.36, 0.62, 0.26, 8), mGem);
+        crown.position.y = 0.18; gCore.add(crown);
+        const pav = new THREE.Mesh(new THREE.ConeGeometry(0.62, 0.76, 8), mGem);
+        pav.rotation.x = Math.PI; pav.position.y = -0.33; gCore.add(pav);
+      } else if (mode === "paolucci_halo") {
+        // Ruby-Hearted Cushion Gemstone & 16-Stone Diamond Pavé Halo (Paolucci Jewelers Since 1972)
+        const rubyMat = new THREE.MeshPhysicalMaterial({ color: 0x2563eb, metalness: 0.15, roughness: 0.08, clearcoat: 1.0 });
+        const centerGem = new THREE.Mesh(new THREE.OctahedronGeometry(0.68, 1), rubyMat);
+        centerGem.scale.set(1.0, 1.18, 0.72); gCore.add(centerGem);
+        const setting = new THREE.Mesh(new THREE.TorusGeometry(1.08, 0.055, 22, 80), mMet);
+        gMid.add(setting);
+        for (let i = 0; i < 16; i++) {
+          const a = (i / 16) * Math.PI * 2;
+          const d = new THREE.Mesh(new THREE.OctahedronGeometry(0.11, 0), mGem);
+          d.position.set(Math.cos(a) * 1.08, Math.sin(a) * 1.08, 0.04);
+          gMid.add(d);
+        }
+        const shank = new THREE.Mesh(new THREE.TorusGeometry(1.52, 0.036, 20, 96), mMet);
+        shank.rotation.x = 1.05; gOuter.add(shank);
+      } else if (mode === "dariusz_bench") {
+        // Exploded Custom Bench Ring Architecture (Floating Emerald-Cut Gem + 4-Prong Basket + Sculpted Band)
+        const band = new THREE.Mesh(new THREE.TorusGeometry(1.08, 0.115, 28, 96), mMet);
+        band.position.y = -0.32; gMid.add(band);
+        for (let i = 0; i < 4; i++) {
+          const a = Math.PI / 4 + (i * Math.PI) / 2;
+          const prong = new THREE.Mesh(new THREE.CylinderGeometry(0.032, 0.022, 0.62, 12), mMet);
+          prong.position.set(Math.cos(a) * 0.36, 0.88, Math.sin(a) * 0.26);
+          gCore.add(prong);
+        }
+        const emGem = new THREE.Mesh(new THREE.BoxGeometry(0.68, 0.38, 0.50), mGem);
+        emGem.position.y = 1.05; gCore.add(emGem);
+        const orbit = new THREE.Mesh(new THREE.TorusGeometry(1.56, 0.026, 18, 96), mPri);
+        orbit.rotation.x = 0.85; orbit.rotation.y = 0.35; gOuter.add(orbit);
+      } else if (mode === "delreal_pillars") {
+        // 4-Tier Ascending Cobalt & Gold Tax-Savings Pillars + Year-Round Orbit (Del Real Tax)
+        const heights = [0.75, 1.22, 1.72, 2.24];
+        heights.forEach((h, i) => {
+          const bar = new THREE.Mesh(new THREE.BoxGeometry(0.38, h, 0.38), i === 3 ? mMet : (i % 2 === 0 ? mPri : mSec));
+          bar.position.set(-0.82 + i * 0.55, -1.05 + h / 2, (i - 1.5) * 0.14);
+          gCore.add(bar);
+        });
+        const r1 = new THREE.Mesh(new THREE.TorusGeometry(1.58, 0.036, 18, 96), mMet);
+        r1.rotation.x = 1.12; gOuter.add(r1);
+        const r2 = new THREE.Mesh(new THREE.TorusGeometry(1.38, 0.024, 18, 96), mPri);
+        r2.rotation.y = 0.65; gMid.add(r2);
+      } else if (mode === "vaneck_gyro") {
+        // Precision Teal & Silver Numbers Compass Gyroscope (Van Eck & Dykstra La Grange)
+        gOuter.add(new THREE.Mesh(new THREE.TorusGeometry(1.52, 0.05, 22, 96), mPri));
+        const rMid = new THREE.Mesh(new THREE.TorusGeometry(1.18, 0.045, 22, 96), mMet);
+        rMid.rotation.y = Math.PI / 3; gMid.add(rMid);
+        const rIn = new THREE.Mesh(new THREE.TorusGeometry(0.84, 0.04, 22, 80), mSec);
+        rIn.rotation.x = Math.PI / 2.5; gCore.add(rIn);
+        gCore.add(new THREE.Mesh(new THREE.DodecahedronGeometry(0.46, 0), mMet));
+      } else if (mode === "taxstitch_thread") {
+        // Flowing Golden Thread Weaving Through 5 Tailored Ledger Plates (Tax Stitch — Edward)
+        for (let i = 0; i < 5; i++) {
+          const plate = new THREE.Mesh(new THREE.BoxGeometry(1.55, 0.11, 0.95), i % 2 === 0 ? mDark : mSec);
+          plate.position.y = -0.92 + i * 0.46;
+          plate.rotation.y = (i - 2) * 0.14;
+          gCore.add(plate);
+        }
+        const pts = [];
+        for (let i = 0; i <= 60; i++) {
+          const t = (i / 60) * Math.PI * 2.5;
+          pts.push(new THREE.Vector3(Math.sin(t) * 0.95, -1.25 + (i / 60) * 2.5, Math.cos(t) * 0.68));
+        }
+        const curve = new THREE.CatmullRomCurve3(pts);
+        const thread = new THREE.Mesh(new THREE.TubeGeometry(curve, 96, 0.055, 16, false), mMet);
+        gMid.add(thread);
+        const needleRing = new THREE.Mesh(new THREE.TorusGeometry(1.58, 0.028, 16, 96), mMet);
+        needleRing.rotation.x = 1.15; gOuter.add(needleRing);
+      } else if (mode === "taxwise_shield") {
+        // Ascending Emerald Savings Tiers & Orbiting Shield Ring (Tax Wise Saver Hickory Hills)
+        for (let i = 0; i < 3; i++) {
+          const coin = new THREE.Mesh(new THREE.CylinderGeometry(0.78 - i * 0.14, 0.78 - i * 0.14, 0.24, 36), i === 2 ? mMet : mPri);
+          coin.position.y = -0.58 + i * 0.48;
+          coin.rotation.x = 0.18;
+          gCore.add(coin);
+        }
+        const checkCrown = new THREE.Mesh(new THREE.OctahedronGeometry(0.34, 0), mMet);
+        checkCrown.position.y = 0.92; gMid.add(checkCrown);
+        const ring = new THREE.Mesh(new THREE.TorusGeometry(1.52, 0.038, 18, 96), mPri);
+        ring.rotation.x = 0.95; gOuter.add(ring);
+      } else if (mode === "grandvein_helix") {
+        // Dual-Channel Vascular Circulation Helix & Pulse Nodes (Grand Vein Specialists — Dr. Flores)
+        for (let s = 0; s < 2; s++) {
+          const pts = [];
+          for (let i = 0; i <= 54; i++) {
+            const a = (i / 54) * Math.PI * 3.0 + s * Math.PI;
+            pts.push(new THREE.Vector3(Math.cos(a) * 0.78, -1.35 + (i / 54) * 2.7, Math.sin(a) * 0.78));
+          }
+          const tube = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 84, 0.075, 16, false), s === 0 ? mPri : mSec);
+          gCore.add(tube);
+        }
+        for (let i = 0; i < 7; i++) {
+          const pulse = new THREE.Mesh(new THREE.SphereGeometry(0.11, 18, 18), mMet);
+          const a = (i / 7) * Math.PI * 2.6;
+          pulse.position.set(Math.cos(a) * 0.42, -1.05 + i * 0.35, Math.sin(a) * 0.42);
+          gMid.add(pulse);
+        }
+        const oRing = new THREE.Mesh(new THREE.TorusGeometry(1.54, 0.028, 16, 96), mPri);
+        oRing.rotation.x = 1.1; gOuter.add(oRing);
+      } else if (mode === "essential_botanical") {
+        // Blooming Terracotta-Gold Botanical Petals & Dewdrop Constellation (Nicole's Essential Skin Care)
+        const pGeo = new THREE.SphereGeometry(0.46, 22, 18);
+        pGeo.scale(0.36, 1.0, 0.14);
+        for (let i = 0; i < 12; i++) {
+          const a = (i / 12) * Math.PI * 2;
+          const pet = new THREE.Mesh(pGeo, i % 2 === 0 ? mPri : mSec);
+          pet.position.set(Math.cos(a) * 0.68, Math.sin(a) * 0.68, -0.05);
+          pet.rotation.z = a - Math.PI / 2;
+          pet.rotation.x = 0.25;
+          gMid.add(pet);
+        }
+        gCore.add(new THREE.Mesh(new THREE.SphereGeometry(0.34, 28, 28), mMet));
+        for (let i = 0; i < 8; i++) {
+          const a = (i / 8) * Math.PI * 2;
+          const dew = new THREE.Mesh(new THREE.SphereGeometry(0.095, 18, 18), mGem);
+          dew.position.set(Math.cos(a) * 1.38, Math.sin(a) * 1.38, Math.sin(a * 2) * 0.22);
+          gOuter.add(dew);
+        }
+        gOuter.add(new THREE.Mesh(new THREE.TorusGeometry(1.38, 0.022, 16, 96), mMet));
+      } else {
+        // Flowing Magenta-Rose & Champagne Silk Contours + Luminous Pearls (Express Med Spa La Grange)
+        for (let r = 0; r < 3; r++) {
+          const pts = [];
+          for (let i = 0; i <= 60; i++) {
+            const a = (i / 60) * Math.PI * 2;
+            const rad = 1.08 + 0.24 * Math.sin(a * 3 + r * 2.1);
+            pts.push(new THREE.Vector3(Math.cos(a) * rad, Math.sin(a) * rad * 0.88, Math.sin(a * 2 + r) * 0.36));
+          }
+          const silk = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts, true), 96, 0.052, 16, true), r === 0 ? mPri : (r === 1 ? mSec : mMet));
+          if (r === 0) gOuter.add(silk); else if (r === 1) gMid.add(silk); else gCore.add(silk);
+        }
+        gCore.add(new THREE.Mesh(new THREE.SphereGeometry(0.36, 32, 32), mGem));
+      }
+
+      let mx = 0, my = 0;
+      window.addEventListener('mousemove', (e) => {
+        mx = (e.clientX / window.innerWidth - 0.5) * 0.55;
+        my = (e.clientY / window.innerHeight - 0.5) * 0.35;
+      });
+
+      window.__renderAtTime = function(t) {
+        gOuter.rotation.y = t * 0.52 + mx;
+        gOuter.rotation.z = Math.sin(t * 0.7) * 0.14;
+        gMid.rotation.y = -t * 0.68 + mx * 0.6;
+        gMid.rotation.x = Math.cos(t * 0.6) * 0.18 + my;
+        gCore.rotation.y = t * 0.85;
+        root.position.y = Math.sin(t * 1.35) * 0.08;
+        renderer.render(scene, camera);
+      };
+
+      const t0 = performance.now();
+      function tick() {
+        if (!window.__hyperframesManual) {
+          window.__renderAtTime((performance.now() - t0) / 1000);
+        }
+        requestAnimationFrame(tick);
+      }
+      tick();
+    })();
+    
+  </script>
+
+<a href="mailto:creedon1983@gmail.com" style="position:fixed;left:12px;bottom:12px;z-index:9999;font:600 11px/1 system-ui,sans-serif;
+letter-spacing:.04em;padding:8px 11px;border-radius:999px;background:rgba(15,17,21,.82);color:#fff;text-decoration:none;
+backdrop-filter:blur(6px)">Concept preview · SiteUpgrade Studio</a>
+</body>
+</html>
