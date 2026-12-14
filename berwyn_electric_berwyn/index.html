@@ -414,10 +414,11 @@
         <div class="hud-frame">
           <header class="hud-top">
             <div class="ht-cell"><svg width="42" height="42" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;filter:drop-shadow(0 5px 14px rgba(234,186,41,0.42));" aria-label="Berwyn Electric graphic logo"><defs><linearGradient id="g23418641" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#7e6416"/><stop offset="100%" stop-color="#0f172a"/></linearGradient></defs><rect x="6" y="6" width="244" height="244" rx="56" fill="url(#g23418641)" stroke="#eaba29" stroke-width="10"/><g transform="translate(24,24) scale(0.81)">
-          <polygon points="128,20 220,72 220,184 128,236 36,184 36,72" fill="#eaba29" fill-opacity="0.22" stroke="#eaba29" stroke-width="14" stroke-linejoin="round"/>
-          <polygon points="128,44 198,84 198,172 128,212 58,172 58,84" fill="none" stroke="#f5df9e" stroke-width="5"/>
+          <circle cx="128" cy="128" r="92" fill="none" stroke="#eaba29" stroke-width="14" stroke-dasharray="120 34"/>
+          <path d="M128 38 L128 218 M38 128 L218 128" stroke="#f5df9e" stroke-width="8" stroke-linecap="round" opacity="0.75"/>
         
-          <polygon points="140,68 86,138 124,138 114,192 172,118 132,118" fill="#eaba29" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M128 62 C154 94 166 122 156 154 C148 178 128 192 128 192 C128 192 108 178 100 154 C90 122 102 94 128 62 Z" fill="#7e6416" stroke="#ffffff" stroke-width="6"/>
+          <circle cx="128" cy="140" r="14" fill="#eaba29"/>
         </g></svg><span>Berwyn Electric</span></div>
             <div class="ht-cell ht-mono">● BERWYN, IL &nbsp;//&nbsp; FAMILY-OWNED</div>
             <a class="ht-call" href="tel:+17082475029">CALL (708) 247-5029 ↗</a>
@@ -642,7 +643,7 @@
           window.__glbReady = true;
           if (window.__renderAtTime) window.__renderAtTime(0.45);
         };
-        img.src = "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgMjU2IDI1NiI+CiAgICAgICAgICA8cG9seWdvbiBwb2ludHM9IjEyOCwyMCAyMjAsNzIgMjIwLDE4NCAxMjgsMjM2IDM2LDE4NCAzNiw3MiIgZmlsbD0iI2VhYmEyOSIgZmlsbC1vcGFjaXR5PSIwLjIyIiBzdHJva2U9IiNlYWJhMjkiIHN0cm9rZS13aWR0aD0iMTQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICAgICAgICAgIDxwb2x5Z29uIHBvaW50cz0iMTI4LDQ0IDE5OCw4NCAxOTgsMTcyIDEyOCwyMTIgNTgsMTcyIDU4LDg0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmNWRmOWUiIHN0cm9rZS13aWR0aD0iNSIvPgogICAgICAgIDwvc3ZnPg==";
+        img.src = "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgMjU2IDI1NiI+CiAgICAgICAgICA8Y2lyY2xlIGN4PSIxMjgiIGN5PSIxMjgiIHI9IjkyIiBmaWxsPSJub25lIiBzdHJva2U9IiNlYWJhMjkiIHN0cm9rZS13aWR0aD0iMTQiIHN0cm9rZS1kYXNoYXJyYXk9IjEyMCAzNCIvPgogICAgICAgICAgPHBhdGggZD0iTTEyOCAzOCBMMTI4IDIxOCBNMzggMTI4IEwyMTggMTI4IiBzdHJva2U9IiNmNWRmOWUiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIwLjc1Ii8+CiAgICAgICAgPC9zdmc+";
 
         const innerOrbRing = new THREE.Mesh(
           new THREE.TorusGeometry(1.13, 0.022, 16, 80),
@@ -661,7 +662,7 @@
           window.__glbReady = true;
           if (window.__renderAtTime) window.__renderAtTime(0.45);
         };
-        oImg.src = "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgMjU2IDI1NiI+CiAgICAgICAgICA8cG9seWdvbiBwb2ludHM9IjEyOCwyMCAyMjAsNzIgMjIwLDE4NCAxMjgsMjM2IDM2LDE4NCAzNiw3MiIgZmlsbD0iI2VhYmEyOSIgZmlsbC1vcGFjaXR5PSIwLjIyIiBzdHJva2U9IiNlYWJhMjkiIHN0cm9rZS13aWR0aD0iMTQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICAgICAgICAgIDxwb2x5Z29uIHBvaW50cz0iMTI4LDQ0IDE5OCw4NCAxOTgsMTcyIDEyOCwyMTIgNTgsMTcyIDU4LDg0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmNWRmOWUiIHN0cm9rZS13aWR0aD0iNSIvPgogICAgICAgIDwvc3ZnPg==";
+        oImg.src = "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgMjU2IDI1NiI+CiAgICAgICAgICA8Y2lyY2xlIGN4PSIxMjgiIGN5PSIxMjgiIHI9IjkyIiBmaWxsPSJub25lIiBzdHJva2U9IiNlYWJhMjkiIHN0cm9rZS13aWR0aD0iMTQiIHN0cm9rZS1kYXNoYXJyYXk9IjEyMCAzNCIvPgogICAgICAgICAgPHBhdGggZD0iTTEyOCAzOCBMMTI4IDIxOCBNMzggMTI4IEwyMTggMTI4IiBzdHJva2U9IiNmNWRmOWUiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIwLjc1Ii8+CiAgICAgICAgPC9zdmc+";
 
         const iImg = new Image();
         iImg.onload = function() {
@@ -674,7 +675,7 @@
           innerPivot.add(m);
           if (window.__renderAtTime) window.__renderAtTime(0.45);
         };
-        iImg.src = "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgMjU2IDI1NiI+CiAgICAgICAgICA8cG9seWdvbiBwb2ludHM9IjE0MCw2OCA4NiwxMzggMTI0LDEzOCAxMTQsMTkyIDE3MiwxMTggMTMyLDExOCIgZmlsbD0iI2VhYmEyOSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICAgICAgICA8L3N2Zz4=";
+        iImg.src = "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgMjU2IDI1NiI+CiAgICAgICAgICA8cGF0aCBkPSJNMTI4IDYyIEMxNTQgOTQgMTY2IDEyMiAxNTYgMTU0IEMxNDggMTc4IDEyOCAxOTIgMTI4IDE5MiBDMTI4IDE5MiAxMDggMTc4IDEwMCAxNTQgQzkwIDEyMiAxMDIgOTQgMTI4IDYyIFoiIGZpbGw9IiM3ZTY0MTYiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI2Ii8+CiAgICAgICAgICA8Y2lyY2xlIGN4PSIxMjgiIGN5PSIxNDAiIHI9IjE0IiBmaWxsPSIjZWFiYTI5Ii8+CiAgICAgICAgPC9zdmc+";
       }
 
       // Dual Orbiting Holographic Halo Rings + 46 Floating Luminous Particles
