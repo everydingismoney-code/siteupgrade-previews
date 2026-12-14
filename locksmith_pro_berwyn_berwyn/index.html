@@ -554,68 +554,127 @@
 
       const scene = new THREE.Scene();
       const camera = new THREE.PerspectiveCamera(34, W / H, 0.1, 100);
-      camera.position.set(0, 0.06, 4.35);
+      camera.position.set(0, 0.05, 4.35);
 
       const accentInt = parseInt("15a6d2", 16);
       const isLight = false;
+      const singleLogo = true;
 
-      scene.add(new THREE.AmbientLight(0xffffff, isLight ? 1.1 : 0.85));
+      scene.add(new THREE.AmbientLight(0xffffff, isLight ? 1.15 : 0.90));
       const key = new THREE.DirectionalLight(0xffffff, 1.55);
       key.position.set(4.0, 5.2, 5.0);
       scene.add(key);
-      const rim = new THREE.PointLight(accentInt, isLight ? 2.6 : 3.8, 22);
+      const rim = new THREE.PointLight(accentInt, isLight ? 2.6 : 4.0, 22);
       rim.position.set(-3.4, 2.2, 3.0);
       scene.add(rim);
       const rim2 = new THREE.PointLight(0xffffff, 1.8, 20);
       rim2.position.set(3.4, -1.8, 2.8);
       scene.add(rim2);
 
+      // Master Windchime Assembly (gentle breeze sway + cursor tilt)
       const rig = new THREE.Group();
       scene.add(rig);
 
-      // Independent Outer Metallic Windchime Ring
+      // Delicate vertical metallic windchime suspension pin & top bail
+      const pin = new THREE.Mesh(
+        new THREE.CylinderGeometry(0.014, 0.014, 2.65, 16),
+        new THREE.MeshStandardMaterial({ color: accentInt, metalness: 0.85, roughness: 0.22 })
+      );
+      rig.add(pin);
+      const topBail = new THREE.Mesh(
+        new THREE.TorusGeometry(0.11, 0.018, 12, 32),
+        new THREE.MeshStandardMaterial({ color: accentInt, metalness: 0.85, roughness: 0.2 })
+      );
+      topBail.position.y = 1.38;
+      rig.add(topBail);
+
+      // PIECE 1: Independent Sculpted Outer Metallic Windchime Ring
       const ringPivot = new THREE.Group();
       rig.add(ringPivot);
       const outerRing = new THREE.Mesh(
-        new THREE.TorusGeometry(1.28, 0.055, 24, 96),
-        new THREE.MeshStandardMaterial({ color: accentInt, metalness: 0.78, roughness: 0.22, emissive: accentInt, emissiveIntensity: isLight ? 0.14 : 0.28 })
+        new THREE.TorusGeometry(1.26, 0.052, 24, 96),
+        new THREE.MeshStandardMaterial({ color: accentInt, metalness: 0.80, roughness: 0.20, emissive: accentInt, emissiveIntensity: isLight ? 0.14 : 0.30 })
       );
       ringPivot.add(outerRing);
-
-      // Independent Inner Spinning Logo Medallion (Double-Sided with their REAL logo!)
-      const logoPivot = new THREE.Group();
-      rig.add(logoPivot);
-      const disc = new THREE.Mesh(
-        new THREE.CylinderGeometry(1.16, 1.16, 0.09, 64),
-        new THREE.MeshStandardMaterial({ color: 0xffffff, metalness: 0.12, roughness: 0.28 })
+      const innerHairline = new THREE.Mesh(
+        new THREE.TorusGeometry(1.16, 0.012, 16, 96),
+        new THREE.MeshBasicMaterial({ color: isLight ? accentInt : 0xffffff, transparent: true, opacity: 0.55 })
       );
-      disc.rotation.x = Math.PI / 2;
-      logoPivot.add(disc);
+      ringPivot.add(innerHairline);
 
-      const img = new Image();
-      img.onload = function() {
-        const tex = new THREE.Texture(img);
-        tex.encoding = THREE.sRGBEncoding;
-        tex.needsUpdate = true;
-        const aspect = Math.max(0.45, Math.min(2.6, (img.naturalWidth || 1) / Math.max(1, img.naturalHeight || 1)));
-        const pw = aspect >= 1 ? 1.72 : 1.72 * aspect;
-        const ph = aspect >= 1 ? 1.72 / aspect : 1.72;
-        const mat = new THREE.MeshBasicMaterial({ map: tex, transparent: true, alphaTest: 0.02 });
-        const front = new THREE.Mesh(new THREE.PlaneGeometry(pw, ph), mat);
-        front.position.z = 0.055;
-        logoPivot.add(front);
-        const back = new THREE.Mesh(new THREE.PlaneGeometry(pw, ph), mat);
-        back.rotation.y = Math.PI;
-        back.position.z = -0.055;
-        logoPivot.add(back);
-        window.__glbReady = true;
-        if (window.__renderAtTime) window.__renderAtTime(0.42);
-      };
-      img.src = "data:image/png;base64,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";
+      // PIECE 2: Independent Middle Spinner (Outer Logo Design OR Real Logo Medallion)
+      const outerPivot = new THREE.Group();
+      rig.add(outerPivot);
+      // PIECE 3: Independent Inner Counter-Spinner (Inner Logo Core OR Inner Accent Ring)
+      const innerPivot = new THREE.Group();
+      rig.add(innerPivot);
+
+      if (singleLogo) {
+        // Real scraped logo disc spinning inside independent outer metallic ring + inner glowing ring
+        const disc = new THREE.Mesh(
+          new THREE.CylinderGeometry(1.06, 1.06, 0.08, 64),
+          new THREE.MeshStandardMaterial({ color: 0xffffff, metalness: 0.12, roughness: 0.28 })
+        );
+        disc.rotation.x = Math.PI / 2;
+        outerPivot.add(disc);
+
+        const img = new Image();
+        img.onload = function() {
+          const tex = new THREE.Texture(img);
+          tex.encoding = THREE.sRGBEncoding;
+          tex.needsUpdate = true;
+          const aspect = Math.max(0.45, Math.min(2.6, (img.naturalWidth || 1) / Math.max(1, img.naturalHeight || 1)));
+          const pw = aspect >= 1 ? 1.62 : 1.62 * aspect;
+          const ph = aspect >= 1 ? 1.62 / aspect : 1.62;
+          const mat = new THREE.MeshBasicMaterial({ map: tex, transparent: true, alphaTest: 0.02 });
+          const front = new THREE.Mesh(new THREE.PlaneGeometry(pw, ph), mat);
+          front.position.z = 0.048;
+          outerPivot.add(front);
+          const back = new THREE.Mesh(new THREE.PlaneGeometry(pw, ph), mat);
+          back.rotation.y = Math.PI;
+          back.position.z = -0.048;
+          outerPivot.add(back);
+          window.__glbReady = true;
+          if (window.__renderAtTime) window.__renderAtTime(0.45);
+        };
+        img.src = "data:image/png;base64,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";
+
+        const innerOrbRing = new THREE.Mesh(
+          new THREE.TorusGeometry(1.13, 0.022, 16, 80),
+          new THREE.MeshStandardMaterial({ color: accentInt, metalness: 0.85, roughness: 0.18, emissive: accentInt, emissiveIntensity: 0.35 })
+        );
+        innerPivot.add(innerOrbRing);
+      } else {
+        // Multi-Piece Bespoke Graphic Logo: Outer Design Piece + Inner Core Piece spin independently like a windchime!
+        const oImg = new Image();
+        oImg.onload = function() {
+          const tex = new THREE.Texture(oImg);
+          tex.encoding = THREE.sRGBEncoding;
+          tex.needsUpdate = true;
+          const mat = new THREE.MeshBasicMaterial({ map: tex, transparent: true, alphaTest: 0.03, side: THREE.DoubleSide });
+          outerPivot.add(new THREE.Mesh(new THREE.PlaneGeometry(1.96, 1.96), mat));
+          window.__glbReady = true;
+          if (window.__renderAtTime) window.__renderAtTime(0.45);
+        };
+        oImg.src = "data:image/png;base64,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";
+
+        const iImg = new Image();
+        iImg.onload = function() {
+          const tex = new THREE.Texture(iImg);
+          tex.encoding = THREE.sRGBEncoding;
+          tex.needsUpdate = true;
+          const mat = new THREE.MeshBasicMaterial({ map: tex, transparent: true, alphaTest: 0.03, side: THREE.DoubleSide });
+          const m = new THREE.Mesh(new THREE.PlaneGeometry(1.96, 1.96), mat);
+          m.position.z = 0.02;
+          innerPivot.add(m);
+          if (window.__renderAtTime) window.__renderAtTime(0.45);
+        };
+        iImg.src = "";
+      }
 
       // Dual Orbiting Holographic Halo Rings + 46 Floating Luminous Particles
       const h1 = new THREE.Mesh(
-        new THREE.TorusGeometry(1.56, 0.015, 16, 96),
+        new THREE.TorusGeometry(1.56, 0.014, 16, 96),
         new THREE.MeshBasicMaterial({ color: accentInt, transparent: true, opacity: isLight ? 0.45 : 0.68 })
       );
       h1.rotation.x = 1.18;
@@ -654,11 +713,14 @@
       window.__renderAtTime = function(tSec) {
         cx += (tx - cx) * 0.08;
         cy += (ty - cy) * 0.08;
-        rig.rotation.z = Math.sin(tSec * 1.1) * 0.06;
-        rig.rotation.x = Math.sin(tSec * 0.9) * 0.10 + cy * 0.5;
-        rig.position.y = Math.sin(tSec * 1.5) * 0.07;
-        ringPivot.rotation.y = -tSec * 0.42 + cx * 0.4;
-        logoPivot.rotation.y = tSec * 0.82 + cx;
+        // Windchime breeze sway
+        rig.rotation.z = Math.sin(tSec * 1.15) * 0.07;
+        rig.rotation.x = Math.sin(tSec * 0.88) * 0.10 + cy * 0.5;
+        rig.position.y = Math.sin(tSec * 1.55) * 0.06;
+        // 3 INDEPENDENT WINDCHIME ROTATIONS:
+        ringPivot.rotation.y = tSec * 0.36 + Math.sin(tSec * 0.7) * 0.32 + cx * 0.4;
+        outerPivot.rotation.y = tSec * 1.08 + cx * 1.0;
+        innerPivot.rotation.y = -tSec * 0.74 + Math.sin(tSec * 0.9) * 0.25 + cx * 0.6;
         h1.rotation.z = tSec * 0.55;
         h2.rotation.z = -tSec * 0.38;
         particles.rotation.y = tSec * 0.28;
@@ -666,10 +728,10 @@
         renderer.render(scene, camera);
       };
 
-      window.__renderAtTime(0.42);
+      window.__renderAtTime(0.45);
       let t0 = performance.now();
       (function loop(now) {
-        if (!window.__hyperframesManual) window.__renderAtTime(0.42 + (now - t0) / 1000);
+        if (!window.__hyperframesManual) window.__renderAtTime(0.45 + (now - t0) / 1000);
         requestAnimationFrame(loop);
       })(t0);
     })();
