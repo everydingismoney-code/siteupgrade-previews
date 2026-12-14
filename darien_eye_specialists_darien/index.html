@@ -8,7 +8,7 @@
   <meta name="description" content="Darien Eye Specialists delivers trusted optometry &amp; eyewear boutique in Darien, IL. Call +1-630-968-9440 for instant upfront estimates.">
   <link rel="canonical" href="https://www.darieneyespecialists.com/">
   <meta property="og:title" content="Darien Eye Specialists — Darien, IL">
-  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Darien Eye Specialists", "telephone": "+1-630-968-9440", "email": "info@darieneyespecialists.com", "url": "https://www.darieneyespecialists.com/", "address": {"@type": "PostalAddress", "streetAddress": "9440 Visit Our Office Meet Our St", "addressLocality": "Darien", "addressRegion": "IL", "addressCountry": "US"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do your trucks carry parts for same-day water heater or furnace repair?", "acceptedAnswer": {"@type": "Answer", "text": "Yes \u2014 our stocked western-suburb service trucks resolve most calls on the first visit."}}]}]</script>
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Darien Eye Specialists", "telephone": "+1-630-968-9440", "email": "info@darieneyespecialists.com", "url": "https://www.darieneyespecialists.com/", "address": {"@type": "PostalAddress", "streetAddress": "9440 Visit Our Office Meet Our St", "addressLocality": "Darien", "addressRegion": "IL", "addressCountry": "US"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do you accept vision insurance and HSA/FSA plans?", "acceptedAnswer": {"@type": "Answer", "text": "Yes \u2014 we accept most major vision plans and verify your benefits right at booking."}}]}]</script>
   <script src="../assets/three.min.js"></script>
   <script src="../assets/GLTFLoader.js"></script>
   <script src="../assets/gsap.min.js"></script>
@@ -24,19 +24,19 @@
         position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden;
       }
       .fx-orb {
-        position: absolute; border-radius: 50%; filter: blur(78px); opacity: 0.34;
+        position: absolute; border-radius: 50%; filter: blur(78px); opacity: 0.24;
         animation: orbFloat 11s ease-in-out infinite alternate;
       }
       .fx-orb.o1 { width: 520px; height: 520px; top: -160px; right: -80px; background: radial-gradient(circle, rgba(16,66,140,0.9), transparent 70%); }
       .fx-orb.o2 { width: 420px; height: 420px; bottom: -140px; left: -90px; background: radial-gradient(circle, rgba(16,66,140,0.65), transparent 72%); animation-delay: -4s; animation-duration: 14s; }
       .fx-beam {
         position: absolute; inset: -30% -20%;
-        background: conic-gradient(from 115deg at 72% 28%, transparent 0deg, rgba(16,66,140,0.16) 22deg, transparent 58deg, rgba(255,255,255,0.06) 76deg, transparent 120deg);
+        background: conic-gradient(from 115deg at 72% 28%, transparent 0deg, rgba(16,66,140,0.10) 22deg, transparent 58deg, rgba(255,255,255,0.14) 76deg, transparent 120deg);
         animation: beamSweep 18s linear infinite;
       }
       .fx-cursor-glow {
         position: fixed; inset: 0; pointer-events: none; z-index: 1;
-        background: radial-gradient(460px circle at var(--mx) var(--my), rgba(16,66,140,0.16), transparent 65%);
+        background: radial-gradient(460px circle at var(--mx) var(--my), rgba(16,66,140,0.11), transparent 65%);
       }
       body > *:not(.fx-ambient):not(.fx-cursor-glow):not(.fx-toast) { position: relative; z-index: 2; }
 
@@ -123,23 +123,23 @@
       .dispatch-card, .calc-box, .est-cell, .concierge, .hud-calc {
         position: relative;
         box-shadow:
-          0 1px 0 rgba(255,255,255,0.18) inset,
-          0 22px 54px -14px rgba(0,0,0,0.72),
-          0 0 36px -10px rgba(16,66,140,0.34) !important;
+          0 1px 0 rgba(255,255,255,0.85) inset,
+          0 22px 54px -14px rgba(0,0,0,0.16),
+          0 0 36px -10px rgba(16,66,140,0.22) !important;
         animation: borderGlow 4.5s ease-in-out infinite;
         transition: transform 0.28s cubic-bezier(0.22,1,0.36,1), box-shadow 0.28s ease;
       }
       .dispatch-card:hover, .calc-box:hover, .est-cell:hover, .concierge:hover, .hud-calc:hover {
         transform: translateY(-3px);
         box-shadow:
-          0 1px 0 rgba(255,255,255,0.26) inset,
-          0 28px 64px -12px rgba(0,0,0,0.85),
-          0 0 46px -6px rgba(16,66,140,0.52) !important;
+          0 1px 0 rgba(255,255,255,0.95) inset,
+          0 28px 64px -12px rgba(0,0,0,0.22),
+          0 0 46px -6px rgba(16,66,140,0.34) !important;
       }
 
       /* Luminous Price Readout Glow */
       #cEst {
-        text-shadow: 0 0 24px rgba(16,66,140,0.55);
+        text-shadow: 0 0 24px rgba(16,66,140,0.24);
         transition: transform 0.16s ease, color 0.16s ease;
       }
       #cEst.pop-tick { transform: scale(1.045); color: var(--ac); }
@@ -147,7 +147,7 @@
       /* Custom Glowing Range Slider */
       input[type=range] {
         -webkit-appearance: none; appearance: none; height: 8px; border-radius: 999px;
-        background: linear-gradient(90deg, var(--ac) 0%, var(--ac) var(--pct, 42%), rgba(255,255,255,0.16) var(--pct, 42%));
+        background: linear-gradient(90deg, var(--ac) 0%, var(--ac) var(--pct, 42%), #d6d1c6 var(--pct, 42%));
         outline: none; cursor: pointer;
         box-shadow: 0 0 14px rgba(16,66,140,0.35);
       }
@@ -176,17 +176,17 @@
 
       /* Glowing Photo Frames & 3D Stage Backlight */
       .print-frame, .photo-cell, .arch-photo, .img-cell {
-        box-shadow: 0 24px 56px -14px rgba(0,0,0,0.68), 0 0 28px -8px rgba(16,66,140,0.28);
+        box-shadow: 0 24px 56px -14px rgba(0,0,0,0.24), 0 0 28px -8px rgba(16,66,140,0.28);
         transition: transform 0.35s ease, box-shadow 0.35s ease;
       }
       .print-frame:hover, .photo-cell:hover, .arch-photo:hover {
         transform: translateY(-4px) scale(1.012);
-        box-shadow: 0 30px 68px -12px rgba(0,0,0,0.82), 0 0 40px -4px rgba(16,66,140,0.46);
+        box-shadow: 0 30px 68px -12px rgba(0,0,0,0.30), 0 0 40px -4px rgba(16,66,140,0.46);
       }
 
       /* Headline Accent Luminescence */
       h1 span, h1 em {
-        text-shadow: 0 0 34px rgba(16,66,140,0.52);
+        text-shadow: 0 0 34px rgba(16,66,140,0.22);
       }
 
       /* Live Dispatch Confirmation Toast */
@@ -233,9 +233,9 @@
       /* FULL-SITE BELOW-THE-FOLD SECTIONS (Centered max-width 1240px, theme-matched) */
       .site-full-body {
         width: 100%;
-        background: #070a10;
-        color: #f1f5f9;
-        border-top: 1px solid rgba(255,255,255,0.10);
+        background: #f6f4ef;
+        color: #162328;
+        border-top: 1px solid rgba(22,35,40,0.12);
         padding: 72px 24px 0;
         position: relative;
         z-index: 3;
@@ -252,17 +252,17 @@
         margin-bottom: 68px;
       }
       .sf-info-card {
-        background: rgba(15,21,34,0.88);
-        border: 1px solid rgba(148,163,184,0.18);
+        background: #ffffff;
+        border: 1px solid rgba(22,35,40,0.12);
         border-top: 3px solid var(--ac);
         border-radius: 12px;
         padding: 20px 22px;
-        box-shadow: 0 14px 36px -12px rgba(0,0,0,0.55);
+        box-shadow: 0 14px 36px -12px rgba(0,0,0,0.10);
         transition: transform 0.22s ease, box-shadow 0.22s ease;
       }
       .sf-info-card:hover {
         transform: translateY(-3px);
-        box-shadow: 0 18px 42px -10px rgba(16,66,140,0.35);
+        box-shadow: 0 18px 42px -10px rgba(16,66,140,0.22);
       }
       .sf-info-lbl {
         font-size: 11px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase;
@@ -270,7 +270,7 @@
       }
       .sf-info-val {
         font-size: 15px; font-weight: 700; line-height: 1.45;
-        color: #f8fafc;
+        color: #132026;
         word-break: break-word;
       }
       .sf-info-val a { color: inherit; text-decoration: none; }
@@ -283,32 +283,32 @@
       }
       .sf-h2 {
         font-size: 34px; font-weight: 800; letter-spacing: -0.7px; margin-bottom: 16px;
-        color: #ffffff;
+        color: #132026;
       }
       .sf-about-grid {
         display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 36px; align-items: start;
       }
       .sf-about-p {
         font-size: 16px; line-height: 1.72;
-        color: #cbd5e1;
+        color: #44555e;
         margin-bottom: 18px;
       }
       .sf-towns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
       .sf-town {
         font-size: 12px; font-weight: 700; padding: 6px 12px; border-radius: 999px;
-        background: rgba(16,66,140,0.14);
-        color: #e2e8f0;
+        background: rgba(16,66,140,0.11);
+        color: #132026;
         border: 1px solid rgba(16,66,140,0.32);
       }
       .sf-cred-box {
-        background: rgba(15,21,34,0.88);
-        border: 1px solid rgba(148,163,184,0.20);
+        background: #ffffff;
+        border: 1px solid rgba(22,35,40,0.12);
         border-radius: 14px; padding: 24px;
-        box-shadow: 0 18px 44px -14px rgba(0,0,0,0.60);
+        box-shadow: 0 18px 44px -14px rgba(0,0,0,0.10);
       }
       .sf-cred-item {
         display: flex; align-items: flex-start; gap: 12px;
-        padding: 11px 0; border-bottom: 1px solid rgba(255,255,255,0.08);
+        padding: 11px 0; border-bottom: 1px solid rgba(22,35,40,0.08);
       }
       .sf-cred-item:last-child { border-bottom: none; }
       .sf-check {
@@ -321,49 +321,49 @@
         display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 20px;
       }
       .sf-svc-card {
-        background: rgba(15,21,34,0.86);
-        border: 1px solid rgba(148,163,184,0.18);
+        background: #ffffff;
+        border: 1px solid rgba(22,35,40,0.12);
         border-radius: 14px; padding: 24px;
         transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
       }
       .sf-svc-card:hover {
         transform: translateY(-4px);
         border-color: var(--ac);
-        box-shadow: 0 20px 44px -12px rgba(16,66,140,0.34);
+        box-shadow: 0 20px 44px -12px rgba(16,66,140,0.22);
       }
-      .sf-svc-card h3 { font-size: 18px; font-weight: 800; margin-bottom: 8px; color: #ffffff; }
-      .sf-svc-card p { font-size: 14px; line-height: 1.55; color: #94a3b8; margin-bottom: 14px; }
+      .sf-svc-card h3 { font-size: 18px; font-weight: 800; margin-bottom: 8px; color: #132026; }
+      .sf-svc-card p { font-size: 14px; line-height: 1.55; color: #52636c; margin-bottom: 14px; }
       .sf-svc-link { font-size: 13px; font-weight: 800; color: var(--ac); text-decoration: none; }
 
       .sf-faq-list { display: grid; gap: 12px; }
       details.sf-faq {
-        background: rgba(15,21,34,0.88);
-        border: 1px solid rgba(148,163,184,0.18);
+        background: #ffffff;
+        border: 1px solid rgba(22,35,40,0.12);
         border-radius: 12px; padding: 18px 22px;
       }
       details.sf-faq[open] { border-color: var(--ac); box-shadow: 0 12px 30px -10px rgba(16,66,140,0.24); }
       details.sf-faq summary {
         cursor: pointer; font-weight: 800; font-size: 15.5px; list-style: none;
         display: flex; justify-content: space-between; align-items: center;
-        color: #f8fafc;
+        color: #132026;
       }
       details.sf-faq summary::after { content: "+"; font-size: 20px; color: var(--ac); font-weight: 700; }
       details.sf-faq[open] summary::after { content: "−"; }
-      details.sf-faq p { margin-top: 12px; font-size: 14.5px; line-height: 1.62; color: #cbd5e1; }
+      details.sf-faq p { margin-top: 12px; font-size: 14.5px; line-height: 1.62; color: #52636c; }
 
       .sf-footer {
         margin-top: 24px;
-        border-top: 1px solid rgba(255,255,255,0.12);
+        border-top: 1px solid rgba(22,35,40,0.12);
         padding: 44px 0 54px;
         display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 32px; align-items: start;
       }
       .sf-footer h4 { font-size: 14px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; color: var(--ac); margin-bottom: 12px; }
-      .sf-footer p, .sf-footer a { font-size: 14px; line-height: 1.65; color: #94a3b8; text-decoration: none; display: block; }
+      .sf-footer p, .sf-footer a { font-size: 14px; line-height: 1.65; color: #475861; text-decoration: none; display: block; }
       .sf-footer a:hover { color: var(--ac); }
       .sf-copy {
         text-align: center; padding: 20px 0 34px; font-size: 12.5px;
         color: #64748b;
-        border-top: 1px solid rgba(255,255,255,0.08);
+        border-top: 1px solid rgba(22,35,40,0.08);
       }
       @media (max-width: 960px) {
         .sf-about-grid, .sf-footer { grid-template-columns: 1fr; }
@@ -375,45 +375,58 @@
   <div class="hero-fold-wrap">
     <div class="hero-fold-inner">
       
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap">
+        
+        <svg width="0" height="0" style="position:absolute;pointer-events:none;" aria-hidden="true">
+          <defs>
+            <clipPath id="clipTooth" clipPathUnits="objectBoundingBox">
+              <path d="M0.27,0.06 C0.11,0.06 0.03,0.20 0.06,0.40 C0.10,0.61 0.17,0.92 0.30,0.95 C0.39,0.97 0.43,0.74 0.50,0.74 C0.57,0.74 0.61,0.97 0.70,0.95 C0.83,0.92 0.90,0.61 0.94,0.40 C0.97,0.20 0.89,0.06 0.73,0.06 C0.62,0.06 0.56,0.14 0.50,0.14 C0.44,0.14 0.38,0.06 0.27,0.06 Z"/>
+            </clipPath>
+            <clipPath id="clipCloud" clipPathUnits="objectBoundingBox">
+              <path d="M0.25,0.88 C0.10,0.88 0.02,0.76 0.04,0.60 C0.06,0.47 0.14,0.39 0.22,0.37 C0.22,0.18 0.36,0.05 0.53,0.07 C0.66,0.08 0.76,0.18 0.79,0.31 C0.90,0.33 0.98,0.45 0.97,0.60 C0.96,0.77 0.85,0.88 0.70,0.88 Z"/>
+            </clipPath>
+            <clipPath id="clipPetal" clipPathUnits="objectBoundingBox">
+              <path d="M0.50,0.04 C0.79,0.08 0.96,0.34 0.93,0.64 C0.90,0.86 0.72,0.96 0.48,0.96 C0.22,0.96 0.06,0.80 0.06,0.54 C0.06,0.26 0.24,0.04 0.50,0.04 Z"/>
+            </clipPath>
+            <clipPath id="clipBlob" clipPathUnits="objectBoundingBox">
+              <path d="M0.48,0.05 C0.72,0.03 0.93,0.17 0.95,0.41 C0.97,0.65 0.84,0.91 0.59,0.95 C0.34,0.99 0.08,0.86 0.05,0.61 C0.02,0.36 0.22,0.07 0.48,0.05 Z"/>
+            </clipPath>
+          </defs>
+        </svg>
+        
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
         <style>
           *{box-sizing:border-box;margin:0;padding:0;}
-          body{width:1280px;height:860px;overflow:hidden;background:#0b0d12;color:#f1f5f9;font-family:'Plus Jakarta Sans',sans-serif;padding:18px;}
-          .hud-frame{width:100%;height:824px;border:1px solid #262c38;display:grid;grid-template-rows:54px 646px 122px;overflow:hidden;}
-          .hud-top{display:grid;grid-template-columns:1.2fr 1fr auto;border-bottom:1px solid #262c38;align-items:center;}
-          .ht-cell{padding:0 22px;height:100%;display:flex;align-items:center;gap:11px;border-right:1px solid #262c38;font-weight:800;font-size:16px;}
-          .ht-mono{font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#94a3b8;}
-          .ht-call{background:#10428c;color:#ffffff;height:100%;padding:0 26px;display:flex;align-items:center;text-decoration:none;font-family:'JetBrains Mono',monospace;font-weight:700;font-size:13px;}
-          .hud-mid{display:grid;grid-template-columns:1.22fr 0.78fr;height:646px;border-bottom:1px solid #262c38;overflow:hidden;}
-          .hm-left{padding:28px 34px;border-right:1px solid #262c38;display:flex;flex-direction:column;justify-content:space-between;}
-          .status{font-family:'JetBrains Mono',monospace;font-size:11px;color:#10428c;letter-spacing:1.1px;margin-bottom:12px;}
-          h1{font-family:'Space Grotesk',sans-serif;font-size:50px;line-height:1.0;letter-spacing:-1.5px;margin-bottom:14px;}
-          h1 span{color:#10428c;}
-          .hm-desc{font-size:14.5px;color:#94a3b8;max-width:540px;line-height:1.5;margin-bottom:16px;}
-          .hud-calc{border:1px solid #2c3444;background:#11151e;padding:16px 20px;}
-          .hc-top{display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:11px;color:#10428c;}
-          .hc-val{font-family:'Space Grotesk',sans-serif;font-size:28px;font-weight:700;margin:4px 0 8px;}
-          input[type=range]{width:100%;accent-color:#10428c;margin-bottom:10px;}
-          .hc-form{display:flex;gap:10px;}
-          .hc-form input{flex:1;background:#0b0d12;border:1px solid #2c3444;color:#fff;padding:9px 12px;font-size:13px;}
-          .hc-form button{background:#10428c;color:#ffffff;border:none;padding:9px 18px;font-family:'JetBrains Mono',monospace;font-weight:700;font-size:12px;cursor:pointer;}
-          .hm-right{display:grid;grid-template-rows:346px 300px;height:646px;overflow:hidden;}
-          .cad-cell{border-bottom:1px solid #262c38;position:relative;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 50%, rgba(16,66,140,0.16), transparent 68%);}
-          .cad-cell span{position:absolute;top:12px;left:16px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#64748b;}
-          #glb-canvas{width:340px;height:280px;}
-          .img-cell{position:relative;overflow:hidden;}
-          .img-cell img{width:100%;height:100%;object-fit:cover;display:block;}
-          .img-tag{position:absolute;bottom:10px;left:12px;background:rgba(11,13,18,0.86);padding:5px 10px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#10428c;border:1px solid #2c3444;}
-          .hud-bot{display:grid;grid-template-columns:repeat(3,1fr);}
-          .hb-c{padding:18px 26px;border-right:1px solid #262c38;}
-          .hb-c:last-child{border-right:none;}
-          .hb-c .k{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#10428c;margin-bottom:4px;}
-          .hb-c strong{display:block;font-size:15px;margin-bottom:3px;}
-          .hb-c span{font-size:12px;color:#94a3b8;}
+          body{width:1280px;height:860px;overflow:hidden;background:radial-gradient(circle at 50% 10%, rgba(16,66,140,0.24), transparent 52%), radial-gradient(circle at 12% 85%, rgba(128,110,244,0.28), transparent 48%), radial-gradient(circle at 88% 82%, rgba(137,249,249,0.26), transparent 48%), #f9f8fc;color:#162328;font-family:'Plus Jakarta Sans',sans-serif;}
+          .nav{display:flex;justify-content:space-between;align-items:center;padding:22px 48px;}
+          .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:18px;color:#162328;}
+          .nav-links{display:flex;gap:26px;font-size:13.5px;color:#54656e;font-weight:600;background:rgba(255,255,255,0.62);backdrop-filter:blur(12px);padding:9px 22px;border-radius:999px;border:1px solid rgba(255,255,255,0.85);}
+          .nav-call{background:linear-gradient(135deg,#10428c,#806ef4);color:#ffffff;text-decoration:none;padding:11px 24px;border-radius:999px;font-weight:800;font-size:13.5px;}
+          .stage{display:grid;grid-template-columns:1.06fr 0.94fr;gap:38px;align-items:center;background:rgba(255,255,255,0.68);backdrop-filter:blur(22px);border:1px solid rgba(255,255,255,0.92);border-radius:36px;margin:6px 40px 14px;padding:28px 40px;height:596px;box-shadow:0 30px 70px -22px rgba(16,66,140,0.24);}
+          .pill-tag{display:inline-block;padding:7px 16px;border-radius:999px;background:linear-gradient(90deg,rgba(16,66,140,0.14),rgba(128,110,244,0.16));border:1px solid rgba(16,66,140,0.24);color:#10428c;font-size:11.5px;font-weight:800;letter-spacing:0.9px;margin-bottom:16px;}
+          h1{font-family:'Playfair Display',Georgia,serif;font-size:52px;line-height:1.06;letter-spacing:-0.8px;margin-bottom:16px;color:#132026;}
+          h1 em{font-style:italic;background:linear-gradient(120deg,#10428c 0%,#806ef4 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+          .lead{font-size:15px;color:#4b5e68;line-height:1.64;max-width:500px;margin-bottom:22px;}
+          .concierge{background:rgba(255,255,255,0.84);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,0.95);border-radius:26px;padding:18px 22px;box-shadow:0 22px 50px -14px rgba(16,66,140,0.22);}
+          .c-top{display:flex;justify-content:space-between;font-size:12px;font-weight:700;color:#54656e;margin-bottom:10px;}
+          .c-row{display:flex;gap:10px;}
+          .c-row input,.c-row select{flex:1;padding:12px 15px;border:1px solid rgba(16,66,140,0.18);border-radius:999px;background:rgba(255,255,255,0.92);font-size:13px;}
+          .c-row button{background:linear-gradient(135deg,#10428c,#806ef4);color:#ffffff;border:none;padding:12px 22px;border-radius:999px;font-weight:800;font-size:13.5px;cursor:pointer;white-space:nowrap;}
+          .arch-stage{position:relative;height:500px;display:flex;align-items:center;justify-content:center;}
+          .shape-aura{position:absolute;width:390px;height:410px;border-radius:50%;background:radial-gradient(circle,rgba(16,66,140,0.30) 0%,rgba(128,110,244,0.22) 48%,transparent 72%);filter:blur(26px);z-index:1;}
+          .shaped-photo{width:375px;height:425px;clip-path:url(#clipBlob);-webkit-clip-path:url(#clipBlob);position:relative;z-index:2;filter:drop-shadow(0 24px 40px rgba(16,66,140,0.28));transition:transform 0.4s cubic-bezier(0.22,1,0.36,1);}
+          .shaped-photo:hover{transform:translateY(-6px) scale(1.025);}
+          .shaped-photo img{width:100%;height:100%;object-fit:cover;display:block;}
+          #glb-canvas{position:absolute;right:-28px;top:18px;width:224px;height:224px;z-index:3;pointer-events:none;}
+          .trust-pill{position:absolute;bottom:14px;right:8px;z-index:4;background:rgba(255,255,255,0.88);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,0.95);border-radius:22px;padding:13px 20px;box-shadow:0 18px 38px -10px rgba(16,66,140,0.22);}
+          .trust-pill strong{display:block;font-size:13.5px;color:#132026;}
+          .trust-pill span{font-size:12px;color:#10428c;font-weight:800;}
+          .care-bar{margin:0 48px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+          .cb{background:rgba(255,255,255,0.72);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,0.92);border-radius:22px;padding:16px 20px;box-shadow:0 14px 32px -14px rgba(16,66,140,0.16);}
+          .cb h3{font-family:'Playfair Display',Georgia,serif;font-size:17.5px;margin-bottom:4px;color:#132026;}
+          .cb p{font-size:12.2px;color:#54656e;line-height:1.45;}
         </style>
-        <div class="hud-frame">
-          <header class="hud-top">
-            <div class="ht-cell"><svg width="42" height="42" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;filter:drop-shadow(0 5px 14px rgba(16,66,140,0.42));" aria-label="Darien Eye Specialists graphic logo"><defs><linearGradient id="g1666140" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#08234b"/><stop offset="100%" stop-color="#0f172a"/></linearGradient></defs><rect x="6" y="6" width="244" height="244" rx="56" fill="url(#g1666140)" stroke="#10428c" stroke-width="10"/><g transform="translate(24,24) scale(0.81)">
+        <header class="nav">
+          <div class="brand"><svg width="42" height="42" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;filter:drop-shadow(0 5px 14px rgba(16,66,140,0.42));" aria-label="Darien Eye Specialists graphic logo"><defs><linearGradient id="g1666140" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#08234b"/><stop offset="100%" stop-color="#0f172a"/></linearGradient></defs><rect x="6" y="6" width="244" height="244" rx="56" fill="url(#g1666140)" stroke="#10428c" stroke-width="10"/><g transform="translate(24,24) scale(0.81)">
           <path d="M128 24 C178 52 214 102 214 156 C214 196 184 224 148 228 C166 196 168 148 128 96 C88 148 90 196 108 228 C72 224 42 196 42 156 C42 102 78 52 128 24 Z" fill="#10428c" stroke="#93a9cb" stroke-width="5"/>
           <path d="M36 144 C54 114 82 98 112 96 C92 124 88 156 100 186 C64 182 42 166 36 144 Z" fill="#93a9cb" opacity="0.9"/>
           <path d="M220 144 C202 114 174 98 144 96 C164 124 168 156 156 186 C192 182 214 166 220 144 Z" fill="#93a9cb" opacity="0.9"/>
@@ -422,38 +435,41 @@
           <line x1="128" y1="88" x2="128" y2="196" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/>
           <circle cx="128" cy="130" r="11" fill="#93a9cb"/>
         </g></svg><span>Darien Eye Specialists</span></div>
-            <div class="ht-cell ht-mono">● DARIEN, IL &nbsp;//&nbsp; LOCALLY OWNED &amp; OPERATED</div>
-            <a class="ht-call" href="tel:+16309689440">CALL +1-630-968-9440 ↗</a>
-          </header>
-          <main class="hud-mid">
-            <section class="hm-left">
-              <div>
-                <div class="status">SYS // 24H PLUMBING &amp; CLIMATE</div>
-                <h1>24/7 Flow &amp; Climate Rescue<br><span>Darien.</span></h1>
-                <p class="hm-desc">Darien Eye Specialists — 9440 Visit Our Office Meet Our St. Stocked local trucks, upfront flat-rate scope, and 2027 AI-indexed local authority.</p>
-              </div>
-              <div class="hud-calc">
-                <div class="hc-top"><span>SERVICE / DIAGNOSTIC BALLPARK</span><span id="cVal">1 zones/lines</span></div>
-                <div class="hc-val" id="cEst">$255 – $318</div>
-                <input type="range" min="1" max="4" value="1" oninput="updCalc(this.value)">
-                <form class="hc-form" onsubmit="return false;">
-                  <input type="tel" placeholder="Mobile # for Immediate Technician Callback">
-                  <button type="submit">DISPATCH SERVICE TECH →</button>
-                </form>
-              </div>
-            </section>
-            <aside class="hm-right">
-              <div class="cad-cell"><span>3D // PROP_POWER_COIL.GLB</span><canvas id="glb-canvas"></canvas></div>
-              <div class="img-cell">
-                <img src="media/photo_1.jpg" alt="Darien Eye Specialists"/>
-                <div class="img-tag">LOCAL VERIFIED // DARIEN</div>
-              </div>
-            </aside>
-          </main>
-          <footer class="hud-bot">
-            <div class="hb-c"><div class="k">MOD // 01</div><strong>Sewer &amp; Leak Rescue</strong><span>HD camera rodding, hydro-jet &amp; pipe repair.</span></div><div class="hb-c"><div class="k">MOD // 02</div><strong>Boilers &amp; Water Heaters</strong><span>Same-day tankless, hydronic &amp; backup sumps.</span></div><div class="hb-c"><div class="k">MOD // 03</div><strong>Furnace &amp; A/C Care</strong><span>All-make heating &amp; cooling diagnostics.</span></div>
-          </footer>
-        </div>
+          <nav class="nav-links"><span>Care &amp; Services</span><span>Vision Plans</span><span>Darien, IL</span></nav>
+          <a class="nav-call" href="tel:+16309689440">Call +1-630-968-9440</a>
+        </header>
+        <main class="stage">
+          
+          <div class="copy-col">
+            <div class="pill-tag">CLINICAL OPTOMETRY &amp; DESIGNER EYEWEAR</div>
+            <h1>Sharp Vision &amp; Boutique Eyewear<br>in <em>Darien.</em></h1>
+            <p class="lead">Darien Eye Specialists pairs thorough clinical eye care with hand-picked designer eyewear and transparent vision-plan verification.</p>
+            <div class="concierge">
+              <div class="c-top"><span>Instant Eye Exam & Frame Visit</span><span style="color:#10428c;">Most Vision Plans Accepted</span></div>
+              <form class="c-row" onsubmit="return false;">
+                <input type="text" placeholder="Your Name">
+                <input type="tel" placeholder="Mobile Phone">
+                <button type="submit">Book Eye Exam →</button>
+              </form>
+            </div>
+          </div>
+        
+          <div class="arch-stage">
+            <div class="shape-aura"></div>
+            <div class="shaped-photo">
+              <img src="media/photo_1.jpg" alt="Darien Eye Specialists"/>
+            </div>
+            <canvas id="glb-canvas"></canvas>
+            <div class="trust-pill">
+              <strong>9440 Visit Our Office Meet Our S</strong>
+              <span>1-Tap Direct Desk: +1-630-968-9440</span>
+            </div>
+          </div>
+        
+        </main>
+        <footer class="care-bar">
+          <div class="cb"><h3>Comprehensive Eye Exams</h3><p>Digital retinal imaging, glaucoma screening &amp; precise prescriptions.</p></div><div class="cb"><h3>Curated Designer Frames</h3><p>Hand-picked independent eyewear fitted personally by our opticians.</p></div><div class="cb"><h3>Contact Lens &amp; Dry Eye Care</h3><p>Specialty lens fittings &amp; modern ocular surface relief.</p></div>
+        </footer>
         
     </div>
   </div>
@@ -503,7 +519,7 @@
           <div class="sf-eyebrow">Complete Capabilities</div>
           <h2 class="sf-h2">Services &amp; Specialties</h2>
           <div class="sf-svc-grid">
-            <div class="sf-svc-card"><h3>Sewer &amp; Leak Rescue</h3><p>HD camera rodding, hydro-jet &amp; pipe repair.</p><a class="sf-svc-link" href="tel:+16309689440">Dispatch Service Tech →</a></div><div class="sf-svc-card"><h3>Boilers &amp; Water Heaters</h3><p>Same-day tankless, hydronic &amp; backup sumps.</p><a class="sf-svc-link" href="tel:+16309689440">Dispatch Service Tech →</a></div><div class="sf-svc-card"><h3>Furnace &amp; A/C Care</h3><p>All-make heating &amp; cooling diagnostics.</p><a class="sf-svc-link" href="tel:+16309689440">Dispatch Service Tech →</a></div><div class="sf-svc-card"><h3>​Welcome to our practice!</h3><p>Dedicated local ​welcome to our practice! tailored for clients across Darien &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+16309689440">Dispatch Service Tech →</a></div><div class="sf-svc-card"><h3>our location</h3><p>Dedicated local our location tailored for clients across Darien &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+16309689440">Dispatch Service Tech →</a></div>
+            <div class="sf-svc-card"><h3>Comprehensive Eye Exams</h3><p>Digital retinal imaging, glaucoma screening &amp; precise prescriptions.</p><a class="sf-svc-link" href="tel:+16309689440">Book Eye Exam →</a></div><div class="sf-svc-card"><h3>Curated Designer Frames</h3><p>Hand-picked independent eyewear fitted personally by our opticians.</p><a class="sf-svc-link" href="tel:+16309689440">Book Eye Exam →</a></div><div class="sf-svc-card"><h3>Contact Lens &amp; Dry Eye Care</h3><p>Specialty lens fittings &amp; modern ocular surface relief.</p><a class="sf-svc-link" href="tel:+16309689440">Book Eye Exam →</a></div><div class="sf-svc-card"><h3>​Welcome to our practice!</h3><p>Dedicated local ​welcome to our practice! tailored for clients across Darien &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+16309689440">Book Eye Exam →</a></div><div class="sf-svc-card"><h3>our location</h3><p>Dedicated local our location tailored for clients across Darien &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+16309689440">Book Eye Exam →</a></div>
           </div>
         </div>
 
@@ -511,7 +527,7 @@
           <div class="sf-eyebrow">Frequently Asked Questions</div>
           <h2 class="sf-h2">Quick Answers Before You Book</h2>
           <div class="sf-faq-list">
-            <details class="sf-faq" open><summary>Do your trucks carry parts for same-day water heater or furnace repair?</summary><p>Yes — our stocked western-suburb service trucks resolve most calls on the first visit.</p></details><details class="sf-faq" ><summary>Which suburbs around Darien do you serve?</summary><p>We proudly serve clients across Darien, Riverside, Berwyn, La Grange, Brookfield, and surrounding western Chicagoland communities.</p></details><details class="sf-faq" ><summary>How do I schedule a consultation or quote?</summary><p>Use the interactive tool above, submit your mobile number for a rapid callback, or call +1-630-968-9440 directly.</p></details><details class="sf-faq" ><summary>Are your technicians licensed and established locally?</summary><p>Yes — Darien Eye Specialists operates locally in Illinois with full credentials and direct partner-backed standards.</p></details>
+            <details class="sf-faq" open><summary>Do you accept vision insurance and HSA/FSA plans?</summary><p>Yes — we accept most major vision plans and verify your benefits right at booking.</p></details><details class="sf-faq" ><summary>Which suburbs around Darien do you serve?</summary><p>We proudly serve clients across Darien, Riverside, Berwyn, La Grange, Brookfield, and surrounding western Chicagoland communities.</p></details><details class="sf-faq" ><summary>How do I schedule a consultation or quote?</summary><p>Use the interactive tool above, submit your mobile number for a rapid callback, or call +1-630-968-9440 directly.</p></details><details class="sf-faq" ><summary>Are your technicians licensed and established locally?</summary><p>Yes — Darien Eye Specialists operates locally in Illinois with full credentials and direct partner-backed standards.</p></details>
           </div>
         </div>
 
@@ -543,8 +559,8 @@
     
     function updCalc(v) {
       const n = parseFloat(v);
-      document.getElementById('cVal').textContent = n + ' zones/lines';
-      const lo = Math.round(110 + n * 145);
+      document.getElementById('cVal').textContent = n + ' patients';
+      const lo = Math.round(120 + n * 95);
       const hi = Math.round(lo * 1.25);
       document.getElementById('cEst').textContent = '$' + lo.toLocaleString() + ' – $' + hi.toLocaleString();
     }
@@ -560,7 +576,7 @@
       renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
       renderer.outputEncoding = THREE.sRGBEncoding;
       renderer.toneMapping = THREE.ACESFilmicToneMapping;
-      renderer.toneMappingExposure = 0.96;
+      renderer.toneMappingExposure = 0.88;
 
       const scene = new THREE.Scene();
       const camera = new THREE.PerspectiveCamera(34, W / H, 0.1, 100);
@@ -568,7 +584,7 @@
 
       const accentInt = parseInt("10428c", 16);
       const accent2Int = parseInt("5221e0", 16);
-      const isLight = false;
+      const isLight = true;
       const KIND = "precision_gyro";
 
       scene.add(new THREE.AmbientLight(0xffffff, isLight ? 0.44 : 0.34));

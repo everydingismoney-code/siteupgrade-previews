@@ -8,7 +8,7 @@
   <meta name="description" content="Powder Coating delivers trusted metal construction in Brookfield, IL. Call 708.387.8000 for instant upfront estimates.">
   <link rel="canonical" href="https://www.powdercoatingspecialists.com/">
   <meta property="og:title" content="Powder Coating — Brookfield, IL">
-  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Powder Coating", "telephone": "708.387.8000", "email": "info@powdercoatingspecialists.com", "url": "https://www.powdercoatingspecialists.com/", "address": {"@type": "PostalAddress", "streetAddress": "9436 W. 47 th St", "addressLocality": "Brookfield", "addressRegion": "IL", "addressCountry": "US"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do your trucks carry parts for same-day water heater or furnace repair?", "acceptedAnswer": {"@type": "Answer", "text": "Yes \u2014 our stocked western-suburb service trucks resolve most calls on the first visit."}}]}]</script>
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Powder Coating", "telephone": "708.387.8000", "email": "info@powdercoatingspecialists.com", "url": "https://www.powdercoatingspecialists.com/", "address": {"@type": "PostalAddress", "streetAddress": "9436 W. 47 th St", "addressLocality": "Brookfield", "addressRegion": "IL", "addressCountry": "US"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can you handle both one-off custom projects and commercial runs?", "acceptedAnswer": {"@type": "Answer", "text": "Yes \u2014 call our shop or submit your specs above for a fast local turnaround quote."}}]}]</script>
   <script src="../assets/three.min.js"></script>
   <script src="../assets/GLTFLoader.js"></script>
   <script src="../assets/gsap.min.js"></script>
@@ -375,45 +375,39 @@
   <div class="hero-fold-wrap">
     <div class="hero-fold-inner">
       
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=JetBrains+Mono:wght@600&display=swap">
         <style>
           *{box-sizing:border-box;margin:0;padding:0;}
-          body{width:1280px;height:860px;overflow:hidden;background:#0b0d12;color:#f1f5f9;font-family:'Plus Jakarta Sans',sans-serif;padding:18px;}
-          .hud-frame{width:100%;height:824px;border:1px solid #262c38;display:grid;grid-template-rows:54px 646px 122px;overflow:hidden;}
-          .hud-top{display:grid;grid-template-columns:1.2fr 1fr auto;border-bottom:1px solid #262c38;align-items:center;}
-          .ht-cell{padding:0 22px;height:100%;display:flex;align-items:center;gap:11px;border-right:1px solid #262c38;font-weight:800;font-size:16px;}
-          .ht-mono{font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#94a3b8;}
-          .ht-call{background:#126099;color:#ffffff;height:100%;padding:0 26px;display:flex;align-items:center;text-decoration:none;font-family:'JetBrains Mono',monospace;font-weight:700;font-size:13px;}
-          .hud-mid{display:grid;grid-template-columns:1.22fr 0.78fr;height:646px;border-bottom:1px solid #262c38;overflow:hidden;}
-          .hm-left{padding:28px 34px;border-right:1px solid #262c38;display:flex;flex-direction:column;justify-content:space-between;}
-          .status{font-family:'JetBrains Mono',monospace;font-size:11px;color:#126099;letter-spacing:1.1px;margin-bottom:12px;}
-          h1{font-family:'Space Grotesk',sans-serif;font-size:50px;line-height:1.0;letter-spacing:-1.5px;margin-bottom:14px;}
+          body{width:1280px;height:860px;overflow:hidden;background-image: linear-gradient(108deg, rgba(6,8,13,0.94) 0%, rgba(6,8,13,0.72) 52%, rgba(6,8,13,0.45) 100%), url('media/photo_1.jpg'); background-size: cover; background-position: center;color:#f8fafc;font-family:'Plus Jakarta Sans',sans-serif;position:relative;}
+          .mast{display:flex;justify-content:space-between;align-items:center;padding:24px 44px;border-bottom:1px solid rgba(255,255,255,0.12);}
+          .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:18px;letter-spacing:-0.3px;}
+          .mast-meta{font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#cbd5e1;letter-spacing:0.6px;}
+          .call-pill{background:#126099;color:#ffffff;text-decoration:none;padding:10px 20px;border-radius:4px;font-weight:800;font-size:13.5px;}
+          .poster-grid{display:grid;grid-template-columns:1.25fr 0.75fr;height:668px;padding:0 44px;align-items:end;}
+          .left-anchor{padding-bottom:36px;}
+          .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#126099;letter-spacing:1.4px;margin-bottom:14px;text-transform:uppercase;}
+          h1{font-family:'Syne',sans-serif;font-size:58px;line-height:0.98;letter-spacing:-1.8px;margin-bottom:18px;max-width:680px;}
           h1 span{color:#126099;}
-          .hm-desc{font-size:14.5px;color:#94a3b8;max-width:540px;line-height:1.5;margin-bottom:16px;}
-          .hud-calc{border:1px solid #2c3444;background:#11151e;padding:16px 20px;}
-          .hc-top{display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:11px;color:#126099;}
-          .hc-val{font-family:'Space Grotesk',sans-serif;font-size:28px;font-weight:700;margin:4px 0 8px;}
-          input[type=range]{width:100%;accent-color:#126099;margin-bottom:10px;}
-          .hc-form{display:flex;gap:10px;}
-          .hc-form input{flex:1;background:#0b0d12;border:1px solid #2c3444;color:#fff;padding:9px 12px;font-size:13px;}
-          .hc-form button{background:#126099;color:#ffffff;border:none;padding:9px 18px;font-family:'JetBrains Mono',monospace;font-weight:700;font-size:12px;cursor:pointer;}
-          .hm-right{display:grid;grid-template-rows:346px 300px;height:646px;overflow:hidden;}
-          .cad-cell{border-bottom:1px solid #262c38;position:relative;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 50%, rgba(18,96,153,0.16), transparent 68%);}
-          .cad-cell span{position:absolute;top:12px;left:16px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#64748b;}
-          #glb-canvas{width:340px;height:280px;}
-          .img-cell{position:relative;overflow:hidden;}
-          .img-cell img{width:100%;height:100%;object-fit:cover;display:block;}
-          .img-tag{position:absolute;bottom:10px;left:12px;background:rgba(11,13,18,0.86);padding:5px 10px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#126099;border:1px solid #2c3444;}
-          .hud-bot{display:grid;grid-template-columns:repeat(3,1fr);}
-          .hb-c{padding:18px 26px;border-right:1px solid #262c38;}
-          .hb-c:last-child{border-right:none;}
-          .hb-c .k{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#126099;margin-bottom:4px;}
-          .hb-c strong{display:block;font-size:15px;margin-bottom:3px;}
-          .hb-c span{font-size:12px;color:#94a3b8;}
+          .sub{font-size:15.5px;color:#cbd5e1;max-width:540px;line-height:1.55;margin-bottom:24px;}
+          .acts{display:flex;gap:14px;align-items:center;}
+          .btn-main{background:#126099;color:#ffffff;text-decoration:none;padding:14px 26px;font-weight:800;font-size:14px;border-radius:4px;}
+          .btn-sec{border:1px solid rgba(255,255,255,0.35);color:#fff;text-decoration:none;padding:13px 22px;font-weight:700;font-size:14px;border-radius:4px;background:rgba(0,0,0,0.45);}
+          .right-col{display:flex;flex-direction:column;justify-content:space-between;height:100%;padding:12px 0 36px;align-items:flex-end;}
+          #glb-canvas{width:410px;height:330px;}
+          .dispatch-card{width:100%;background:rgba(9,12,19,0.86);backdrop-filter:blur(16px);border:1px solid rgba(18,96,153,0.45);border-left:4px solid #126099;padding:20px 22px;border-radius:6px;}
+          .dc-top{font-family:'JetBrains Mono',monospace;font-size:11px;color:#126099;margin-bottom:8px;display:flex;justify-content:space-between;}
+          .dc-est{font-size:26px;font-weight:800;color:#fff;margin:6px 0 10px;}
+          input[type=range]{width:100%;accent-color:#126099;margin-bottom:12px;}
+          .dc-row{display:flex;gap:8px;}
+          .dc-row input{flex:1;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.2);color:#fff;padding:9px 11px;border-radius:4px;font-size:13px;}
+          .dc-row button{background:#126099;color:#ffffff;border:none;padding:9px 16px;font-weight:800;border-radius:4px;font-size:13px;cursor:pointer;}
+          .bottom-strip{position:absolute;bottom:0;left:0;right:0;height:96px;background:rgba(6,8,13,0.94);border-top:1px solid rgba(255,255,255,0.12);display:grid;grid-template-columns:repeat(3,1fr);}
+          .bs-cell{padding:18px 44px;border-right:1px solid rgba(255,255,255,0.1);}
+          .bs-cell strong{display:block;font-size:14.5px;color:#fff;margin-bottom:3px;}
+          .bs-cell span{font-size:12.5px;color:#94a3b8;}
         </style>
-        <div class="hud-frame">
-          <header class="hud-top">
-            <div class="ht-cell"><svg width="42" height="42" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;filter:drop-shadow(0 5px 14px rgba(18,96,153,0.42));" aria-label="Powder Coating graphic logo"><defs><linearGradient id="g1896153" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#093352"/><stop offset="100%" stop-color="#0f172a"/></linearGradient></defs><rect x="6" y="6" width="244" height="244" rx="56" fill="url(#g1896153)" stroke="#126099" stroke-width="10"/><g transform="translate(24,24) scale(0.81)">
+        <header class="mast">
+          <div class="brand"><svg width="42" height="42" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;filter:drop-shadow(0 5px 14px rgba(18,96,153,0.42));" aria-label="Powder Coating graphic logo"><defs><linearGradient id="g1896153" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#093352"/><stop offset="100%" stop-color="#0f172a"/></linearGradient></defs><rect x="6" y="6" width="244" height="244" rx="56" fill="url(#g1896153)" stroke="#126099" stroke-width="10"/><g transform="translate(24,24) scale(0.81)">
           <path d="M128 24 C178 52 214 102 214 156 C214 196 184 224 148 228 C166 196 168 148 128 96 C88 148 90 196 108 228 C72 224 42 196 42 156 C42 102 78 52 128 24 Z" fill="#126099" stroke="#94b7d1" stroke-width="5"/>
           <path d="M36 144 C54 114 82 98 112 96 C92 124 88 156 100 186 C64 182 42 166 36 144 Z" fill="#94b7d1" opacity="0.9"/>
           <path d="M220 144 C202 114 174 98 144 96 C164 124 168 156 156 186 C192 182 214 166 220 144 Z" fill="#94b7d1" opacity="0.9"/>
@@ -422,38 +416,35 @@
           <line x1="128" y1="88" x2="128" y2="196" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/>
           <circle cx="128" cy="130" r="11" fill="#94b7d1"/>
         </g></svg><span>Powder Coating</span></div>
-            <div class="ht-cell ht-mono">● BROOKFIELD, IL &nbsp;//&nbsp; 19 YEARS</div>
-            <a class="ht-call" href="tel:+17083878000">CALL 708.387.8000 ↗</a>
-          </header>
-          <main class="hud-mid">
-            <section class="hm-left">
-              <div>
-                <div class="status">SYS // 24H PLUMBING &amp; CLIMATE</div>
-                <h1>24/7 Flow &amp; Climate Rescue<br><span>Brookfield.</span></h1>
-                <p class="hm-desc">Powder Coating — 9436 W. 47 th St. Stocked local trucks, upfront flat-rate scope, and 2027 AI-indexed local authority.</p>
-              </div>
-              <div class="hud-calc">
-                <div class="hc-top"><span>SERVICE / DIAGNOSTIC BALLPARK</span><span id="cVal">1 zones/lines</span></div>
-                <div class="hc-val" id="cEst">$255 – $318</div>
-                <input type="range" min="1" max="4" value="1" oninput="updCalc(this.value)">
-                <form class="hc-form" onsubmit="return false;">
-                  <input type="tel" placeholder="Mobile # for Immediate Technician Callback">
-                  <button type="submit">DISPATCH SERVICE TECH →</button>
-                </form>
-              </div>
-            </section>
-            <aside class="hm-right">
-              <div class="cad-cell"><span>3D // PROP_POWER_COIL.GLB</span><canvas id="glb-canvas"></canvas></div>
-              <div class="img-cell">
-                <img src="media/photo_1.jpg" alt="Powder Coating"/>
-                <div class="img-tag">LOCAL VERIFIED // BROOKFIELD</div>
-              </div>
-            </aside>
-          </main>
-          <footer class="hud-bot">
-            <div class="hb-c"><div class="k">MOD // 01</div><strong>Sewer &amp; Leak Rescue</strong><span>HD camera rodding, hydro-jet &amp; pipe repair.</span></div><div class="hb-c"><div class="k">MOD // 02</div><strong>Boilers &amp; Water Heaters</strong><span>Same-day tankless, hydronic &amp; backup sumps.</span></div><div class="hb-c"><div class="k">MOD // 03</div><strong>Furnace &amp; A/C Care</strong><span>All-make heating &amp; cooling diagnostics.</span></div>
-          </footer>
-        </div>
+          <div class="mast-meta">9436 W. 47 TH ST &nbsp;•&nbsp; 19 YEARS</div>
+          <a class="call-pill" href="tel:+17083878000">TAP TO CALL: 708.387.8000</a>
+        </header>
+        <main class="poster-grid">
+          <div class="left-anchor">
+            <div class="tag">● CUSTOM FABRICATION, SIGNAGE &amp; FINISHING</div>
+            <h1>Precision Custom Fabrication<br><span>in Brookfield.</span></h1>
+            <p class="sub">Powder Coating delivers rapid, straight-talk metal construction across Brookfield, IL — backed by real local technicians, upfront estimates, and AI-verified local trust.</p>
+            <div class="acts">
+              <a class="btn-main" href="tel:+17083878000">Request Shop Quote →</a>
+              <a class="btn-sec" href="#calc">Instant Ballpark Estimator</a>
+            </div>
+          </div>
+          <div class="right-col">
+            <canvas id="glb-canvas"></canvas>
+            <div class="dispatch-card" id="calc">
+              <div class="dc-top"><span>CUSTOM FABRICATION SCOPE</span><span id="cVal">4 pieces</span></div>
+              <div class="dc-est" id="cEst">$560 – $700</div>
+              <input type="range" min="1" max="20" value="4" oninput="updCalc(this.value)">
+              <form class="dc-row" onsubmit="return false;">
+                <input type="tel" placeholder="Your Mobile # for 5-Min Callback">
+                <button type="submit">Send →</button>
+              </form>
+            </div>
+          </div>
+        </main>
+        <footer class="bottom-strip">
+          <div class="bs-cell"><strong>01 &nbsp; Commercial Signage &amp; Graphics</strong><span>Storefront signs, vehicle wraps, banners &amp; dimensional lettering.</span></div><div class="bs-cell"><strong>02 &nbsp; Industrial &amp; Custom Powder Coating</strong><span>Durable oven-cured finishes for architectural, auto &amp; metal parts.</span></div><div class="bs-cell"><strong>03 &nbsp; Fast Local Shop Turnaround</strong><span>Direct Chicagoland fabrication with crisp quality inspection.</span></div>
+        </footer>
         
     </div>
   </div>
@@ -503,7 +494,7 @@
           <div class="sf-eyebrow">Complete Capabilities</div>
           <h2 class="sf-h2">Services &amp; Specialties</h2>
           <div class="sf-svc-grid">
-            <div class="sf-svc-card"><h3>Sewer &amp; Leak Rescue</h3><p>HD camera rodding, hydro-jet &amp; pipe repair.</p><a class="sf-svc-link" href="tel:+17083878000">Dispatch Service Tech →</a></div><div class="sf-svc-card"><h3>Boilers &amp; Water Heaters</h3><p>Same-day tankless, hydronic &amp; backup sumps.</p><a class="sf-svc-link" href="tel:+17083878000">Dispatch Service Tech →</a></div><div class="sf-svc-card"><h3>Furnace &amp; A/C Care</h3><p>All-make heating &amp; cooling diagnostics.</p><a class="sf-svc-link" href="tel:+17083878000">Dispatch Service Tech →</a></div><div class="sf-svc-card"><h3>WHAT MAKES POWDER COATING SPECIALISTS DIFFERENT?</h3><p>Dedicated local what makes powder coating specialists different? tailored for clients across Brookfield &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+17083878000">Dispatch Service Tech →</a></div><div class="sf-svc-card"><h3>YELP REVIEWS</h3><p>Dedicated local yelp reviews tailored for clients across Brookfield &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+17083878000">Dispatch Service Tech →</a></div>
+            <div class="sf-svc-card"><h3>Commercial Signage &amp; Graphics</h3><p>Storefront signs, vehicle wraps, banners &amp; dimensional lettering.</p><a class="sf-svc-link" href="tel:+17083878000">Request Shop Quote →</a></div><div class="sf-svc-card"><h3>Industrial &amp; Custom Powder Coating</h3><p>Durable oven-cured finishes for architectural, auto &amp; metal parts.</p><a class="sf-svc-link" href="tel:+17083878000">Request Shop Quote →</a></div><div class="sf-svc-card"><h3>Fast Local Shop Turnaround</h3><p>Direct Chicagoland fabrication with crisp quality inspection.</p><a class="sf-svc-link" href="tel:+17083878000">Request Shop Quote →</a></div><div class="sf-svc-card"><h3>WHAT MAKES POWDER COATING SPECIALISTS DIFFERENT?</h3><p>Dedicated local what makes powder coating specialists different? tailored for clients across Brookfield &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+17083878000">Request Shop Quote →</a></div><div class="sf-svc-card"><h3>YELP REVIEWS</h3><p>Dedicated local yelp reviews tailored for clients across Brookfield &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+17083878000">Request Shop Quote →</a></div>
           </div>
         </div>
 
@@ -511,7 +502,7 @@
           <div class="sf-eyebrow">Frequently Asked Questions</div>
           <h2 class="sf-h2">Quick Answers Before You Book</h2>
           <div class="sf-faq-list">
-            <details class="sf-faq" open><summary>Do your trucks carry parts for same-day water heater or furnace repair?</summary><p>Yes — our stocked western-suburb service trucks resolve most calls on the first visit.</p></details><details class="sf-faq" ><summary>Which suburbs around Brookfield do you serve?</summary><p>We proudly serve clients across Brookfield, Riverside, Berwyn, La Grange, Oak Park, and surrounding western Chicagoland communities.</p></details><details class="sf-faq" ><summary>How do I schedule a consultation or quote?</summary><p>Use the interactive tool above, submit your mobile number for a rapid callback, or call 708.387.8000 directly.</p></details><details class="sf-faq" ><summary>Are your technicians licensed and established locally?</summary><p>Yes — Powder Coating operates locally in Illinois with full credentials and direct partner-backed standards.</p></details>
+            <details class="sf-faq" open><summary>Can you handle both one-off custom projects and commercial runs?</summary><p>Yes — call our shop or submit your specs above for a fast local turnaround quote.</p></details><details class="sf-faq" ><summary>Which suburbs around Brookfield do you serve?</summary><p>We proudly serve clients across Brookfield, Riverside, Berwyn, La Grange, Oak Park, and surrounding western Chicagoland communities.</p></details><details class="sf-faq" ><summary>How do I schedule a consultation or quote?</summary><p>Use the interactive tool above, submit your mobile number for a rapid callback, or call 708.387.8000 directly.</p></details><details class="sf-faq" ><summary>Are your technicians licensed and established locally?</summary><p>Yes — Powder Coating operates locally in Illinois with full credentials and direct partner-backed standards.</p></details>
           </div>
         </div>
 
@@ -543,8 +534,8 @@
     
     function updCalc(v) {
       const n = parseFloat(v);
-      document.getElementById('cVal').textContent = n + ' zones/lines';
-      const lo = Math.round(110 + n * 145);
+      document.getElementById('cVal').textContent = n + ' pieces';
+      const lo = Math.round(180 + n * 95);
       const hi = Math.round(lo * 1.25);
       document.getElementById('cEst').textContent = '$' + lo.toLocaleString() + ' – $' + hi.toLocaleString();
     }
