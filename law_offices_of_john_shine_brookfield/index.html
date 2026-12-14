@@ -15,8 +15,8 @@
   
     <style id="v4-kinetic-fx">
       :root {
-        --ac: #ead135;
-        --ac-r: 234; --ac-g: 209; --ac-b: 53;
+        --ac: #ead133;
+        --ac-r: 234; --ac-g: 209; --ac-b: 51;
         --mx: 50%; --my: 35%;
       }
       /* Volumetric Ambient Lighting Layer */
@@ -27,16 +27,16 @@
         position: absolute; border-radius: 50%; filter: blur(78px); opacity: 0.34;
         animation: orbFloat 11s ease-in-out infinite alternate;
       }
-      .fx-orb.o1 { width: 520px; height: 520px; top: -160px; right: -80px; background: radial-gradient(circle, rgba(234,209,53,0.9), transparent 70%); }
-      .fx-orb.o2 { width: 420px; height: 420px; bottom: -140px; left: -90px; background: radial-gradient(circle, rgba(234,209,53,0.65), transparent 72%); animation-delay: -4s; animation-duration: 14s; }
+      .fx-orb.o1 { width: 520px; height: 520px; top: -160px; right: -80px; background: radial-gradient(circle, rgba(234,209,51,0.9), transparent 70%); }
+      .fx-orb.o2 { width: 420px; height: 420px; bottom: -140px; left: -90px; background: radial-gradient(circle, rgba(234,209,51,0.65), transparent 72%); animation-delay: -4s; animation-duration: 14s; }
       .fx-beam {
         position: absolute; inset: -30% -20%;
-        background: conic-gradient(from 115deg at 72% 28%, transparent 0deg, rgba(234,209,53,0.16) 22deg, transparent 58deg, rgba(255,255,255,0.06) 76deg, transparent 120deg);
+        background: conic-gradient(from 115deg at 72% 28%, transparent 0deg, rgba(234,209,51,0.16) 22deg, transparent 58deg, rgba(255,255,255,0.06) 76deg, transparent 120deg);
         animation: beamSweep 18s linear infinite;
       }
       .fx-cursor-glow {
         position: fixed; inset: 0; pointer-events: none; z-index: 1;
-        background: radial-gradient(460px circle at var(--mx) var(--my), rgba(234,209,53,0.16), transparent 65%);
+        background: radial-gradient(460px circle at var(--mx) var(--my), rgba(234,209,51,0.16), transparent 65%);
       }
       body > *:not(.fx-ambient):not(.fx-cursor-glow):not(.fx-toast) { position: relative; z-index: 2; }
 
@@ -53,13 +53,13 @@
         100% { transform: translateX(260%) skewX(-24deg); }
       }
       @keyframes pulseBeacon {
-        0% { box-shadow: 0 0 0 0 rgba(234,209,53,0.75); }
-        70% { box-shadow: 0 0 0 11px rgba(234,209,53,0); }
-        100% { box-shadow: 0 0 0 0 rgba(234,209,53,0); }
+        0% { box-shadow: 0 0 0 0 rgba(234,209,51,0.75); }
+        70% { box-shadow: 0 0 0 11px rgba(234,209,51,0); }
+        100% { box-shadow: 0 0 0 0 rgba(234,209,51,0); }
       }
       @keyframes borderGlow {
-        0%, 100% { border-color: rgba(234,209,53,0.45); }
-        50% { border-color: rgba(234,209,53,0.95); }
+        0%, 100% { border-color: rgba(234,209,51,0.45); }
+        50% { border-color: rgba(234,209,51,0.95); }
       }
 
       /* Live Pulsing Status Beacon */
@@ -80,8 +80,8 @@
         box-shadow:
           0 1px 0 rgba(255,255,255,0.48) inset,
           0 -2px 0 rgba(0,0,0,0.26) inset,
-          0 10px 26px -4px rgba(234,209,53,0.58),
-          0 0 0 1px rgba(234,209,53,0.55) !important;
+          0 10px 26px -4px rgba(234,209,51,0.58),
+          0 0 0 1px rgba(234,209,51,0.55) !important;
         transition: transform 0.22s cubic-bezier(0.22,1,0.36,1), box-shadow 0.22s ease, filter 0.22s ease !important;
         will-change: transform;
       }
@@ -101,8 +101,8 @@
         box-shadow:
           0 1px 0 rgba(255,255,255,0.62) inset,
           0 -2px 0 rgba(0,0,0,0.22) inset,
-          0 16px 36px -4px rgba(234,209,53,0.82),
-          0 0 22px rgba(234,209,53,0.55) !important;
+          0 16px 36px -4px rgba(234,209,51,0.82),
+          0 0 22px rgba(234,209,51,0.55) !important;
       }
       .btn-pop:active, .call-pill:active, .btn-main:active, .dc-row button:active, .cb-form button:active, .est-cell button:active, .c-row button:active, .hc-form button:active {
         transform: translateY(1px) scale(0.985) !important;
@@ -116,7 +116,7 @@
       .btn-sec:hover {
         transform: translateY(-2px);
         border-color: var(--ac) !important;
-        box-shadow: 0 0 24px rgba(234,209,53,0.38), 0 12px 28px rgba(0,0,0,0.5);
+        box-shadow: 0 0 24px rgba(234,209,51,0.38), 0 12px 28px rgba(0,0,0,0.5);
       }
 
       /* LUMINOUS GLASS & RIM-LIT INTERACTIVE CARDS */
@@ -125,7 +125,7 @@
         box-shadow:
           0 1px 0 rgba(255,255,255,0.18) inset,
           0 22px 54px -14px rgba(0,0,0,0.72),
-          0 0 36px -10px rgba(234,209,53,0.34) !important;
+          0 0 36px -10px rgba(234,209,51,0.34) !important;
         animation: borderGlow 4.5s ease-in-out infinite;
         transition: transform 0.28s cubic-bezier(0.22,1,0.36,1), box-shadow 0.28s ease;
       }
@@ -134,12 +134,12 @@
         box-shadow:
           0 1px 0 rgba(255,255,255,0.26) inset,
           0 28px 64px -12px rgba(0,0,0,0.85),
-          0 0 46px -6px rgba(234,209,53,0.52) !important;
+          0 0 46px -6px rgba(234,209,51,0.52) !important;
       }
 
       /* Luminous Price Readout Glow */
       #cEst {
-        text-shadow: 0 0 24px rgba(234,209,53,0.55);
+        text-shadow: 0 0 24px rgba(234,209,51,0.55);
         transition: transform 0.16s ease, color 0.16s ease;
       }
       #cEst.pop-tick { transform: scale(1.045); color: var(--ac); }
@@ -149,17 +149,17 @@
         -webkit-appearance: none; appearance: none; height: 8px; border-radius: 999px;
         background: linear-gradient(90deg, var(--ac) 0%, var(--ac) var(--pct, 42%), rgba(255,255,255,0.16) var(--pct, 42%));
         outline: none; cursor: pointer;
-        box-shadow: 0 0 14px rgba(234,209,53,0.35);
+        box-shadow: 0 0 14px rgba(234,209,51,0.35);
       }
       input[type=range]::-webkit-slider-thumb {
         -webkit-appearance: none; width: 22px; height: 22px; border-radius: 50%;
         background: #ffffff; border: 3px solid var(--ac);
-        box-shadow: 0 0 0 4px rgba(234,209,53,0.28), 0 4px 14px rgba(0,0,0,0.45);
+        box-shadow: 0 0 0 4px rgba(234,209,51,0.28), 0 4px 14px rgba(0,0,0,0.45);
         transition: transform 0.16s ease, box-shadow 0.16s ease;
       }
       input[type=range]::-webkit-slider-thumb:hover {
         transform: scale(1.22);
-        box-shadow: 0 0 0 7px rgba(234,209,53,0.42), 0 6px 18px rgba(0,0,0,0.55);
+        box-shadow: 0 0 0 7px rgba(234,209,51,0.42), 0 6px 18px rgba(0,0,0,0.55);
       }
 
       /* Subtle Card Hover Elevation on Bottom Service Strips */
@@ -167,7 +167,7 @@
         transition: background 0.25s ease, transform 0.25s ease;
       }
       .bs-cell:hover, .bf:hover, .hb-c:hover {
-        background: rgba(234,209,53,0.10);
+        background: rgba(234,209,51,0.10);
         transform: translateY(-2px);
       }
       .svc-item:hover, .cb:hover {
@@ -176,17 +176,17 @@
 
       /* Glowing Photo Frames & 3D Stage Backlight */
       .print-frame, .photo-cell, .arch-photo, .img-cell {
-        box-shadow: 0 24px 56px -14px rgba(0,0,0,0.68), 0 0 28px -8px rgba(234,209,53,0.28);
+        box-shadow: 0 24px 56px -14px rgba(0,0,0,0.68), 0 0 28px -8px rgba(234,209,51,0.28);
         transition: transform 0.35s ease, box-shadow 0.35s ease;
       }
       .print-frame:hover, .photo-cell:hover, .arch-photo:hover {
         transform: translateY(-4px) scale(1.012);
-        box-shadow: 0 30px 68px -12px rgba(0,0,0,0.82), 0 0 40px -4px rgba(234,209,53,0.46);
+        box-shadow: 0 30px 68px -12px rgba(0,0,0,0.82), 0 0 40px -4px rgba(234,209,51,0.46);
       }
 
       /* Headline Accent Luminescence */
       h1 span, h1 em {
-        text-shadow: 0 0 34px rgba(234,209,53,0.52);
+        text-shadow: 0 0 34px rgba(234,209,51,0.52);
       }
 
       /* Live Dispatch Confirmation Toast */
@@ -195,7 +195,7 @@
         background: rgba(9, 14, 24, 0.94); color: #f8fafc;
         border: 1px solid var(--ac); border-left: 4px solid var(--ac);
         padding: 14px 20px; border-radius: 10px; font-size: 13.5px; font-weight: 700;
-        box-shadow: 0 18px 44px rgba(0,0,0,0.55), 0 0 26px rgba(234,209,53,0.45);
+        box-shadow: 0 18px 44px rgba(0,0,0,0.55), 0 0 26px rgba(234,209,51,0.45);
         transform: translateY(120%); opacity: 0; pointer-events: none;
         transition: transform 0.35s cubic-bezier(0.22,1,0.36,1), opacity 0.35s ease;
       }
@@ -262,7 +262,7 @@
       }
       .sf-info-card:hover {
         transform: translateY(-3px);
-        box-shadow: 0 18px 42px -10px rgba(234,209,53,0.35);
+        box-shadow: 0 18px 42px -10px rgba(234,209,51,0.35);
       }
       .sf-info-lbl {
         font-size: 11px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase;
@@ -296,9 +296,9 @@
       .sf-towns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
       .sf-town {
         font-size: 12px; font-weight: 700; padding: 6px 12px; border-radius: 999px;
-        background: rgba(234,209,53,0.14);
+        background: rgba(234,209,51,0.14);
         color: #e2e8f0;
-        border: 1px solid rgba(234,209,53,0.32);
+        border: 1px solid rgba(234,209,51,0.32);
       }
       .sf-cred-box {
         background: rgba(15,21,34,0.88);
@@ -329,7 +329,7 @@
       .sf-svc-card:hover {
         transform: translateY(-4px);
         border-color: var(--ac);
-        box-shadow: 0 20px 44px -12px rgba(234,209,53,0.34);
+        box-shadow: 0 20px 44px -12px rgba(234,209,51,0.34);
       }
       .sf-svc-card h3 { font-size: 18px; font-weight: 800; margin-bottom: 8px; color: #ffffff; }
       .sf-svc-card p { font-size: 14px; line-height: 1.55; color: #94a3b8; margin-bottom: 14px; }
@@ -341,7 +341,7 @@
         border: 1px solid rgba(148,163,184,0.18);
         border-radius: 12px; padding: 18px 22px;
       }
-      details.sf-faq[open] { border-color: var(--ac); box-shadow: 0 12px 30px -10px rgba(234,209,53,0.24); }
+      details.sf-faq[open] { border-color: var(--ac); box-shadow: 0 12px 30px -10px rgba(234,209,51,0.24); }
       details.sf-faq summary {
         cursor: pointer; font-weight: 800; font-size: 15.5px; list-style: none;
         display: flex; justify-content: space-between; align-items: center;
@@ -382,39 +382,39 @@
           .mast{display:flex;justify-content:space-between;align-items:center;padding:24px 44px;border-bottom:1px solid rgba(255,255,255,0.12);}
           .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:18px;letter-spacing:-0.3px;}
           .mast-meta{font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#cbd5e1;letter-spacing:0.6px;}
-          .call-pill{background:#ead135;color:#090c12;text-decoration:none;padding:10px 20px;border-radius:4px;font-weight:800;font-size:13.5px;}
+          .call-pill{background:#ead133;color:#090c12;text-decoration:none;padding:10px 20px;border-radius:4px;font-weight:800;font-size:13.5px;}
           .poster-grid{display:grid;grid-template-columns:1.25fr 0.75fr;height:668px;padding:0 44px;align-items:end;}
           .left-anchor{padding-bottom:36px;}
-          .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#ead135;letter-spacing:1.4px;margin-bottom:14px;text-transform:uppercase;}
+          .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#ead133;letter-spacing:1.4px;margin-bottom:14px;text-transform:uppercase;}
           h1{font-family:'Syne',sans-serif;font-size:58px;line-height:0.98;letter-spacing:-1.8px;margin-bottom:18px;max-width:680px;}
-          h1 span{color:#ead135;}
+          h1 span{color:#ead133;}
           .sub{font-size:15.5px;color:#cbd5e1;max-width:540px;line-height:1.55;margin-bottom:24px;}
           .acts{display:flex;gap:14px;align-items:center;}
-          .btn-main{background:#ead135;color:#090c12;text-decoration:none;padding:14px 26px;font-weight:800;font-size:14px;border-radius:4px;}
+          .btn-main{background:#ead133;color:#090c12;text-decoration:none;padding:14px 26px;font-weight:800;font-size:14px;border-radius:4px;}
           .btn-sec{border:1px solid rgba(255,255,255,0.35);color:#fff;text-decoration:none;padding:13px 22px;font-weight:700;font-size:14px;border-radius:4px;background:rgba(0,0,0,0.45);}
           .right-col{display:flex;flex-direction:column;justify-content:space-between;height:100%;padding:12px 0 36px;align-items:flex-end;}
           #glb-canvas{width:410px;height:330px;}
-          .dispatch-card{width:100%;background:rgba(9,12,19,0.86);backdrop-filter:blur(16px);border:1px solid rgba(234,209,53,0.45);border-left:4px solid #ead135;padding:20px 22px;border-radius:6px;}
-          .dc-top{font-family:'JetBrains Mono',monospace;font-size:11px;color:#ead135;margin-bottom:8px;display:flex;justify-content:space-between;}
+          .dispatch-card{width:100%;background:rgba(9,12,19,0.86);backdrop-filter:blur(16px);border:1px solid rgba(234,209,51,0.45);border-left:4px solid #ead133;padding:20px 22px;border-radius:6px;}
+          .dc-top{font-family:'JetBrains Mono',monospace;font-size:11px;color:#ead133;margin-bottom:8px;display:flex;justify-content:space-between;}
           .dc-est{font-size:26px;font-weight:800;color:#fff;margin:6px 0 10px;}
-          input[type=range]{width:100%;accent-color:#ead135;margin-bottom:12px;}
+          input[type=range]{width:100%;accent-color:#ead133;margin-bottom:12px;}
           .dc-row{display:flex;gap:8px;}
           .dc-row input{flex:1;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.2);color:#fff;padding:9px 11px;border-radius:4px;font-size:13px;}
-          .dc-row button{background:#ead135;color:#090c12;border:none;padding:9px 16px;font-weight:800;border-radius:4px;font-size:13px;cursor:pointer;}
+          .dc-row button{background:#ead133;color:#090c12;border:none;padding:9px 16px;font-weight:800;border-radius:4px;font-size:13px;cursor:pointer;}
           .bottom-strip{position:absolute;bottom:0;left:0;right:0;height:96px;background:rgba(6,8,13,0.94);border-top:1px solid rgba(255,255,255,0.12);display:grid;grid-template-columns:repeat(3,1fr);}
           .bs-cell{padding:18px 44px;border-right:1px solid rgba(255,255,255,0.1);}
           .bs-cell strong{display:block;font-size:14.5px;color:#fff;margin-bottom:3px;}
           .bs-cell span{font-size:12.5px;color:#94a3b8;}
         </style>
         <header class="mast">
-          <div class="brand"><svg width="42" height="42" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;filter:drop-shadow(0 5px 14px rgba(234,209,53,0.42));" aria-label="Law Offices of John Shine graphic logo"><defs><linearGradient id="g23420953" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#7e701c"/><stop offset="100%" stop-color="#0f172a"/></linearGradient></defs><rect x="6" y="6" width="244" height="244" rx="56" fill="url(#g23420953)" stroke="#ead135" stroke-width="10"/><g transform="translate(24,24) scale(0.81)">
-          <path d="M128 24 C178 52 214 102 214 156 C214 196 184 224 148 228 C166 196 168 148 128 96 C88 148 90 196 108 228 C72 224 42 196 42 156 C42 102 78 52 128 24 Z" fill="#ead135" stroke="#f5eaa4" stroke-width="5"/>
-          <path d="M36 144 C54 114 82 98 112 96 C92 124 88 156 100 186 C64 182 42 166 36 144 Z" fill="#f5eaa4" opacity="0.9"/>
-          <path d="M220 144 C202 114 174 98 144 96 C164 124 168 156 156 186 C192 182 214 166 220 144 Z" fill="#f5eaa4" opacity="0.9"/>
+          <div class="brand"><svg width="42" height="42" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;filter:drop-shadow(0 5px 14px rgba(234,209,51,0.42));" aria-label="Law Offices of John Shine graphic logo"><defs><linearGradient id="g23420951" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#7e701b"/><stop offset="100%" stop-color="#0f172a"/></linearGradient></defs><rect x="6" y="6" width="244" height="244" rx="56" fill="url(#g23420951)" stroke="#ead133" stroke-width="10"/><g transform="translate(24,24) scale(0.81)">
+          <path d="M128 24 C178 52 214 102 214 156 C214 196 184 224 148 228 C166 196 168 148 128 96 C88 148 90 196 108 228 C72 224 42 196 42 156 C42 102 78 52 128 24 Z" fill="#ead133" stroke="#f5eaa3" stroke-width="5"/>
+          <path d="M36 144 C54 114 82 98 112 96 C92 124 88 156 100 186 C64 182 42 166 36 144 Z" fill="#f5eaa3" opacity="0.9"/>
+          <path d="M220 144 C202 114 174 98 144 96 C164 124 168 156 156 186 C192 182 214 166 220 144 Z" fill="#f5eaa3" opacity="0.9"/>
         
-          <path d="M128 66 C150 96 158 134 146 174 L128 198 L110 174 C98 134 106 96 128 66 Z" fill="#7e701c" stroke="#ffffff" stroke-width="5"/>
+          <path d="M128 66 C150 96 158 134 146 174 L128 198 L110 174 C98 134 106 96 128 66 Z" fill="#7e701b" stroke="#ffffff" stroke-width="5"/>
           <line x1="128" y1="88" x2="128" y2="196" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/>
-          <circle cx="128" cy="130" r="11" fill="#f5eaa4"/>
+          <circle cx="128" cy="130" r="11" fill="#f5eaa3"/>
         </g></svg><span>Law Offices of John Shine</span></div>
           <div class="mast-meta">8500 BROOKFIELD AVE, BROOKFIELD, IL 60513 &nbsp;•&nbsp; LOCALLY OWNED &amp; OPERATED</div>
           <a class="call-pill" href="tel:+13122911024">TAP TO CALL: +1-312-291-1024</a>
@@ -423,7 +423,7 @@
           <div class="left-anchor">
             <div class="tag">● COUNSEL &amp; LEGAL REPRESENTATION</div>
             <h1>Decisive Legal Counsel<br><span>in Brookfield.</span></h1>
-            <p class="sub">Law Offices of John Shine delivers rapid, straight-talk law firm across Brookfield, IL — backed by real local technicians, upfront estimates, and AI-verified local trust.</p>
+            <p class="sub">Law Offices of John Shine delivers decisive, plain-English legal representation across Brookfield, IL — backed by direct partner counsel, transparent fee structures, and confidential case strategy.</p>
             <div class="acts">
               <a class="btn-main" href="tel:+13122911024">Book Case Review →</a>
               <a class="btn-sec" href="#calc">Instant Ballpark Estimator</a>
@@ -457,7 +457,7 @@
             <div class="sf-info-val"><a href="tel:+13122911024">+1-312-291-1024</a></div>
           </div>
           <div class="sf-info-card">
-            <div class="sf-info-lbl">Location &amp; Service Hub</div>
+            <div class="sf-info-lbl">Location &amp; Office</div>
             <div class="sf-info-val">8500 Brookfield Ave, Brookfield, IL 60513</div>
           </div>
           <div class="sf-info-card">
@@ -475,15 +475,15 @@
           <h2 class="sf-h2">Trusted Law Firm in Brookfield, IL</h2>
           <div class="sf-about-grid">
             <div>
-              <p class="sf-about-p">Law Offices of John Shine is a trusted, locally owned &amp; operated law firm provider proudly serving homeowners and commercial properties throughout Brookfield, IL and surrounding western Chicagoland communities. Every project is backed by transparent upfront estimates, real local technicians, and direct accountability.</p>
-              <p class="sf-about-p">Whether you need immediate dispatch or a scheduled walkthrough, our Brookfield crew arrives prepared, communicates clearly, and stands behind every job.</p>
+              <p class="sf-about-p">Law Offices of John Shine is a trusted, locally owned &amp; operated law firm proudly serving clients throughout Brookfield, IL and surrounding western Chicagoland communities. Every engagement is backed by clear communication, experienced local professionals, and direct accountability.</p>
+              <p class="sf-about-p">Whether you're scheduling a private consultation or need direct guidance, our Brookfield team communicates clearly and stands behind every detail.</p>
               <div class="sf-towns">
                 <span class="sf-town">Brookfield, IL</span><span class="sf-town">Riverside, IL</span><span class="sf-town">Berwyn, IL</span><span class="sf-town">La Grange, IL</span><span class="sf-town">Oak Park, IL</span><span class="sf-town">Elmhurst, IL</span><span class="sf-town">Hinsdale, IL</span>
               </div>
             </div>
             <div class="sf-cred-box">
-              <div class="sf-cred-item"><span class="sf-check">✓</span><div><strong>Locally Owned &amp; Operated</strong><br><span style="font-size:13px;opacity:0.78;">Real local technicians serving Brookfield</span></div></div>
-              <div class="sf-cred-item"><span class="sf-check">✓</span><div><strong>Upfront Written Scope</strong><br><span style="font-size:13px;opacity:0.78;">Clear pricing before any work begins</span></div></div>
+              <div class="sf-cred-item"><span class="sf-check">✓</span><div><strong>Locally Owned &amp; Operated</strong><br><span style="font-size:13px;opacity:0.78;">Experienced local professionals serving Brookfield</span></div></div>
+              <div class="sf-cred-item"><span class="sf-check">✓</span><div><strong>Transparent Upfront Scope</strong><br><span style="font-size:13px;opacity:0.78;">Clear expectations before anything begins</span></div></div>
               <div class="sf-cred-item"><span class="sf-check">✓</span><div><strong>1-Tap Mobile &amp; Fast Callback</strong><br><span style="font-size:13px;opacity:0.78;">Direct desk at +1-312-291-1024</span></div></div>
               <div class="sf-cred-item"><span class="sf-check">✓</span><div><strong>2027 AI &amp; Maps Verified</strong><br><span style="font-size:13px;opacity:0.78;">Structured LocalBusiness &amp; FAQPage AEO Schema</span></div></div>
             </div>
@@ -494,7 +494,7 @@
           <div class="sf-eyebrow">Complete Capabilities</div>
           <h2 class="sf-h2">Services &amp; Specialties</h2>
           <div class="sf-svc-grid">
-            <div class="sf-svc-card"><h3>Direct Partner Counsel</h3><p>Work directly with experienced local attorneys — never passed to a call center.</p><a class="sf-svc-link" href="tel:+13122911024">Request Estimate →</a></div><div class="sf-svc-card"><h3>Clear Case Strategy</h3><p>Plain-English roadmap, transparent fee options &amp; rapid court responsiveness.</p><a class="sf-svc-link" href="tel:+13122911024">Request Estimate →</a></div><div class="sf-svc-card"><h3>Protected Confidentiality</h3><p>Private consultations in-person or by phone across western Chicagoland.</p><a class="sf-svc-link" href="tel:+13122911024">Request Estimate →</a></div><div class="sf-svc-card"><h3>Attorney</h3><p>Dedicated local attorney performed to spec across Brookfield &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+13122911024">Request Estimate →</a></div><div class="sf-svc-card"><h3>John F. Shine</h3><p>Dedicated local john f. shine performed to spec across Brookfield &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+13122911024">Request Estimate →</a></div><div class="sf-svc-card"><h3>Practice Areas</h3><p>Dedicated local practice areas performed to spec across Brookfield &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+13122911024">Request Estimate →</a></div>
+            <div class="sf-svc-card"><h3>Direct Partner Counsel</h3><p>Work directly with experienced local attorneys — never passed to a call center.</p><a class="sf-svc-link" href="tel:+13122911024">Book Case Review →</a></div><div class="sf-svc-card"><h3>Clear Case Strategy</h3><p>Plain-English roadmap, transparent fee options &amp; rapid court responsiveness.</p><a class="sf-svc-link" href="tel:+13122911024">Book Case Review →</a></div><div class="sf-svc-card"><h3>Protected Confidentiality</h3><p>Private consultations in-person or by phone across western Chicagoland.</p><a class="sf-svc-link" href="tel:+13122911024">Book Case Review →</a></div><div class="sf-svc-card"><h3>Attorney</h3><p>Dedicated local attorney tailored for clients across Brookfield &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+13122911024">Book Case Review →</a></div><div class="sf-svc-card"><h3>John F. Shine</h3><p>Dedicated local john f. shine tailored for clients across Brookfield &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+13122911024">Book Case Review →</a></div><div class="sf-svc-card"><h3>Practice Areas</h3><p>Dedicated local practice areas tailored for clients across Brookfield &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+13122911024">Book Case Review →</a></div>
           </div>
         </div>
 
@@ -502,7 +502,7 @@
           <div class="sf-eyebrow">Frequently Asked Questions</div>
           <h2 class="sf-h2">Quick Answers Before You Book</h2>
           <div class="sf-faq-list">
-            <details class="sf-faq" open><summary>Do you offer a confidential initial consultation?</summary><p>Yes — call our office or submit the private request form above to speak directly with an attorney.</p></details><details class="sf-faq" ><summary>Which suburbs around Brookfield do you serve?</summary><p>We dispatch daily across Brookfield, Riverside, Berwyn, La Grange, Oak Park, and surrounding western Chicagoland communities.</p></details><details class="sf-faq" ><summary>How do I get an upfront written estimate?</summary><p>Use the live ballpark estimator above, submit your mobile number for a rapid callback, or call +1-312-291-1024 directly for a clear, no-surprise quote.</p></details><details class="sf-faq" ><summary>Are your technicians licensed and insured locally?</summary><p>Yes — Law Offices of John Shine operates locally in Illinois with full liability coverage and direct owner-backed workmanship standards.</p></details>
+            <details class="sf-faq" open><summary>Do you offer a confidential initial consultation?</summary><p>Yes — call our office or submit the private request form above to speak directly with an attorney.</p></details><details class="sf-faq" ><summary>Which suburbs around Brookfield do you serve?</summary><p>We proudly serve clients across Brookfield, Riverside, Berwyn, La Grange, Oak Park, and surrounding western Chicagoland communities.</p></details><details class="sf-faq" ><summary>How do I schedule a consultation or quote?</summary><p>Use the interactive tool above, submit your mobile number for a rapid callback, or call +1-312-291-1024 directly.</p></details><details class="sf-faq" ><summary>Are your professionals licensed and established locally?</summary><p>Yes — Law Offices of John Shine operates locally in Illinois with full credentials and direct partner-backed standards.</p></details>
           </div>
         </div>
 
@@ -557,8 +557,8 @@
       const camera = new THREE.PerspectiveCamera(34, W / H, 0.1, 100);
       camera.position.set(0, 0.06, 5.4);
 
-      const accentInt = parseInt("ead135", 16);
-      const accent2Int = parseInt("85e032", 16);
+      const accentInt = parseInt("ead133", 16);
+      const accent2Int = parseInt("84e030", 16);
       const isLight = false;
       const KIND = "scales_of_justice";
 
