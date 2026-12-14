@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acorn Design Group — Landscape Design in Hinsdale, IL</title>
+  <meta name="description" content="Acorn Design Group delivers landscape design across Hinsdale, IL and western Chicagoland. Call 630.504.8207.">
+  <link rel="canonical" href="https://www.acorndesigngroup.net/index.html">
+  <meta property="og:title" content="Acorn Design Group — Hinsdale, IL">
+  <meta property="og:description" content="Landscape Design in Hinsdale, IL. Call 630.504.8207.">
+  <meta name="theme-color" content="#93b70e">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=zodiak@400,401,700&amp;display=swap">
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&amp;display=swap">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "name": "Acorn Design Group", "description": "Landscape Design in Hinsdale, IL", "telephone": "630.504.8207", "email": "info@acorndesigngroup.net", "url": "https://www.acorndesigngroup.net/index.html", "areaServed": ["Hinsdale", "Western Springs", "Clarendon Hills", "Oak Park", "Indian Head Park", "La Grange", "Burr Ridge", "Oak Brook"], "address": {"@type": "PostalAddress", "addressLocality": "Hinsdale", "addressRegion": "IL", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.878, "longitude": -87.63}, "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Landscape design"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Custom stone masonry"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Drainage management"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Outdoor living"}}], "foundingDate": "1988"}</script>
+  <script src="../assets/three.min.js"></script>
+  <script src="../assets/gsap.min.js"></script>
+  <style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;min-height:100%;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--focus,currentColor);outline-offset:3px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+canvas.stage3d{display:block;pointer-events:none}
+
+:root{--bg:#f4f3ee;--ink:#1e2a20;--acc:#7fa35b;--acc2:#3f5f35;--surf:#ffffff;--mute:#56604f;--on-acc:#0d0e10;--rule:rgba(0,0,0,.12);--r:4px;--focus:#7fa35b}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:'Switzer','Segoe UI',sans-serif;overflow-x:hidden}
+.wrap{max-width:1280px;margin:0 auto;padding:0 48px}
+h1,h2,h3,.disp{font-family:'Zodiak',Georgia,sans-serif}
+em{font-style:italic;color:var(--acc2)}
+.top{position:relative;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:24px;height:78px;padding:0 44px;background:var(--bg);border-bottom:1px solid var(--rule)}
+.logo-img{height:48px;width:auto;max-width:230px;object-fit:contain}
+.wordmark{font-family:'Zodiak',sans-serif;font-weight:400;font-size:22px;text-transform:none}
+.nav{display:flex;gap:26px;font-size:14.5px;font-weight:500}.nav a{padding:6px 0;border-bottom:2px solid transparent}.nav a:hover{border-color:var(--acc)}
+.top-r{display:flex;align-items:center;gap:16px}.hours{font-size:12px;color:var(--mute);max-width:15ch;line-height:1.25;text-align:right}
+.ph{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:16px;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;gap:9px;height:50px;padding:0 24px;border-radius:999px;font-weight:600;font-size:15px;white-space:nowrap;transition:transform .16s ease-out,box-shadow .2s cubic-bezier(.2,.7,.2,1)}
+.btn:active{transform:scale(.97)}.btn-acc{background:var(--acc);color:var(--on-acc)}.btn-acc:hover{transform:translateY(-1px);box-shadow:0 12px 26px -14px var(--acc)}
+.btn-line{border:1.5px solid currentColor}.top .btn{height:44px}
+.eyebrow{font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--acc2);margin-bottom:16px}
+h1 .kick{display:block;font-family:'Switzer',sans-serif;font-size:15px;font-weight:600;color:var(--mute);margin-bottom:10px;letter-spacing:.01em;text-transform:none}
+h1 .big{display:block;font-weight:400;font-size:clamp(46px,8.6vh,84px);line-height:1.0;letter-spacing:-.02em;text-transform:none}
+.lead{font-size:17px;line-height:1.6;color:var(--mute);max-width:46ch;margin:18px 0 24px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.facts{list-style:none;display:flex;gap:30px;margin-top:max(22px,3.4vh);padding-top:16px;border-top:1px solid var(--rule)}
+.facts b{display:block;font-family:'Zodiak',sans-serif;font-weight:400;font-size:22px;line-height:1.1;text-transform:none}.facts span{font-size:12.5px;color:var(--mute)}
+.hero{position:relative;height:calc(100vh - 78px);min-height:560px;overflow:hidden}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+/* fullbleed */
+.h-full .hf-ph{position:absolute;inset:0}.hf-canvas{position:absolute;inset:0;width:100%;height:100%}.h-full .hf-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.72),rgba(0,0,0,.35) 45%,rgba(0,0,0,0) 70%),linear-gradient(0deg,rgba(0,0,0,.55),transparent 40%)}
+.h-full .copy{position:absolute;left:48px;bottom:max(48px,7vh);max-width:640px;color:#fff}.h-full .copy .lead,.h-full h1 .kick,.h-full .facts span{color:rgba(255,255,255,.82)}.h-full .facts{border-color:rgba(255,255,255,.25)}.h-full .eyebrow{color:#fff;opacity:.92}.h-full em{color:#fff;text-decoration:underline;text-decoration-color:var(--acc);text-decoration-thickness:.09em;text-underline-offset:.1em}
+/* split */
+.h-split{display:grid;grid-template-columns:1fr 1fr}.hs-panel{background:var(--acc2);color:#ffffff;display:flex;align-items:center;padding:0 56px;position:relative;z-index:2}
+.h-split .copy .lead,.h-split h1 .kick,.h-split .facts span{color:inherit;opacity:.82}.h-split .eyebrow,.h-split em{color:inherit}.h-split .facts{border-color:currentColor}.h-split .btn-acc{background:var(--acc);color:var(--on-acc)}
+.hs-ph{position:relative;overflow:hidden}
+/* type */
+.h-type{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:40px;padding:0 48px}.ht-word{position:absolute;left:-1vw;right:-1vw;bottom:-4vh;font-family:'Zodiak',sans-serif;font-weight:400;font-size:min(30vw,44vh);line-height:.8;letter-spacing:-.04em;text-transform:none;color:var(--acc);opacity:.13;white-space:nowrap;pointer-events:none}
+.h-type .copy{position:relative;z-index:2}.ht-arch{position:relative;z-index:2;height:min(82%,640px);border-radius:999px 999px var(--r) var(--r);overflow:hidden;box-shadow:0 30px 60px -36px rgba(0,0,0,.6)}
+/* mosaic */
+.h-mosaic{display:grid;grid-template-columns:1fr;}.hm-grid{position:absolute;inset:0;display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:1fr 1fr;gap:6px}.mt{overflow:hidden}.mt0{grid-row:span 2}.mt3{grid-column:span 1}
+.hm-card{position:absolute;left:48px;bottom:48px;max-width:600px;background:var(--bg);padding:34px 36px;border-radius:var(--r);box-shadow:0 30px 60px -30px rgba(0,0,0,.55);z-index:2}
+.hm-card h1 .big{font-size:clamp(40px,6.4vh,62px)}.hm-card .lead{margin:14px 0 20px;font-size:16px}
+/* crew */
+.h-crew{display:flex;flex-direction:column;justify-content:flex-end;padding:0 48px 40px}.hc-name{position:absolute;top:2vh;left:44px;right:44px;font-family:'Zodiak',sans-serif;font-weight:400;font-size:min(12.5vw,22vh);line-height:.85;letter-spacing:-.03em;text-transform:none;color:var(--acc2);white-space:nowrap;overflow:hidden}
+.hc-row{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:end}.hc-ph{height:min(52vh,470px);border-radius:var(--r);overflow:hidden;position:relative}.hc-ph figcaption{position:absolute;left:12px;bottom:12px;background:var(--bg);padding:6px 10px;border-radius:4px;font-size:13px}
+.h-crew .lead{margin:12px 0 18px}.h-crew h1 .big{font-size:clamp(36px,5.4vh,54px)}
+/* ledger */
+.h-ledger{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:0 48px}.hl-side{position:relative;height:min(84%,640px);display:flex;flex-direction:column;justify-content:flex-end}
+.hl-num{font-family:'Zodiak',sans-serif;font-weight:400;font-size:min(15vw,24vh);line-height:.82;letter-spacing:-.04em;color:var(--acc2);font-variant-numeric:tabular-nums}.hl-lbl{font-size:15px;font-weight:600;color:var(--mute);margin:8px 0 18px}
+.hl-ph{flex:1;min-height:0;border-radius:var(--r);overflow:hidden}
+/* before/after */
+.h-ba{display:grid;grid-template-columns:.95fr 1.05fr;gap:48px;align-items:center;padding:0 48px}.ba{position:relative;height:min(78%,600px);border-radius:var(--r);overflow:hidden;user-select:none}
+.ba img{position:absolute;inset:0}.ba-before{position:absolute;inset:0;width:50%;overflow:hidden;border-right:3px solid #fff}.ba-before img{width:var(--baw,100%);max-width:none;height:100%}
+.ba-tag{position:absolute;top:14px;padding:6px 12px;border-radius:999px;background:rgba(0,0,0,.6);color:#fff;font-size:12.5px;font-weight:600;letter-spacing:.06em}.ba-tag.l{left:14px}.ba-tag.r{right:14px}
+.ba-handle{position:absolute;top:50%;left:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:#fff;box-shadow:0 6px 18px rgba(0,0,0,.35);display:grid;place-items:center;pointer-events:none}.ba-handle span{width:16px;height:2px;background:var(--ink);box-shadow:0 -5px 0 var(--ink),0 5px 0 var(--ink)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize}
+/* coupon (for clients without photos) */
+.h-coupon{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:0 48px}.hcp-bg{position:absolute;right:-2vw;top:-6vh;font-family:'Zodiak',sans-serif;font-weight:400;font-size:min(40vw,62vh);line-height:.8;color:var(--acc);opacity:.07;pointer-events:none;letter-spacing:-.05em}
+.h-coupon .copy{position:relative;z-index:2}.cp{position:relative;z-index:2;justify-self:center;width:min(100%,460px);transform:rotate(-2.5deg)}
+.cp-in{background:var(--surf);border:2.5px dashed var(--acc);border-radius:18px;padding:40px 38px 34px;text-align:center;box-shadow:0 34px 60px -34px rgba(0,0,0,.55);
+  -webkit-mask:radial-gradient(circle 18px at 0 50%,transparent 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 18px at 100% 50%,transparent 98%,#000) right/51% 100% no-repeat;
+  mask:radial-gradient(circle 18px at 0 50%,transparent 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 18px at 100% 50%,transparent 98%,#000) right/51% 100% no-repeat}
+.cp-k{font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}.cp-big{font-family:'Zodiak',sans-serif;font-weight:400;font-size:clamp(64px,11vh,108px);line-height:.95;color:var(--acc);margin:10px 0 6px;letter-spacing:-.02em;text-transform:none}
+.cp-line{font-size:18px;font-weight:600}.cp-ph{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:14px 26px;border-radius:999px;background:var(--acc);color:var(--on-acc);font-weight:700;font-size:20px}
+.cp-fine{margin-top:14px;font-size:12.5px;color:var(--mute)}.cp-stamp{position:absolute;top:-26px;right:-18px;width:96px;height:96px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-family:'Zodiak',sans-serif;font-weight:400;font-size:24px;transform:rotate(12deg)}
+/* band */
+.h-band .hb-band{position:absolute;left:0;top:0;bottom:0;width:56%;background:var(--acc2);color:#ffffff;clip-path:polygon(0 0,100% 0,82% 100%,0 100%);display:flex;align-items:center;padding:0 12% 0 48px;z-index:2}
+.h-band .copy .lead,.h-band h1 .kick,.h-band .facts span{color:inherit;opacity:.82}.h-band .eyebrow,.h-band em{color:var(--acc)}.h-band .facts{border-color:currentColor}.hb-ph{position:absolute;inset:0 0 0 38%}
+/* sections */
+.sec{padding:104px 0}.sec-h{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:44px}
+.sec-h h2,.about h2{font-weight:400;font-size:clamp(36px,4.4vw,58px);line-height:1.04;letter-spacing:-.015em;max-width:17ch;text-transform:none}.sec-h p{max-width:44ch;color:var(--mute);line-height:1.6}
+.svcs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:26px}.svc figure{aspect-ratio:4/3;border-radius:var(--r);overflow:hidden;margin-bottom:16px}.svc img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}.svc:hover img{transform:scale(1.04)}
+.svc .num{font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--acc2)}.svc h3{font-weight:400;font-size:24px;margin:4px 0 8px;text-transform:none}.svc p{color:var(--mute);line-height:1.55;font-size:15px}
+.svc-list{list-style:none;columns:3;column-gap:40px;border-top:1px solid var(--rule)}.svc-list li{break-inside:avoid;padding:13px 0;border-bottom:1px solid var(--rule);font-size:16px}
+.about{background:var(--surf)}.ab-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}.ab-ph{border-radius:var(--r);overflow:hidden}.ab-ph img{width:100%}.ab-ph figcaption{font-size:14px;color:var(--mute);margin-top:10px}.about p{color:var(--mute);line-height:1.7;margin-top:16px;font-size:16.5px}
+.gal{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:210px;gap:12px}.g{overflow:hidden;border-radius:var(--r);grid-column:span 2}.g img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}.g:hover img{transform:scale(1.04)}
+.gal .g0{grid-column:span 4;grid-row:span 2}.gal.n1 .g0{grid-column:span 6}.gal.n2 .g0,.gal.n2 .g1{grid-column:span 3;grid-row:span 2}
+.reviews{background:var(--surf)}.rvs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.rvs.n1{grid-template-columns:1fr;max-width:760px}.rvs.n2{grid-template-columns:1fr 1fr}
+.rv{background:var(--bg);border-radius:var(--r);padding:30px 28px;display:flex;flex-direction:column;justify-content:space-between}.rv p{font-size:18px;line-height:1.55}.rv footer{margin-top:20px;font-weight:600;font-size:14.5px}.rv footer span{font-weight:400;color:var(--mute)}
+.more{margin-top:22px}.more a{border-bottom:1.5px solid var(--acc2);font-weight:600}
+.badges{display:flex;flex-wrap:wrap;gap:40px;align-items:center;padding:40px 0;margin-bottom:70px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}.bd{display:flex;align-items:center;gap:16px}.bd img{height:54px;width:auto}.bd p{font-size:14px;color:var(--mute);max-width:24ch;line-height:1.45}
+.towns{list-style:none;display:flex;flex-wrap:wrap;gap:10px}.towns li{padding:10px 18px;border:1px solid var(--rule);border-radius:999px;font-size:15px;background:var(--surf)}.towns li:first-child{background:var(--acc);color:var(--on-acc);border-color:var(--acc)}
+.est-sec{padding-top:10px}.est{display:grid;grid-template-columns:1.1fr 1fr;min-height:620px;border-radius:calc(var(--r) + 2px);overflow:hidden;margin:0 48px}.est-ph{background-size:cover;background-position:center}
+.est form{background:#0f1114;color:#f4f2ee;padding:52px 48px;display:grid;gap:15px;align-content:center}.est h2{font-weight:400;font-size:42px;line-height:1.04;text-transform:none}.est em{color:var(--acc)}
+.est .sub{color:#c4c0b8;line-height:1.55}.est label{display:grid;gap:6px;font-size:13px;font-weight:500;color:#c4c0b8}
+.est input,.est select,.est textarea{background:transparent;border:0;border-bottom:1.5px solid rgba(255,255,255,.35);color:#fff;font-size:16px;padding:10px 0;border-radius:0}.est select option{color:#111}
+.est input:focus,.est select:focus,.est textarea:focus{outline:none;border-color:var(--acc)}.est .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.est button{justify-self:start;margin-top:8px;height:52px;padding:0 28px;border:0;border-radius:999px;background:var(--acc);color:var(--on-acc);font-weight:700;font-size:16px;cursor:pointer}.est .alt{font-size:14px;color:#c4c0b8}.est .alt a{color:#fff;border-bottom:1px solid var(--acc)}
+.est-pattern{background:repeating-linear-gradient(135deg,var(--acc) 0 22px,transparent 22px 44px),var(--acc2);display:grid;place-items:center}.est-pattern span{background:var(--bg);color:var(--ink);padding:14px 22px;border-radius:999px;font-family:'Zodiak',sans-serif;font-weight:400;font-size:30px}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--rule)}.steps li{padding:28px 26px 30px 0;border-bottom:1px solid var(--rule)}.steps li:nth-child(3n+2),.steps li:nth-child(3n){padding-left:26px;border-left:1px solid var(--rule)}
+.pn{font-family:'Zodiak',sans-serif;font-weight:400;font-size:40px;color:var(--acc2);line-height:1}.steps h3{font-weight:400;font-size:21px;margin:10px 0 8px;text-transform:none}.steps p{color:var(--mute);line-height:1.55;font-size:15px}
+.hrs{margin-top:44px;max-width:420px}.hrs h3{font-size:22px;margin-bottom:10px}.hrs table{width:100%;border-collapse:collapse}.hrs th,.hrs td{text-align:left;padding:9px 0;border-bottom:1px solid var(--rule);font-size:15px}.hrs th{font-weight:600;width:40%}.hrs p{margin-top:10px;font-size:13px;color:var(--mute)}
+.foot{padding:90px 0 40px}.foot .cta-l{font-size:14px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--acc2);margin-bottom:8px}
+.foot .giant{display:block;font-family:'Zodiak',sans-serif;font-weight:400;font-size:min(11.5vw,170px,158px);line-height:.92;letter-spacing:-.03em;white-space:nowrap}.foot .giant:hover{color:var(--acc2)}
+.foot-row{display:grid;grid-template-columns:auto 1fr auto;gap:36px;align-items:center;margin-top:46px;padding-top:26px;border-top:1px solid var(--rule);font-size:14px;color:var(--mute)}.foot-row nav{display:flex;gap:20px}.foot-row a{color:var(--ink)}
+.limbs{max-width:1080px;padding:26px 0 6px}.limbs-svg{width:100%;height:auto;overflow:visible;display:block}
+.limbs .b1{stroke:#3a2817;stroke-width:16}.limbs .b2{stroke:#6e4c2c;stroke-width:9;transform:translate(-1.5px,-1.5px)}.limbs .b3{stroke:#a07a52;stroke-width:1.6;stroke-dasharray:3 9;opacity:.75}
+.limbs .tw{stroke:#4a3420;stroke-width:4.5}.limbs .lf{transform-box:fill-box;transform-origin:0% 50%;animation:sway 3.6s ease-in-out infinite alternate;animation-delay:var(--d)}
+.limbs:hover .b2{stroke:#86603a}.limbs:hover .lf{animation-duration:1.4s}
+@keyframes sway{from{transform:rotate(-9deg)}to{transform:rotate(11deg)}}
+@media (prefers-reduced-motion:reduce){.limbs .lf{animation:none}}
+.callbar{display:none}
+@media (max-width:1100px){.nav,.hours{display:none}}
+@media (max-width:860px){
+ .top{padding:0 16px;height:66px}.logo-img{height:40px}.top .btn,.ph span{display:none}
+ .hero{height:auto;min-height:0;display:block;padding:0}.hero .copy{position:relative!important;left:auto!important;bottom:auto!important;padding:30px 16px;max-width:none;color:inherit}
+ .h-full .hf-ph,.hs-ph,.hb-ph,.hm-grid{position:relative!important;inset:auto!important;height:300px}.h-full .hf-shade{display:none}.h-full .copy .lead,.h-full h1 .kick{color:var(--mute)}
+ .h-split,.h-type,.h-ledger,.h-ba,.hc-row,.h-coupon{display:block}.cp{margin:10px auto 40px;width:calc(100% - 48px)}.hcp-bg{display:none}.hs-panel,.h-band .hb-band{position:relative;width:auto;clip-path:none;padding:0}.ht-arch,.hl-side,.ba,.hc-ph{height:340px;margin:0 16px 30px}.ht-word,.hc-name{display:none}
+ .hm-card{position:relative;left:auto;bottom:auto;box-shadow:none;padding:0}.hm-grid{grid-template-columns:1fr 1fr;grid-template-rows:150px 150px}.mt3,.mt4{display:none}.facts{flex-wrap:wrap;gap:16px}
+ .steps{grid-template-columns:1fr}.steps li,.steps li:nth-child(3n+2),.steps li:nth-child(3n){padding:22px 0;border-left:0}
+ h1 .big{font-size:clamp(32px,9.6vw,46px)!important;overflow-wrap:break-word}.sec-h h2,.about h2{font-size:clamp(28px,8.4vw,40px)}
+ .foot .giant{font-size:clamp(34px,11.5vw,64px);white-space:normal}.hm-card h1 .big{font-size:clamp(32px,9.6vw,44px)}
+ .wrap{padding:0 16px}.sec{padding:66px 0}.sec-h{flex-direction:column;align-items:start}.rvs,.rvs.n1,.rvs.n2,.ab-grid{grid-template-columns:1fr}.rv{min-width:0}.svc-list{columns:1}
+ .gal{grid-template-columns:1fr 1fr;grid-auto-rows:150px}.g,.gal .g0{grid-column:span 1;grid-row:span 1}.gal .g0{grid-column:span 2}
+ .est{grid-template-columns:1fr;margin:0 16px}.est-ph{min-height:200px}.est form{padding:32px 22px}.est .two{grid-template-columns:1fr}.foot-row{grid-template-columns:1fr}
+ .callbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--rule)}
+ .callbar a{height:48px;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;font-weight:600}.callbar .c1{background:var(--acc);color:var(--on-acc)}.callbar .c2{border:1.5px solid currentColor}body{padding-bottom:76px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body data-archetype="ATELIER_EDITORIAL_3D">
+<header class="top" id="top"><a class="brand" href="#top"><span class="wordmark">Acorn Design Group</span></a><nav class="nav" aria-label="Primary"><a href="#services">Services</a><a href="#work">Portfolio</a><a href="#reviews">Clients</a><a href="#estimate">Contact</a></nav>
+<div class="top-r"><a class="ph" href="tel:+16305048207"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>630.504.8207</span></a><a class="btn btn-acc" href="#estimate">Start Your Design</a></div></header><main><section class="hero h-full"><div class="hf-ph" id="hph"><img class="" src="media/hero.jpg" alt="A landscaped backyard with patio umbrella, lawn and layered plantings in Hinsdale"></div><div class="hf-shade"></div><div class="copy">
+  <p class="eyebrow st">Design + build · Hinsdale, IL · Since 1988</p>
+  <h1 class="st"><span class="kick">Landscape design &amp; installation in Hinsdale</span><span class="big">Collaboration. Innovation. <em>Vision.</em></span></h1>
+  <p class="lead st">Landscapes that express the vision of the people who live there — meticulous in every detail, with fine details and exceptional ideas beyond just plants.</p>
+  <div class="ctas st"><a class="btn btn-acc" href="#estimate">Start Your Design →</a><a class="btn btn-line" href="tel:+16305048207"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 630.504.8207</a></div>
+  <ul class="facts st"><li><b>1988</b><span>Designing &amp; building since</span></li><li><b>Design + build</b><span>One team, start to finish</span></li><li><b>Hinsdale</b><span>&amp; the western suburbs</span></li></ul>
+</div></section><section class="sec" id="services"><div class="wrap"><div class="sec-h"><h2>Designed to <em>inspire</em></h2><p>Great landscapes are the result of the careful melding of tastes, lifestyles, practicality and budget.</p></div><div class="svcs"><article class="svc"><figure><img class="" src="media/beds.jpg" alt="Layered perennial beds" loading="lazy"></figure><p class="num">01</p><h3>Landscape design</h3><p>Inspiring, memorable landscapes and outdoor living spaces that capture the essence of a place.</p></article><article class="svc"><figure><img class="" src="media/flagstone.jpg" alt="Flagstone patio" loading="lazy"></figure><p class="num">02</p><h3>Custom stone masonry</h3><p>Cobblestone, brick, bluestone &amp; flagstone.</p></article><article class="svc"><figure><img class="" src="media/stream.jpg" alt="Dry stream bed" loading="lazy"></figure><p class="num">03</p><h3>Drainage management</h3><p>Drain tile installation, drainage swales, dry wells, level spreaders, French drains and rain gardens.</p></article><article class="svc"><figure><img class="" src="media/lounge.jpg" alt="Outdoor lounge seating" loading="lazy"></figure><p class="num">04</p><h3>Outdoor living</h3><p>Patios and gathering spaces made for the way you live outside.</p></article></div></div></section><section class="sec" id="work"><div class="wrap"><div class="sec-h"><h2>Recent <em>landscapes</em></h2></div><div class="gal n6"><figure class="g g0"><img class="" src="media/lawn.jpg" alt="Modern lawn steps and plantings" loading="lazy"></figure><figure class="g g1"><img class="" src="media/patio.jpg" alt="Patio with pergola" loading="lazy"></figure><figure class="g g2"><img class="" src="media/gravel.jpg" alt="Gravel garden" loading="lazy"></figure><figure class="g g3"><img class="" src="media/coneflower.jpg" alt="Coneflowers" loading="lazy"></figure><figure class="g g4"><img class="" src="media/flagstone.jpg" alt="Flagstone terrace" loading="lazy"></figure><figure class="g g5"><img class="" src="media/blossom.jpg" alt="Spring blossoms" loading="lazy"></figure></div></div></section><section class="sec reviews" id="reviews"><div class="wrap"><div class="sec-h"><h2>What our <em>clients</em> are saying</h2><p>From reviews shared on our website.</p></div><div class="rvs n1"><blockquote class="rv"><p>“Acorn Design Group actually listened and responded, when they created our new landscape in Hinsdale. It is widely know as one of the most unique landscapes in town. This is a one-of-a-kind design team!”</p><footer>Mrs. &amp; Mrs. Bradley <span>Hinsdale</span></footer></blockquote></div></div></section><section class="sec" id="area"><div class="wrap">
+<div class="sec-h"><h2>Hinsdale &amp; <em>the western suburbs</em></h2></div><ul class="towns"><li>Hinsdale</li><li>Western Springs</li><li>Clarendon Hills</li><li>Oak Park</li><li>Indian Head Park</li><li>La Grange</li><li>Burr Ridge</li><li>Oak Brook</li></ul></div></section><section class="sec est-sec" id="estimate"><div class="est">
+<div class="est-ph" role="img" aria-label="Recent work" style="background-image:url(media/patio.jpg)"></div>
+<form name="estimate" method="POST" data-netlify="true" netlify-honeypot="company-url"><input type="hidden" name="form-name" value="estimate"><p hidden><label>Leave empty <input name="company-url"></label></p>
+<h2>Let’s design <em>your landscape</em></h2><p class="sub">Client communication, comprehensive site evaluation, then design. Tell us about your property.</p>
+<div class="two"><label>Name<input name="name" required autocomplete="name"></label><label>Phone<input name="phone" type="tel" required autocomplete="tel"></label></div>
+<label>Email<input name="email" type="email" autocomplete="email"></label><label>Service<select name="service"><option>Full landscape design</option><option>Stone masonry / patio</option><option>Drainage</option><option>Outdoor living space</option><option>Something else</option></select></label>
+<label>Details<textarea name="message" rows="3"></textarea></label><button type="submit">Start Your Design →</button>
+<p class="alt">Prefer to talk? Call <a href="tel:+16305048207">630.504.8207</a> · <a href="mailto:info@acorndesigngroup.net">info@acorndesigngroup.net</a></p></form></div></section></main><footer class="foot"><div class="wrap"><p class="cta-l">Call today and let’s get started</p><a class="giant" href="tel:+16305048207">630.504.8207</a>
+<div class="foot-row"><span class="wordmark">Acorn Design Group</span><p>Design + build landscapes since 1988 · Hinsdale, IL · <a href="mailto:info@acorndesigngroup.net">info@acorndesigngroup.net</a><br>© 2026 Acorn Design Group.</p><nav><a href="#estimate">Estimate</a></nav></div></div></footer>
+<nav class="callbar" aria-label="Quick contact"><a class="c1" href="tel:+16305048207"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call</a><a class="c2" href="#estimate">Start Your Design</a></nav>
+<script>
+(function(){
+  function cl(x){ return x < 0 ? 0 : x > 1 ? 1 : x; }
+  function eo(x){ return 1 - Math.pow(1 - x, 3); }
+  var COMP = 'fullbleed';
+  var ba = document.getElementById('barange');
+  if (ba) { var setBA = function(v){ document.getElementById('babefore').style.width = v + '%'; document.getElementById('bahandle').style.left = v + '%'; };
+    document.getElementById('ba').style.setProperty('--baw', document.getElementById('ba').offsetWidth + 'px');
+    ba.addEventListener('input', function(){ window.__baUser = true; setBA(ba.value); }); window.__setBA = setBA; }
+  window.__domAtTime = function(t){
+    var st = document.querySelectorAll('.st');
+    for (var i = 0; i < st.length; i++) { var q = eo(cl((t - 0.12 - i*0.07)/0.42)); st[i].style.opacity = q.toFixed(3); st[i].style.transform = 'translateY(' + ((1 - q)*18).toFixed(1) + 'px)'; }
+    var ph = document.getElementById('hph'), r = eo(cl((t - 0.05)/0.6));
+    if (ph) { var ims = ph.querySelectorAll('img,canvas'); for (var z = 0; z < ims.length; z++) ims[z].style.transform = 'scale(' + (1.1 - 0.1*r + 0.015*Math.sin(t*0.18)).toFixed(4) + ')';
+      if (COMP === 'fullbleed') ph.style.clipPath = 'inset(0 ' + ((1 - r)*100).toFixed(2) + '% 0 0)';
+      else if (COMP === 'type') ph.style.clipPath = 'inset(' + ((1 - r)*100).toFixed(2) + '% 0 0 0 round 999px 999px 6px 6px)';
+      else ph.style.clipPath = 'inset(0 0 ' + ((1 - r)*100).toFixed(2) + '% 0)'; }
+    var panel = document.getElementById('hpanel'); if (panel) panel.style.clipPath = 'inset(0 ' + ((1 - eo(cl(t/0.5)))*100).toFixed(2) + '% 0 0)';
+    var w = document.getElementById('hword'); if (w) { var q2 = eo(cl((t - 0.1)/0.8)); w.style.transform = 'translateX(' + ((1 - q2)*-8).toFixed(2) + 'vw)'; w.style.opacity = (COMP === 'type' ? 0.13 : 1)*q2; }
+    var tiles = document.querySelectorAll('.mt'); for (var k = 0; k < tiles.length; k++) { var q3 = eo(cl((t - 0.05 - k*0.09)/0.45)); tiles[k].style.opacity = q3.toFixed(3); tiles[k].style.transform = 'scale(' + (1.06 - 0.06*q3).toFixed(3) + ')'; }
+    var n = document.getElementById('hnum'); if (n) { var a = +n.dataset.a, b = +n.dataset.b, q4 = eo(cl((t - 0.25)/0.8)); n.textContent = String(Math.round(a + (b - a)*q4)); }
+    if (window.__setBA && !window.__baUser) { var q5 = eo(cl((t - 0.3)/0.8)); window.__setBA((92 - 42*q5).toFixed(2)); }
+  };
+})();</script>
+<script>
+(function(){
+  var dom = window.__domAtTime || function(){};
+  var canvas = document.getElementById('stage3d');
+  if (!canvas || typeof THREE === 'undefined') {
+    window.__renderAtTime = function(t){ dom(t); };
+    var F0 = 0;
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) F0 = Math.max(F0, 1.15);
+    window.__renderAtTime(F0);
+    var fs = performance.now();
+    (function floop(now){ if (!window.__hyperframesManual) window.__renderAtTime(F0 + (now - fs)/1000); requestAnimationFrame(floop); })(fs);
+    return;
+  }
+  var PX = 0, PY = 0;
+  window.addEventListener('mousemove', function(e){ PX = (e.clientX/window.innerWidth - .5)*2; PY = (e.clientY/window.innerHeight - .5)*2; });
+  var renderer = new THREE.WebGLRenderer({canvas: canvas, alpha: true, antialias: true, preserveDrawingBuffer: true});
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.outputEncoding = THREE.sRGBEncoding;
+  var W = canvas.clientWidth || 600, H = canvas.clientHeight || 600;
+  renderer.setSize(W, H, false);
+  var scene = new THREE.Scene();
+  var ACC = '#93b70e';
+  function C(h){ return new THREE.Color(h).convertSRGBToLinear(); }
+  function hash(n){ var s = Math.sin(n*127.1 + 311.7)*43758.5453; return s - Math.floor(s); }
+  function orthoCam(half){ var a = W/H; var c = new THREE.OrthographicCamera(-half*a, half*a, half, -half, 0.1, 100); c.userData.half = half; return c; }
+  function studioEnv(bg, panels){
+    var es = new THREE.Scene(); es.background = C(bg);
+    panels.forEach(function(p){
+      var m = new THREE.Mesh(new THREE.PlaneGeometry(p[5], p[6]), new THREE.MeshBasicMaterial({color: C(p[0]).multiplyScalar(p[1]), side: THREE.DoubleSide}));
+      m.position.set(p[2], p[3], p[4]); m.lookAt(0, 0, 0); es.add(m);
+    });
+    var pm = new THREE.PMREMGenerator(renderer); var tex = pm.fromScene(es, 0.03).texture; pm.dispose(); return tex;
+  }
+  function glowTex(){
+    var c = document.createElement('canvas'); c.width = c.height = 128; var g = c.getContext('2d');
+    var gr = g.createRadialGradient(64,64,0,64,64,64); gr.addColorStop(0,'rgba(255,255,255,1)'); gr.addColorStop(.25,'rgba(255,255,255,.45)'); gr.addColorStop(1,'rgba(255,255,255,0)');
+    g.fillStyle = gr; g.fillRect(0,0,128,128); return new THREE.CanvasTexture(c);
+  }
+  var M4 = new THREE.Matrix4(), Q = new THREE.Quaternion(), EU = new THREE.Euler(), V3 = new THREE.Vector3(), S3 = new THREE.Vector3(1,1,1);
+  function place(inst, i, x, y, z, rx, ry, rz, sx, sy, sz){
+    V3.set(x, y, z); EU.set(rx||0, ry||0, rz||0); Q.setFromEuler(EU); S3.set(sx||1, sy||1, sz||1);
+    M4.compose(V3, Q, S3); inst.setMatrixAt(i, M4);
+  }
+
+  
+
+  window.addEventListener('resize', function(){
+    W = canvas.clientWidth || W; H = canvas.clientHeight || H; renderer.setSize(W, H, false);
+    if (camera.isPerspectiveCamera) { camera.aspect = W/H; }
+    else { var h = camera.userData.half, a = W/H; camera.left = -h*a; camera.right = h*a; camera.top = h; camera.bottom = -h; }
+    camera.updateProjectionMatrix();
+  });
+  window.__renderAtTime = function(t){ update(t, PX, PY); dom(t); renderer.render(scene, camera); };
+  var T0 = 0;
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) T0 = Math.max(T0, 1.15);
+  window.__renderAtTime(T0);
+  var start = performance.now();
+  function loop(now){ if (!window.__hyperframesManual) { window.__renderAtTime(T0 + (now - start)/1000); } requestAnimationFrame(loop); }
+  requestAnimationFrame(loop);
+})();
+</script>
+
+<a href="mailto:creedon1983@gmail.com" style="position:fixed;left:12px;bottom:12px;z-index:9999;font:600 11px/1 system-ui,sans-serif;
+letter-spacing:.04em;padding:8px 11px;border-radius:999px;background:rgba(15,17,21,.82);color:#fff;text-decoration:none;
+backdrop-filter:blur(6px)">Concept preview · SiteUpgrade Studio</a>
+</body>
+</html>
