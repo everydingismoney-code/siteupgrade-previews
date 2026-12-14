@@ -330,22 +330,24 @@
       renderer.setSize(W, H, false);
       renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
       renderer.outputEncoding = THREE.sRGBEncoding;
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 0.86;
 
       const scene = new THREE.Scene();
       const camera = new THREE.PerspectiveCamera(34, 1, 0.1, 100);
-      camera.position.set(0, 0.08, 6.1);
+      camera.position.set(0, 0.08, 6.2);
 
-      scene.add(new THREE.AmbientLight(0xffffff, 0.85));
-      const key = new THREE.DirectionalLight(0xffffff, 1.55);
+      scene.add(new THREE.AmbientLight(0xf3e8ff, 0.36));
+      const key = new THREE.DirectionalLight(0xffffff, 1.15);
       key.position.set(4, 5, 6);
       scene.add(key);
-      const rimLav = new THREE.PointLight(0xd8b4fe, 3.2, 22);
-      rimLav.position.set(-4.2, 2.5, 3.4);
+      const rimLav = new THREE.PointLight(0xa855f7, 1.8, 22);
+      rimLav.position.set(-4.2, 2.5, 3.0);
       scene.add(rimLav);
-      const rimTeal = new THREE.PointLight(0x2296af, 2.6, 22);
-      rimTeal.position.set(4.0, -2.2, 3.2);
+      const rimTeal = new THREE.PointLight(0x2296af, 1.5, 22);
+      rimTeal.position.set(4.0, -2.2, 2.8);
       scene.add(rimTeal);
-      const coreGlow = new THREE.PointLight(0xfacc15, 2.2, 10);
+      const coreGlow = new THREE.PointLight(0xfacc15, 1.1, 8);
       coreGlow.position.set(0, 0, 1.8);
       scene.add(coreGlow);
 
@@ -363,14 +365,14 @@
         });
       }
 
-      const outerGeo = makePetalShape(1.48, 0.34);
-      const innerGeo = makePetalShape(1.06, 0.25);
+      const outerGeo = makePetalShape(1.42, 0.29);
+      const innerGeo = makePetalShape(0.98, 0.21);
 
       const outerMat = new THREE.MeshStandardMaterial({
-        color: 0xb684cc, metalness: 0.18, roughness: 0.32, emissive: 0x4c1d57, emissiveIntensity: 0.22
+        color: 0x6f3d8e, metalness: 0.12, roughness: 0.48, emissive: 0x2e1042, emissiveIntensity: 0.12
       });
       const innerMat = new THREE.MeshStandardMaterial({
-        color: 0xe2c6f5, metalness: 0.22, roughness: 0.25, emissive: 0x7e4a99, emissiveIntensity: 0.20
+        color: 0xb784d6, metalness: 0.16, roughness: 0.38, emissive: 0x4c1d57, emissiveIntensity: 0.10
       });
 
       // PIECE 1: Outer 16-Petal Lavender Crown (each petal pivots at base to bloom/breathe!)
