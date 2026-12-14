@@ -4,881 +4,605 @@
   <meta name="robots" content="noindex, nofollow">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Midwest Auto Body Shop Inc. — Auto Repair &amp; Detailing in Melrose Park, IL</title>
-  <meta name="description" content="Midwest Auto Body Shop Inc. delivers trusted auto repair &amp; detailing in Melrose Park, IL. Call +1-708-450-0700 for instant upfront estimates.">
-  <link rel="canonical" href="https://www.midwestautobodyshop.com/">
+  <title>Midwest Auto Body Shop Inc. — Tesla, Land Rover &amp; Audi Certified Collision Center in Melrose Park, IL</title>
+  <meta name="description" content="Midwest Auto Body Shop Inc. at 1327 N. 31st Ave in Melrose Park, IL is a 19+ year Tesla, Land Rover, and Audi Factory-Certified collision repair center serving Chicagoland.">
   <meta property="og:title" content="Midwest Auto Body Shop Inc. — Melrose Park, IL">
-  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Midwest Auto Body Shop Inc.", "telephone": "+1-708-450-0700", "email": "midwestautobody.general@gmail.com", "url": "https://www.midwestautobodyshop.com/", "address": {"@type": "PostalAddress", "streetAddress": "44 United St", "addressLocality": "Melrose Park", "addressRegion": "IL", "addressCountry": "US"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I get an upfront written estimate?", "acceptedAnswer": {"@type": "Answer", "text": "Every vehicle receives a digital inspection with photos and clear approval pricing first."}}]}]</script>
+  <meta property="og:description" content="Midwest Auto Body Shop Inc. at 1327 N. 31st Ave in Melrose Park, IL is a 19+ year Tesla, Land Rover, and Audi Factory-Certified collision repair center serving Chicagoland.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "AutoBodyShop", "name": "Midwest Auto Body Shop Inc.", "url": "https://www.midwestautobodyshop.com/", "telephone": "(708) 450-0700", "email": "midwestautobody.general@gmail.com", "description": "Midwest Auto Body Shop Inc. at 1327 N. 31st Ave in Melrose Park, IL is a 19+ year Tesla, Land Rover, and Audi Factory-Certified collision repair center serving Chicagoland.", "address": {"@type": "PostalAddress", "streetAddress": "1327 N. 31st Ave, Melrose Park, IL 60160", "addressLocality": "Melrose Park", "addressRegion": "IL", "addressCountry": "US"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I have to use the body shop my insurance company recommends?", "acceptedAnswer": {"@type": "Answer", "text": "No \u2014 Illinois law guarantees your right to choose a Tesla, Land Rover, or Audi Certified shop like Midwest Auto Body."}}, {"@type": "Question", "name": "Why does Tesla Certification matter after even a minor bumper hit?", "acceptedAnswer": {"@type": "Answer", "text": "Teslas hide ultrasonic sensors, radar, and structural aluminum behind bumpers \u2014 only certified shops have direct Tesla OEM parts and factory diagnostic tooling."}}, {"@type": "Question", "name": "What are your hours and location?", "acceptedAnswer": {"@type": "Answer", "text": "Mon\u2013Fri 8:00 AM \u2013 5:00 PM at 1327 N. 31st Ave, Melrose Park, IL 60160."}}, {"@type": "Question", "name": "How quickly can I start an estimate?", "acceptedAnswer": {"@type": "Answer", "text": "Submit your model & phone above or call (708) 450-0700 directly."}}]}]</script>
   <script src="../assets/three.min.js"></script>
-  <script src="../assets/GLTFLoader.js"></script>
   <script src="../assets/gsap.min.js"></script>
-  
-    <style id="v4-kinetic-fx">
-      :root {
-        --ac: #e51b1b;
-        --ac-r: 229; --ac-g: 27; --ac-b: 27;
-        --mx: 50%; --my: 35%;
-      }
-      /* Volumetric Ambient Lighting Layer */
-      .fx-ambient {
-        position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden;
-      }
-      .fx-orb {
-        position: absolute; border-radius: 50%; filter: blur(78px); opacity: 0.34;
-        animation: orbFloat 11s ease-in-out infinite alternate;
-      }
-      .fx-orb.o1 { width: 520px; height: 520px; top: -160px; right: -80px; background: radial-gradient(circle, rgba(229,27,27,0.9), transparent 70%); }
-      .fx-orb.o2 { width: 420px; height: 420px; bottom: -140px; left: -90px; background: radial-gradient(circle, rgba(229,27,27,0.65), transparent 72%); animation-delay: -4s; animation-duration: 14s; }
-      .fx-beam {
-        position: absolute; inset: -30% -20%;
-        background: conic-gradient(from 115deg at 72% 28%, transparent 0deg, rgba(229,27,27,0.16) 22deg, transparent 58deg, rgba(255,255,255,0.06) 76deg, transparent 120deg);
-        animation: beamSweep 18s linear infinite;
-      }
-      .fx-cursor-glow {
-        position: fixed; inset: 0; pointer-events: none; z-index: 1;
-        background: radial-gradient(460px circle at var(--mx) var(--my), rgba(229,27,27,0.16), transparent 65%);
-      }
-      body > *:not(.fx-ambient):not(.fx-cursor-glow):not(.fx-toast) { position: relative; z-index: 2; }
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: radial-gradient(circle at 78% 20%, rgba(229,27,27,0.22), transparent 46%), linear-gradient(150deg, #07090d 0%, #12161f 58%, #080a0f 100%);
+      
+      color: #f8fafc;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+      position: relative;
+    }
+    .ambient-spot {
+      position: fixed; inset: 0; pointer-events: none; z-index: 0;
+      background: radial-gradient(620px circle at var(--mx, 68%) var(--my, 32%), rgba(229,27,27,0.16), transparent 62%);
+    }
+    .shell { max-width: 1280px; margin: 0 auto; position: relative; z-index: 1; }
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center; gap: 18px;
+      padding: 18px 44px; border-bottom: 1px solid rgba(229, 27, 27, 0.28);
+    }
+    .brand-wrap { display: flex; align-items: center; gap: 13px; text-decoration: none; color: #f8fafc; }
+    .brand-name { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: -0.3px; }
+    .brand-sub { display: block; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 11px; text-transform: uppercase; letter-spacing: 1.1px; color: #cbd5e1; margin-top: 1px; }
+    .nav-links { display: flex; align-items: center; gap: 22px; font-size: 13px; font-weight: 600; }
+    .nav-links a { color: #cbd5e1; text-decoration: none; transition: color .2s; }
+    .nav-links a:hover { color: #ef4444; }
+    .btn-call {
+      background: #ef4444; color: #ffffff; text-decoration: none;
+      padding: 10px 20px; border-radius: 999px; font-weight: 800; font-size: 13px;
+      box-shadow: 0 8px 22px -6px rgba(229,27,27,0.36);
+      transition: transform .2s, box-shadow .2s;
+    }
+    .btn-call:hover { transform: translateY(-2px); }
+    .hero-stage { display:grid;grid-template-columns:1.06fr 0.94fr;gap:34px;align-items:center;min-height:640px;padding:20px 44px 26px; }
+    .buried-pill {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 13px; border-radius: 999px; max-width: 100%;
+      background: rgba(20, 25, 36, 0.88); border: 1px solid rgba(229, 27, 27, 0.28);
+      color: #ef4444; font-size: 11px; font-weight: 800; letter-spacing: 0.55px;
+      text-transform: uppercase; margin-bottom: 12px;
+    }
+    .dict-line {
+      font-family: 'Space Grotesk', sans-serif; font-style: italic; font-size: 15.5px;
+      color: #ef4444; margin-bottom: 8px;
+    }
+    h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 48px;
+      line-height: 1.04; letter-spacing: -0.9px; margin-bottom: 13px;
+    }
+    h1 em, h1 span { color: #ef4444; font-style: normal; }
+    .lead-p { font-size: 14.8px; line-height: 1.58; color: #cbd5e1; margin-bottom: 14px; max-width: 585px; }
+    .owner-quote {
+      border-left: 3px solid #ef4444; padding: 8px 13px; margin-bottom: 14px;
+      background: rgba(20, 25, 36, 0.88); border-radius: 0 10px 10px 0;
+      font-size: 13px; font-style: italic; color: #f8fafc; line-height: 1.48;
+    }
+    .owner-quote footer { font-style: normal; font-weight: 700; font-size: 11px; color: #ef4444; margin-top: 3px; }
+    .owner-photo-wrap { width: 100%; height: 100%; position: relative; overflow: hidden; border-radius: 18px; }
+    .photo-cap {
+      position: absolute; bottom: 10px; left: 10px; right: 10px;
+      background: rgba(10, 14, 22, 0.82); backdrop-filter: blur(10px);
+      color: #f8fafc; padding: 6px 10px; border-radius: 8px;
+      font-size: 11px; font-weight: 600; text-align: center;
+    }
+    .ten-sec-box {
+      background: rgba(20, 25, 36, 0.88); border: 1px solid rgba(229, 27, 27, 0.28);
+      border-top: 3px solid #ef4444; border-radius: 15px;
+      padding: 14px 16px; box-shadow: 0 16px 38px -18px rgba(0,0,0,0.25);
+    }
+    .ts-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 9px; flex-wrap: wrap; }
+    .ts-kicker { font-size: 11.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; color: #f8fafc; }
+    .ts-badge { font-size: 11px; font-weight: 700; color: #ef4444; }
+    .ts-form { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 8px; }
+    .ts-form select, .ts-form input {
+      width: 100%; min-width: 0;
+      padding: 9px 11px; border-radius: 8px; border: 1px solid rgba(229, 27, 27, 0.28);
+      background: rgba(15,23,42,0.78);
+      color: #f8fafc; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 12.5px;
+    }
+    .btn-sheen {
+      background: linear-gradient(135deg, #ef4444, #f97316);
+      color: #ffffff; border: none; border-radius: 9px; padding: 10px 18px;
+      font-weight: 800; font-size: 13px; cursor: pointer; white-space: nowrap;
+      box-shadow: 0 10px 24px -8px rgba(229,27,27,0.36);
+      transition: transform .18s;
+    }
+    .btn-sheen:hover { transform: translateY(-2px); }
+    .pillar-strip {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid rgba(229, 27, 27, 0.28); border-bottom: 1px solid rgba(229, 27, 27, 0.28);
+      background: rgba(20, 25, 36, 0.88);
+    }
+    .pillar-cell {
+      padding: 18px 34px; border-right: 1px solid rgba(229, 27, 27, 0.28);
+      display: flex; gap: 13px; align-items: flex-start;
+    }
+    .pillar-cell:last-child { border-right: none; }
+    .p-idx { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 18px; color: #ef4444; }
+    .pillar-cell strong { display: block; font-size: 14px; margin-bottom: 3px; }
+    .pillar-cell span { font-size: 12.5px; color: #cbd5e1; line-height: 1.45; }
 
-      @keyframes orbFloat {
-        0% { transform: translate3d(0, 0, 0) scale(1); }
-        100% { transform: translate3d(-34px, 28px, 0) scale(1.14); }
-      }
-      @keyframes beamSweep {
-        0% { transform: rotate(0deg); }
-        100% { transform: rotate(360deg); }
-      }
-      @keyframes sheenSweep {
-        0%, 62% { transform: translateX(-140%) skewX(-24deg); }
-        100% { transform: translateX(260%) skewX(-24deg); }
-      }
-      @keyframes pulseBeacon {
-        0% { box-shadow: 0 0 0 0 rgba(229,27,27,0.75); }
-        70% { box-shadow: 0 0 0 11px rgba(229,27,27,0); }
-        100% { box-shadow: 0 0 0 0 rgba(229,27,27,0); }
-      }
-      @keyframes borderGlow {
-        0%, 100% { border-color: rgba(229,27,27,0.45); }
-        50% { border-color: rgba(229,27,27,0.95); }
-      }
-
-      /* Live Pulsing Status Beacon */
-      .live-dot {
-        display: inline-block; width: 8px; height: 8px; border-radius: 50%;
-        background: var(--ac); margin-right: 7px; vertical-align: middle;
-        box-shadow: 0 0 10px var(--ac);
-        animation: pulseBeacon 2s infinite;
-      }
-
-      /* POPPING 3D TACTILE BUTTONS (Specular Bevel + Neon Rim Halo + Gloss Sweep + Magnetic Lift) */
-      .btn-pop, .call-pill, .btn-main, .tel-btn, .tel, .nav-call, .ht-call,
-      .dc-row button, .cb-form button, .est-cell button, .c-row button, .hc-form button {
-        position: relative !important;
-        overflow: hidden !important;
-        color: #ffffff !important;
-        background: linear-gradient(180deg, rgba(255,255,255,0.28) 0%, rgba(255,255,255,0) 48%, rgba(0,0,0,0.18) 100%), var(--ac) !important;
-        box-shadow:
-          0 1px 0 rgba(255,255,255,0.48) inset,
-          0 -2px 0 rgba(0,0,0,0.26) inset,
-          0 10px 26px -4px rgba(229,27,27,0.58),
-          0 0 0 1px rgba(229,27,27,0.55) !important;
-        transition: transform 0.22s cubic-bezier(0.22,1,0.36,1), box-shadow 0.22s ease, filter 0.22s ease !important;
-        will-change: transform;
-      }
-      .btn-pop::after, .call-pill::after, .btn-main::after, .tel-btn::after, .tel::after, .nav-call::after, .ht-call::after,
-      .dc-row button::after, .cb-form button::after, .est-cell button::after, .c-row button::after, .hc-form button::after {
-        content: "";
-        position: absolute; top: 0; left: 0; width: 46%; height: 100%;
-        background: linear-gradient(90deg, transparent, rgba(255,255,255,0.52), transparent);
-        transform: translateX(-140%) skewX(-24deg);
-        animation: sheenSweep 3.8s ease-in-out infinite;
-        pointer-events: none;
-      }
-      .btn-pop:hover, .call-pill:hover, .btn-main:hover, .tel-btn:hover, .tel:hover, .nav-call:hover, .ht-call:hover,
-      .dc-row button:hover, .cb-form button:hover, .est-cell button:hover, .c-row button:hover, .hc-form button:hover {
-        transform: translateY(-3px) scale(1.025) !important;
-        filter: brightness(1.09);
-        box-shadow:
-          0 1px 0 rgba(255,255,255,0.62) inset,
-          0 -2px 0 rgba(0,0,0,0.22) inset,
-          0 16px 36px -4px rgba(229,27,27,0.82),
-          0 0 22px rgba(229,27,27,0.55) !important;
-      }
-      .btn-pop:active, .call-pill:active, .btn-main:active, .dc-row button:active, .cb-form button:active, .est-cell button:active, .c-row button:active, .hc-form button:active {
-        transform: translateY(1px) scale(0.985) !important;
-      }
-      .btn-sec {
-        position: relative; overflow: hidden;
-        box-shadow: 0 1px 0 rgba(255,255,255,0.25) inset, 0 10px 26px rgba(0,0,0,0.45);
-        backdrop-filter: blur(12px);
-        transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
-      }
-      .btn-sec:hover {
-        transform: translateY(-2px);
-        border-color: var(--ac) !important;
-        box-shadow: 0 0 24px rgba(229,27,27,0.38), 0 12px 28px rgba(0,0,0,0.5);
-      }
-
-      /* LUMINOUS GLASS & RIM-LIT INTERACTIVE CARDS */
-      .dispatch-card, .calc-box, .est-cell, .concierge, .hud-calc {
-        position: relative;
-        box-shadow:
-          0 1px 0 rgba(255,255,255,0.18) inset,
-          0 22px 54px -14px rgba(0,0,0,0.72),
-          0 0 36px -10px rgba(229,27,27,0.34) !important;
-        animation: borderGlow 4.5s ease-in-out infinite;
-        transition: transform 0.28s cubic-bezier(0.22,1,0.36,1), box-shadow 0.28s ease;
-      }
-      .dispatch-card:hover, .calc-box:hover, .est-cell:hover, .concierge:hover, .hud-calc:hover {
-        transform: translateY(-3px);
-        box-shadow:
-          0 1px 0 rgba(255,255,255,0.26) inset,
-          0 28px 64px -12px rgba(0,0,0,0.85),
-          0 0 46px -6px rgba(229,27,27,0.52) !important;
-      }
-
-      /* Luminous Price Readout Glow */
-      #cEst {
-        text-shadow: 0 0 24px rgba(229,27,27,0.55);
-        transition: transform 0.16s ease, color 0.16s ease;
-      }
-      #cEst.pop-tick { transform: scale(1.045); color: var(--ac); }
-
-      /* Custom Glowing Range Slider */
-      input[type=range] {
-        -webkit-appearance: none; appearance: none; height: 8px; border-radius: 999px;
-        background: linear-gradient(90deg, var(--ac) 0%, var(--ac) var(--pct, 42%), rgba(255,255,255,0.16) var(--pct, 42%));
-        outline: none; cursor: pointer;
-        box-shadow: 0 0 14px rgba(229,27,27,0.35);
-      }
-      input[type=range]::-webkit-slider-thumb {
-        -webkit-appearance: none; width: 22px; height: 22px; border-radius: 50%;
-        background: #ffffff; border: 3px solid var(--ac);
-        box-shadow: 0 0 0 4px rgba(229,27,27,0.28), 0 4px 14px rgba(0,0,0,0.45);
-        transition: transform 0.16s ease, box-shadow 0.16s ease;
-      }
-      input[type=range]::-webkit-slider-thumb:hover {
-        transform: scale(1.22);
-        box-shadow: 0 0 0 7px rgba(229,27,27,0.42), 0 6px 18px rgba(0,0,0,0.55);
-      }
-
-      /* Subtle Card Hover Elevation on Bottom Service Strips */
-      .bs-cell, .svc-item, .bf, .cb, .hb-c {
-        transition: background 0.25s ease, transform 0.25s ease;
-      }
-      .bs-cell:hover, .bf:hover, .hb-c:hover {
-        background: rgba(229,27,27,0.10);
-        transform: translateY(-2px);
-      }
-      .svc-item:hover, .cb:hover {
-        transform: translateY(-2px);
-      }
-
-      /* Glowing Photo Frames & 3D Stage Backlight */
-      .print-frame, .photo-cell, .arch-photo, .img-cell {
-        box-shadow: 0 24px 56px -14px rgba(0,0,0,0.68), 0 0 28px -8px rgba(229,27,27,0.28);
-        transition: transform 0.35s ease, box-shadow 0.35s ease;
-      }
-      .print-frame:hover, .photo-cell:hover, .arch-photo:hover {
-        transform: translateY(-4px) scale(1.012);
-        box-shadow: 0 30px 68px -12px rgba(0,0,0,0.82), 0 0 40px -4px rgba(229,27,27,0.46);
-      }
-
-      /* Headline Accent Luminescence */
-      h1 span, h1 em {
-        text-shadow: 0 0 34px rgba(229,27,27,0.52);
-      }
-
-      /* Live Dispatch Confirmation Toast */
-      .fx-toast {
-        position: fixed; bottom: 24px; right: 24px; z-index: 9999;
-        background: rgba(9, 14, 24, 0.94); color: #f8fafc;
-        border: 1px solid var(--ac); border-left: 4px solid var(--ac);
-        padding: 14px 20px; border-radius: 10px; font-size: 13.5px; font-weight: 700;
-        box-shadow: 0 18px 44px rgba(0,0,0,0.55), 0 0 26px rgba(229,27,27,0.45);
-        transform: translateY(120%); opacity: 0; pointer-events: none;
-        transition: transform 0.35s cubic-bezier(0.22,1,0.36,1), opacity 0.35s ease;
-      }
-      .fx-toast.show { transform: translateY(0); opacity: 1; }
-
-      /* RESPONSIVE FULL-WIDTH CENTERED SHELL (Fixes left-alignment on wide monitors + enables full scrollable site) */
-      html { scroll-behavior: smooth; width: 100%; }
-      body {
-        width: 100% !important;
-        min-height: 100vh !important;
-        height: auto !important;
-        overflow-x: hidden !important;
-        overflow-y: auto !important;
-        margin: 0 !important;
-        padding: 0 !important;
-      }
-      .hero-fold-wrap {
-        width: 100%;
-        min-height: 860px;
-        position: relative;
-        display: flex;
-        justify-content: center;
-      }
-      .hero-fold-inner {
-        width: 100%;
-        max-width: 1280px;
-        min-height: 860px;
-        margin: 0 auto;
-        position: relative;
-      }
-      .hud-frame {
-        margin: 18px auto !important;
-      }
-
-      /* FULL-SITE BELOW-THE-FOLD SECTIONS (Centered max-width 1240px, theme-matched) */
-      .site-full-body {
-        width: 100%;
-        background: #070a10;
-        color: #f1f5f9;
-        border-top: 1px solid rgba(255,255,255,0.10);
-        padding: 72px 24px 0;
-        position: relative;
-        z-index: 3;
-      }
-      .sf-container {
-        width: 100%;
-        max-width: 1200px;
-        margin: 0 auto;
-      }
-      .sf-info-strip {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-        gap: 18px;
-        margin-bottom: 68px;
-      }
-      .sf-info-card {
-        background: rgba(15,21,34,0.88);
-        border: 1px solid rgba(148,163,184,0.18);
-        border-top: 3px solid var(--ac);
-        border-radius: 12px;
-        padding: 20px 22px;
-        box-shadow: 0 14px 36px -12px rgba(0,0,0,0.55);
-        transition: transform 0.22s ease, box-shadow 0.22s ease;
-      }
-      .sf-info-card:hover {
-        transform: translateY(-3px);
-        box-shadow: 0 18px 42px -10px rgba(229,27,27,0.35);
-      }
-      .sf-info-lbl {
-        font-size: 11px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase;
-        color: var(--ac); margin-bottom: 6px;
-      }
-      .sf-info-val {
-        font-size: 15px; font-weight: 700; line-height: 1.45;
-        color: #f8fafc;
-        word-break: break-word;
-      }
-      .sf-info-val a { color: inherit; text-decoration: none; }
-      .sf-info-val a:hover { color: var(--ac); }
-
-      .sf-sec { margin-bottom: 72px; }
-      .sf-eyebrow {
-        font-size: 11.5px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase;
-        color: var(--ac); margin-bottom: 10px;
-      }
-      .sf-h2 {
-        font-size: 34px; font-weight: 800; letter-spacing: -0.7px; margin-bottom: 16px;
-        color: #ffffff;
-      }
-      .sf-about-grid {
-        display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 36px; align-items: start;
-      }
-      .sf-about-p {
-        font-size: 16px; line-height: 1.72;
-        color: #cbd5e1;
-        margin-bottom: 18px;
-      }
-      .sf-towns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
-      .sf-town {
-        font-size: 12px; font-weight: 700; padding: 6px 12px; border-radius: 999px;
-        background: rgba(229,27,27,0.14);
-        color: #e2e8f0;
-        border: 1px solid rgba(229,27,27,0.32);
-      }
-      .sf-cred-box {
-        background: rgba(15,21,34,0.88);
-        border: 1px solid rgba(148,163,184,0.20);
-        border-radius: 14px; padding: 24px;
-        box-shadow: 0 18px 44px -14px rgba(0,0,0,0.60);
-      }
-      .sf-cred-item {
-        display: flex; align-items: flex-start; gap: 12px;
-        padding: 11px 0; border-bottom: 1px solid rgba(255,255,255,0.08);
-      }
-      .sf-cred-item:last-child { border-bottom: none; }
-      .sf-check {
-        width: 22px; height: 22px; border-radius: 50%; flex-shrink: 0;
-        background: var(--ac); color: #ffffff; font-weight: 900; font-size: 12px;
-        display: flex; align-items: center; justify-content: center; margin-top: 2px;
-      }
-
-      .sf-svc-grid {
-        display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 20px;
-      }
-      .sf-svc-card {
-        background: rgba(15,21,34,0.86);
-        border: 1px solid rgba(148,163,184,0.18);
-        border-radius: 14px; padding: 24px;
-        transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
-      }
-      .sf-svc-card:hover {
-        transform: translateY(-4px);
-        border-color: var(--ac);
-        box-shadow: 0 20px 44px -12px rgba(229,27,27,0.34);
-      }
-      .sf-svc-card h3 { font-size: 18px; font-weight: 800; margin-bottom: 8px; color: #ffffff; }
-      .sf-svc-card p { font-size: 14px; line-height: 1.55; color: #94a3b8; margin-bottom: 14px; }
-      .sf-svc-link { font-size: 13px; font-weight: 800; color: var(--ac); text-decoration: none; }
-
-      .sf-faq-list { display: grid; gap: 12px; }
-      details.sf-faq {
-        background: rgba(15,21,34,0.88);
-        border: 1px solid rgba(148,163,184,0.18);
-        border-radius: 12px; padding: 18px 22px;
-      }
-      details.sf-faq[open] { border-color: var(--ac); box-shadow: 0 12px 30px -10px rgba(229,27,27,0.24); }
-      details.sf-faq summary {
-        cursor: pointer; font-weight: 800; font-size: 15.5px; list-style: none;
-        display: flex; justify-content: space-between; align-items: center;
-        color: #f8fafc;
-      }
-      details.sf-faq summary::after { content: "+"; font-size: 20px; color: var(--ac); font-weight: 700; }
-      details.sf-faq[open] summary::after { content: "−"; }
-      details.sf-faq p { margin-top: 12px; font-size: 14.5px; line-height: 1.62; color: #cbd5e1; }
-
-      .sf-footer {
-        margin-top: 24px;
-        border-top: 1px solid rgba(255,255,255,0.12);
-        padding: 44px 0 54px;
-        display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 32px; align-items: start;
-      }
-      .sf-footer h4 { font-size: 14px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; color: var(--ac); margin-bottom: 12px; }
-      .sf-footer p, .sf-footer a { font-size: 14px; line-height: 1.65; color: #94a3b8; text-decoration: none; display: block; }
-      .sf-footer a:hover { color: var(--ac); }
-      .sf-copy {
-        text-align: center; padding: 20px 0 34px; font-size: 12.5px;
-        color: #64748b;
-        border-top: 1px solid rgba(255,255,255,0.08);
-      }
-      @media (max-width: 960px) {
-        .sf-about-grid, .sf-footer { grid-template-columns: 1fr; }
-      }
-    </style>
-    
+    .below-fold { max-width: 1200px; margin: 0 auto; padding: 56px 44px 72px; position: relative; z-index: 1; }
+    .sec-head { margin-bottom: 26px; }
+    .sec-eyebrow { font-size: 11.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 1.2px; color: #ef4444; margin-bottom: 6px; }
+    .sec-title { font-family: 'Space Grotesk', sans-serif; font-size: 34px; letter-spacing: -0.6px; }
+    .origin-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 32px; margin-bottom: 54px; align-items: start; }
+    .origin-p { font-size: 15.5px; line-height: 1.72; color: #cbd5e1; margin-bottom: 16px; }
+    .pol-box { background: rgba(20, 25, 36, 0.88); border: 1px solid rgba(229, 27, 27, 0.28); border-radius: 18px; padding: 22px 24px; display: flex; flex-direction: column; gap: 14px; }
+    .pol-item { display: flex; gap: 11px; align-items: flex-start; }
+    .pol-dot { color: #ef4444; font-weight: 900; font-size: 15px; margin-top: 1px; }
+    .pol-item strong { display: block; font-size: 14px; margin-bottom: 2px; }
+    .pol-item p { font-size: 12.8px; color: #cbd5e1; line-height: 1.5; }
+    .svc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 54px; }
+    .svc-card {
+      background: rgba(20, 25, 36, 0.88); border: 1px solid rgba(229, 27, 27, 0.28); border-radius: 16px;
+      padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+      transition: transform .2s, border-color .2s;
+    }
+    .svc-card:hover { transform: translateY(-4px); border-color: #ef4444; }
+    .svc-card h3 { font-family: 'Space Grotesk', sans-serif; font-size: 20px; }
+    .svc-card p { font-size: 13.5px; color: #cbd5e1; line-height: 1.55; }
+    .svc-card a { color: #ef4444; font-weight: 800; font-size: 13px; text-decoration: none; }
+    .faq-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 52px; }
+    .faq-d { background: rgba(20, 25, 36, 0.88); border: 1px solid rgba(229, 27, 27, 0.28); border-radius: 12px; padding: 16px 18px; }
+    .faq-d summary { font-weight: 700; font-size: 14.5px; cursor: pointer; }
+    .faq-d p { margin-top: 10px; font-size: 13.5px; color: #cbd5e1; line-height: 1.6; }
+    .site-foot {
+      border-top: 1px solid rgba(229, 27, 27, 0.28); padding-top: 28px;
+      display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 24px; font-size: 13.5px; color: #cbd5e1;
+    }
+    .site-foot strong { color: #f8fafc; display: block; margin-bottom: 6px; font-size: 15px; }
+    .site-foot a { color: #ef4444; text-decoration: none; display: block; margin-top: 4px; font-weight: 600; }
+    #live-toast {
+      position: fixed; bottom: 26px; right: 26px; z-index: 999;
+      background: #0f172a; color: #f8fafc; border: 1px solid #ef4444;
+      padding: 14px 20px; border-radius: 12px; font-size: 13.5px; font-weight: 700;
+      box-shadow: 0 18px 40px rgba(0,0,0,0.45); display: none;
+    }
+    @media (max-width: 1024px) {
+      .hero-stage, .origin-grid, .svc-grid, .faq-wrap, .site-foot, .pillar-strip, .ts-form { grid-template-columns: 1fr !important; }
+      .topbar { padding: 14px 20px; flex-wrap: wrap; }
+      .hero-stage, .below-fold { padding-left: 20px !important; padding-right: 20px !important; }
+    }
+  </style>
 </head>
 <body>
-  <div class="hero-fold-wrap">
-    <div class="hero-fold-inner">
-      
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=JetBrains+Mono:wght@600&display=swap">
-        <style>
-          *{box-sizing:border-box;margin:0;padding:0;}
-          body{width:1280px;height:860px;overflow:hidden;background-image: linear-gradient(108deg, rgba(6,8,13,0.94) 0%, rgba(6,8,13,0.72) 52%, rgba(6,8,13,0.45) 100%), url('media/photo_1.jpg'); background-size: cover; background-position: center;color:#f8fafc;font-family:'Plus Jakarta Sans',sans-serif;position:relative;}
-          .mast{display:flex;justify-content:space-between;align-items:center;padding:24px 44px;border-bottom:1px solid rgba(255,255,255,0.12);}
-          .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:18px;letter-spacing:-0.3px;}
-          .mast-meta{font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#cbd5e1;letter-spacing:0.6px;}
-          .call-pill{background:#e51b1b;color:#ffffff;text-decoration:none;padding:10px 20px;border-radius:4px;font-weight:800;font-size:13.5px;}
-          .poster-grid{display:grid;grid-template-columns:1.25fr 0.75fr;height:668px;padding:0 44px;align-items:end;}
-          .left-anchor{padding-bottom:36px;}
-          .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#e51b1b;letter-spacing:1.4px;margin-bottom:14px;text-transform:uppercase;}
-          h1{font-family:'Syne',sans-serif;font-size:58px;line-height:0.98;letter-spacing:-1.8px;margin-bottom:18px;max-width:680px;}
-          h1 span{color:#e51b1b;}
-          .sub{font-size:15.5px;color:#cbd5e1;max-width:540px;line-height:1.55;margin-bottom:24px;}
-          .acts{display:flex;gap:14px;align-items:center;}
-          .btn-main{background:#e51b1b;color:#ffffff;text-decoration:none;padding:14px 26px;font-weight:800;font-size:14px;border-radius:4px;}
-          .btn-sec{border:1px solid rgba(255,255,255,0.35);color:#fff;text-decoration:none;padding:13px 22px;font-weight:700;font-size:14px;border-radius:4px;background:rgba(0,0,0,0.45);}
-          .right-col{display:flex;flex-direction:column;justify-content:space-between;height:100%;padding:12px 0 36px;align-items:flex-end;}
-          #glb-canvas{width:410px;height:330px;}
-          .dispatch-card{width:100%;background:rgba(9,12,19,0.86);backdrop-filter:blur(16px);border:1px solid rgba(229,27,27,0.45);border-left:4px solid #e51b1b;padding:20px 22px;border-radius:6px;}
-          .dc-top{font-family:'JetBrains Mono',monospace;font-size:11px;color:#e51b1b;margin-bottom:8px;display:flex;justify-content:space-between;}
-          .dc-est{font-size:26px;font-weight:800;color:#fff;margin:6px 0 10px;}
-          input[type=range]{width:100%;accent-color:#e51b1b;margin-bottom:12px;}
-          .dc-row{display:flex;gap:8px;}
-          .dc-row input{flex:1;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.2);color:#fff;padding:9px 11px;border-radius:4px;font-size:13px;}
-          .dc-row button{background:#e51b1b;color:#ffffff;border:none;padding:9px 16px;font-weight:800;border-radius:4px;font-size:13px;cursor:pointer;}
-          .bottom-strip{position:absolute;bottom:0;left:0;right:0;height:96px;background:rgba(6,8,13,0.94);border-top:1px solid rgba(255,255,255,0.12);display:grid;grid-template-columns:repeat(3,1fr);}
-          .bs-cell{padding:18px 44px;border-right:1px solid rgba(255,255,255,0.1);}
-          .bs-cell strong{display:block;font-size:14.5px;color:#fff;margin-bottom:3px;}
-          .bs-cell span{font-size:12.5px;color:#94a3b8;}
-        </style>
-        <header class="mast">
-          <div class="brand"><img src="data:image/png;base64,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" style="max-height:36px;max-width:130px;border-radius:6px;object-fit:contain;" alt="Midwest Auto Body Shop Inc. logo"/><span>Midwest Auto Body Shop Inc.</span></div>
-          <div class="mast-meta">44 UNITED ST &nbsp;•&nbsp; 19+ YEARS</div>
-          <a class="call-pill" href="tel:+17084500700">TAP TO CALL: +1-708-450-0700</a>
-        </header>
-        <main class="poster-grid">
-          <div class="left-anchor">
-            <div class="tag">● MASTER DIAGNOSTICS &amp; SERVICE</div>
-            <h1>Root-Cause Auto Precision<br><span>in Melrose Park.</span></h1>
-            <p class="sub">Midwest Auto Body Shop Inc. delivers rapid, straight-talk auto repair &amp; detailing across Melrose Park, IL — backed by real local technicians, upfront estimates, and AI-verified local trust.</p>
-            <div class="acts">
-              <a class="btn-main" href="tel:+17084500700">Reserve Diagnostic Bay →</a>
-              <a class="btn-sec" href="#calc">Instant Ballpark Estimator</a>
-            </div>
-          </div>
-          <div class="right-col">
-            <canvas id="glb-canvas"></canvas>
-            <div class="dispatch-card" id="calc">
-              <div class="dc-top"><span>MAINTENANCE SERVICE BALLPARK</span><span id="cVal">2 axles/items</span></div>
-              <div class="dc-est" id="cEst">$450 – $562</div>
-              <input type="range" min="1" max="4" value="2" oninput="updCalc(this.value)">
-              <form class="dc-row" onsubmit="return false;">
-                <input type="tel" placeholder="Your Mobile # for 5-Min Callback">
-                <button type="submit">Send →</button>
-              </form>
-            </div>
-          </div>
-        </main>
-        <footer class="bottom-strip">
-          <div class="bs-cell"><strong>01 &nbsp; OEM Scan Diagnostics</strong><span>Factory-level testing, zero guesswork.</span></div><div class="bs-cell"><strong>02 &nbsp; Brakes &amp; Suspension</strong><span>Rotors, struts, bearings &amp; alignments.</span></div><div class="bs-cell"><strong>03 &nbsp; Digital Photo Reports</strong><span>Clear safety priorities before approval.</span></div>
-        </footer>
-        
-    </div>
-  </div>
   
-    <section class="site-full-body" id="about">
-      <div class="sf-container">
-        <div class="sf-info-strip">
-          <div class="sf-info-card">
-            <div class="sf-info-lbl">Direct Phone</div>
-            <div class="sf-info-val"><a href="tel:+17084500700">+1-708-450-0700</a></div>
-          </div>
-          <div class="sf-info-card">
-            <div class="sf-info-lbl">Location &amp; Office</div>
-            <div class="sf-info-val">44 United St</div>
-          </div>
-          <div class="sf-info-card">
-            <div class="sf-info-lbl">Hours &amp; Availability</div>
-            <div class="sf-info-val">Mon-Fri: 8:00AM - 5:00PM</div>
-          </div>
-          <div class="sf-info-card">
-            <div class="sf-info-lbl">Direct Email</div>
-            <div class="sf-info-val"><a href="mailto:midwestautobody.general@gmail.com">midwestautobody.general@gmail.com</a></div>
-          </div>
+    <svg width="0" height="0" style="position:absolute;pointer-events:none;" aria-hidden="true">
+      <defs>
+        <clipPath id="maskCloud" clipPathUnits="objectBoundingBox">
+          <path d="M0.22,0.92 C0.08,0.92 0.01,0.79 0.03,0.62 C0.05,0.48 0.13,0.39 0.21,0.36 C0.22,0.16 0.36,0.03 0.54,0.05 C0.68,0.06 0.78,0.17 0.81,0.30 C0.92,0.33 0.99,0.46 0.98,0.62 C0.97,0.80 0.86,0.92 0.71,0.92 Z"/>
+        </clipPath>
+        <clipPath id="maskPetal" clipPathUnits="objectBoundingBox">
+          <path d="M0.50,0.03 C0.80,0.07 0.97,0.33 0.94,0.65 C0.91,0.88 0.73,0.97 0.48,0.97 C0.21,0.97 0.04,0.81 0.04,0.54 C0.04,0.25 0.23,0.03 0.50,0.03 Z"/>
+        </clipPath>
+        <clipPath id="maskGem" clipPathUnits="objectBoundingBox">
+          <polygon points="0.18,0.03 0.82,0.03 0.98,0.22 0.98,0.78 0.82,0.97 0.18,0.97 0.02,0.78 0.02,0.22"/>
+        </clipPath>
+      </defs>
+    </svg>
+    
+  <div class="ambient-spot"></div>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand-wrap" href="#">
+        <img src="media/logo_captured.png" alt="Midwest Auto Body Shop" style="height:36px;width:auto;border-radius:6px;object-fit:contain;background:#ffffff;padding:3px 7px;"/>
+        <div>
+          <span class="brand-name">Midwest Auto Body Shop Inc.</span>
+          <span class="brand-sub">1327 N. 31st Ave, Melrose Park • Tesla, Land Rover &amp; Audi Certified • 19+ Yrs</span>
         </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#story">OEM Certifications</a>
+        <a href="#services">EV &amp; Luxury Repair</a>
+        <a href="#faq">Insurance FAQs</a>
+      </nav>
+      <a class="btn-call" href="tel:+17084500700">Estimate Desk: (708) 450-0700</a>
+    </header>
 
-        <div class="sf-sec">
-          <div class="sf-eyebrow">About Midwest Auto Body Shop Inc.</div>
-          <h2 class="sf-h2">Trusted Auto Repair &amp; Detailing in Melrose Park, IL</h2>
-          <div class="sf-about-grid">
-            <div>
-              <p class="sf-about-p">At Midwest Auto Body Shop, we specialize in Telsa Certified Collision Repair services. We also provide certified body repairs for Land Rover, Audi, and various EVs. Quality and trust assured.</p>
-              <p class="sf-about-p">Whether you need immediate dispatch or a scheduled walkthrough, our Melrose Park crew arrives prepared, communicates clearly, and stands behind every job.</p>
-              <div class="sf-towns">
-                <span class="sf-town">Melrose Park, IL</span><span class="sf-town">Riverside, IL</span><span class="sf-town">Berwyn, IL</span><span class="sf-town">La Grange, IL</span><span class="sf-town">Brookfield, IL</span><span class="sf-town">Oak Park, IL</span><span class="sf-town">Elmhurst, IL</span>
-              </div>
-            </div>
-            <div class="sf-cred-box">
-              <div class="sf-cred-item"><span class="sf-check">✓</span><div><strong>19+ years</strong><br><span style="font-size:13px;opacity:0.78;">Experienced local technicians serving Melrose Park</span></div></div>
-              <div class="sf-cred-item"><span class="sf-check">✓</span><div><strong>Transparent Upfront Scope</strong><br><span style="font-size:13px;opacity:0.78;">Clear expectations before anything begins</span></div></div>
-              <div class="sf-cred-item"><span class="sf-check">✓</span><div><strong>1-Tap Mobile &amp; Fast Callback</strong><br><span style="font-size:13px;opacity:0.78;">Direct desk at +1-708-450-0700</span></div></div>
-              <div class="sf-cred-item"><span class="sf-check">✓</span><div><strong>2027 AI &amp; Maps Verified</strong><br><span style="font-size:13px;opacity:0.78;">Structured LocalBusiness &amp; FAQPage AEO Schema</span></div></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="sf-sec" id="services">
-          <div class="sf-eyebrow">Complete Capabilities</div>
-          <h2 class="sf-h2">Services &amp; Specialties</h2>
-          <div class="sf-svc-grid">
-            <div class="sf-svc-card"><h3>OEM Scan Diagnostics</h3><p>Factory-level testing, zero guesswork.</p><a class="sf-svc-link" href="tel:+17084500700">Reserve Diagnostic Bay →</a></div><div class="sf-svc-card"><h3>Brakes &amp; Suspension</h3><p>Rotors, struts, bearings &amp; alignments.</p><a class="sf-svc-link" href="tel:+17084500700">Reserve Diagnostic Bay →</a></div><div class="sf-svc-card"><h3>Digital Photo Reports</h3><p>Clear safety priorities before approval.</p><a class="sf-svc-link" href="tel:+17084500700">Reserve Diagnostic Bay →</a></div><div class="sf-svc-card"><h3>Why Choose Midwest Auto Body?</h3><p>Dedicated local why choose midwest auto body? tailored for clients across Melrose Park &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+17084500700">Reserve Diagnostic Bay →</a></div><div class="sf-svc-card"><h3>Trusted Local Experts</h3><p>Dedicated local trusted local experts tailored for clients across Melrose Park &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+17084500700">Reserve Diagnostic Bay →</a></div><div class="sf-svc-card"><h3>Quality Work Done Right</h3><p>Dedicated local quality work done right tailored for clients across Melrose Park &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+17084500700">Reserve Diagnostic Bay →</a></div>
-          </div>
-        </div>
-
-        <div class="sf-sec" id="faq">
-          <div class="sf-eyebrow">Frequently Asked Questions</div>
-          <h2 class="sf-h2">Quick Answers Before You Book</h2>
-          <div class="sf-faq-list">
-            <details class="sf-faq" open><summary>Do I get an upfront written estimate?</summary><p>Every vehicle receives a digital inspection with photos and clear approval pricing first.</p></details><details class="sf-faq" ><summary>Which suburbs around Melrose Park do you serve?</summary><p>We proudly serve clients across Melrose Park, Riverside, Berwyn, La Grange, Brookfield, and surrounding western Chicagoland communities.</p></details><details class="sf-faq" ><summary>How do I schedule a consultation or quote?</summary><p>Use the interactive tool above, submit your mobile number for a rapid callback, or call +1-708-450-0700 directly.</p></details><details class="sf-faq" ><summary>Are your technicians licensed and established locally?</summary><p>Yes — Midwest Auto Body Shop Inc. operates locally in Illinois with full credentials and direct partner-backed standards.</p></details>
-          </div>
-        </div>
-
-        <footer class="sf-footer" id="contact">
-          <div>
-            <h4>Midwest Auto Body Shop Inc.</h4>
-            <p>44 United St</p>
-            <p style="margin-top:8px;">Mon-Fri: 8:00AM - 5:00PM</p>
-          </div>
-          <div>
-            <h4>Direct Contact</h4>
-            <a href="tel:+17084500700">Phone: +1-708-450-0700</a>
-            <a href="mailto:midwestautobody.general@gmail.com">Email: midwestautobody.general@gmail.com</a>
-            <a href="https://www.midwestautobodyshop.com/" target="_blank" rel="noopener">Website: https://www.midwestautobodyshop.com/</a>
-          </div>
-          <div>
-            <h4>Priority Callback</h4>
-            <form class="hc-form" onsubmit="return false;" style="display:flex;gap:8px;margin-top:6px;">
-              <input type="tel" placeholder="Your Mobile #" style="flex:1;padding:10px 12px;border-radius:6px;border:1px solid rgba(148,163,184,0.35);background:rgba(148,163,184,0.08);color:inherit;font-size:13px;">
-              <button type="submit" class="btn-pop" style="border:none;padding:10px 16px;border-radius:6px;font-weight:800;font-size:13px;cursor:pointer;">Call Me →</button>
-            </form>
-          </div>
-        </footer>
-        <div class="sf-copy">© Midwest Auto Body Shop Inc. • Melrose Park, IL • LocalBusiness &amp; FAQPage AEO Schema Ready</div>
+    <main class="hero-stage">
+      
+        <div class="story-col" style="min-width:0;display:flex;flex-direction:column;justify-content:center;">
+          <div class="buried-pill">✦ Tesla, Land Rover &amp; Audi Factory-Certified Collision Center • 19+ Years Experience</div>
+          <h1>Factory-Certified <span>Tesla, Audi &amp; Land Rover</span> Collision Repair.</h1>
+          <p class="lead-p">High-voltage EV batteries, structural aluminum frames, and Autopilot ADAS sensors cannot be trusted to an ordinary body shop. For 19+ years at 1327 N. 31st Ave in Melrose Park, Midwest Auto Body Shop restores Tesla, Land Rover, and Audi vehicles strictly to OEM factory blueprints.</p>
+          
+        <blockquote class="owner-quote">
+          “Genuine OEM parts, factory-certified aluminum &amp; EV structural tooling, and direct insurance claim advocacy so your vehicle&#x27;s safety and resale value stay 100% intact.”
+          <footer>— Midwest Auto Body Shop Inc. • Melrose Park</footer>
+        </blockquote>
+        
+          
+    <div class="ten-sec-box" id="action-box">
+      <div class="ts-top">
+        <span class="ts-kicker">10-Second OEM Certified Collision &amp; Insurance Estimate</span>
+        <span class="ts-badge">Genuine OEM Parts</span>
       </div>
+      <form class="ts-form" onsubmit="window.__showToast(event, 'Estimate request logged — Midwest Auto Body&#x27;s Melrose Park OEM desk will reach out right away!')">
+        <select aria-label="Select Need"><option value="Tesla Certified Collision / Body &amp; Sensor Repair">Tesla Certified Collision / Body &amp; Sensor Repair</option><option value="Land Rover / Range Rover Aluminum Repair">Land Rover / Range Rover Aluminum Repair</option><option value="Audi Certified Structural &amp; Paint Restoration">Audi Certified Structural &amp; Paint Restoration</option><option value="Other Luxury / Insurance Collision Claim">Other Luxury / Insurance Collision Claim</option></select>
+        <input type="text" placeholder="Your Name &amp; Model" required />
+        <input type="tel" placeholder="Mobile Phone #" required />
+        <button type="submit" class="btn-sheen">Request OEM Estimate →</button>
+      </form>
+    </div>
+    
+        </div>
+        <div class="vitrine-panel" style="min-width:0;background:#0b0e14;border:1px solid rgba(229, 27, 27, 0.28);border-radius:26px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;">
+          <div style="height:285px;position:relative;">
+        <div class="owner-photo-wrap">
+          <img src="media/photo_1.jpg" alt="Chicagoland Tesla, Land Rover &amp; Audi Certified Collision Specialists" style="width:100%;height:100%;object-fit:cover;object-position:center top;border-radius: 14px; border: 2px solid #ef4444;display:block;"/>
+          <div class="photo-cap">Chicagoland Tesla, Land Rover &amp; Audi Certified Collision Specialists</div>
+        </div>
+        </div>
+          <div style="display:grid;grid-template-columns:180px 1fr;align-items:center;gap:14px;border-top:1px solid rgba(255,255,255,0.14);padding-top:12px;">
+            <canvas id="glb-canvas" style="width:180px;height:170px;"></canvas>
+            <div>
+              <div style="font-family:'Space Grotesk', sans-serif;font-size:20px;font-weight:700;color:#f8fafc;margin-bottom:5px;">OEM Aluminum &amp; EV Precision</div>
+              <div style="font-size:12.5px;line-height:1.48;color:#cbd5e1;">Factory-certified collision restoration for Tesla, Land Rover &amp; Audi — 19+ years in Melrose Park.</div>
+            </div>
+          </div>
+        </div>
+        
+    </main>
+
+    <section class="pillar-strip">
+      <div class="pillar-cell"><span class="p-idx">01</span><div><strong>Tesla Factory Certified</strong><span>Trained EV technicians, battery-safe protocols, and direct Tesla OEM parts sourcing.</span></div></div><div class="pillar-cell"><span class="p-idx">02</span><div><strong>Land Rover &amp; Audi Aluminum</strong><span>Dedicated clean-room aluminum welding and factory structural jig alignment.</span></div></div><div class="pillar-cell"><span class="p-idx">03</span><div><strong>19+ Years &amp; Insurance Concierge</strong><span>We fight insurers for genuine OEM parts — never cheap aftermarket shortcuts.</span></div></div>
     </section>
-    
+  </div>
+
+  <section class="below-fold">
+    <div class="origin-grid" id="story">
+      <div>
+        <div class="sec-head">
+          <div class="sec-eyebrow">1327 N. 31st Ave • Melrose Park, IL</div>
+          <h2 class="sec-title">Why EV &amp; Luxury Owners Never Settle for Insurer-Preferred Discount Shops</h2>
+        </div>
+        <p class="origin-p">After an accident, insurance adjusters routinely steer Tesla, Audi, and Land Rover drivers toward generic high-volume shops that cut corners with aftermarket parts and skip factory ADAS sensor calibrations.</p><p class="origin-p">With 19+ years of craftsmanship in Melrose Park, Midwest Auto Body Shop invested in full Tesla, Land Rover, and Audi factory certifications — protecting your manufacturer warranty, structural crash safety, and resale value.</p>
+      </div>
+      <aside class="pol-box">
+        <div class="sec-eyebrow">OEM Certification Guarantees</div>
+        <div class="pol-item"><span class="pol-dot">✓</span><div><strong>100% Genuine OEM Parts</strong><p>Factory-authorized structural panels, glass, and sensors straight from the automaker.</p></div></div><div class="pol-item"><span class="pol-dot">✓</span><div><strong>ADAS &amp; Autopilot Calibration</strong><p>Post-repair camera, radar, and driver-assist verification to millimeter spec.</p></div></div><div class="pol-item"><span class="pol-dot">✓</span><div><strong>Your Legal Right to Choose</strong><p>In Illinois, you — not your insurer — choose which certified shop repairs your vehicle.</p></div></div>
+      </aside>
+    </div>
+
+    <div id="services">
+      <div class="sec-head">
+        <div class="sec-eyebrow">Factory-Certified Capabilities</div>
+        <h2 class="sec-title">Precision EV, Aluminum &amp; Luxury Restoration</h2>
+      </div>
+      <div class="svc-grid">
+        <div class="svc-card"><h3>Tesla Certified Collision Repair</h3><p>Model S, 3, X, Y &amp; Cybertruck structural, panel, glass, and paint restoration.</p><a href="#action-box">Request OEM Estimate →</a></div><div class="svc-card"><h3>Land Rover &amp; Range Rover Certified</h3><p>Dedicated aluminum-bay structural repair and factory-matched refinishing.</p><a href="#action-box">Request OEM Estimate →</a></div><div class="svc-card"><h3>Audi Certified Body &amp; Paint</h3><p>OEM-spec unibody alignment, paint booth color matching, and sensor calibration.</p><a href="#action-box">Request OEM Estimate →</a></div><div class="svc-card"><h3>EV High-Voltage Safety &amp; Diagnostics</h3><p>Factory-certified battery isolation and post-collision electrical verification.</p><a href="#action-box">Request OEM Estimate →</a></div><div class="svc-card"><h3>Insurance Claim &amp; Supplement Advocacy</h3><p>We document every OEM procedure so your insurer pays for proper factory repair.</p><a href="#action-box">Request OEM Estimate →</a></div><div class="svc-card"><h3>Spectro Color-Matched Refinishing</h3><p>Flawless factory clearcoat finish backed by 19+ years of Melrose Park pride.</p><a href="#action-box">Request OEM Estimate →</a></div>
+      </div>
+    </div>
+
+    <div id="faq">
+      <div class="sec-head">
+        <div class="sec-eyebrow">Clear Answers &amp; Client Expectations</div>
+        <h2 class="sec-title">Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-wrap">
+        <details class="faq-d" open><summary>Do I have to use the body shop my insurance company recommends?</summary><p>No — Illinois law guarantees your right to choose a Tesla, Land Rover, or Audi Certified shop like Midwest Auto Body.</p></details><details class="faq-d" ><summary>Why does Tesla Certification matter after even a minor bumper hit?</summary><p>Teslas hide ultrasonic sensors, radar, and structural aluminum behind bumpers — only certified shops have direct Tesla OEM parts and factory diagnostic tooling.</p></details><details class="faq-d" ><summary>What are your hours and location?</summary><p>Mon–Fri 8:00 AM – 5:00 PM at 1327 N. 31st Ave, Melrose Park, IL 60160.</p></details><details class="faq-d" ><summary>How quickly can I start an estimate?</summary><p>Submit your model &amp; phone above or call (708) 450-0700 directly.</p></details>
+      </div>
+    </div>
+
+    <footer class="site-foot">
+      <div>
+        <strong>Midwest Auto Body Shop Inc.</strong>
+        <div>1327 N. 31st Ave, Melrose Park, IL 60160</div>
+        <div style="margin-top:6px;">Mon–Fri: 8:00 AM – 5:00 PM • 1327 N. 31st Ave, Melrose Park</div>
+      </div>
+      <div>
+        <strong>Direct Contact</strong>
+        <a href="tel:+17084500700">Phone: (708) 450-0700</a>
+        <a href="mailto:midwestautobody.general@gmail.com">Email: midwestautobody.general@gmail.com</a>
+      </div>
+      <div>
+        <strong>Local &amp; AI-Verified Presence</strong>
+        <div>1327 N. 31st Ave, Melrose Park, IL 60160 • Tesla, Land Rover &amp; Audi Certified Collision Center • 19+ Years.</div>
+      </div>
+    </footer>
+  </section>
+
+  <div id="live-toast"></div>
+
   <script>
-    
-    function updCalc(v) {
-      const n = parseFloat(v);
-      document.getElementById('cVal').textContent = n + ' axles/items';
-      const lo = Math.round(120 + n * 165);
-      const hi = Math.round(lo * 1.25);
-      document.getElementById('cEst').textContent = '$' + lo.toLocaleString() + ' – $' + hi.toLocaleString();
-    }
-    
+    window.addEventListener('mousemove', (e) => {
+      document.documentElement.style.setProperty('--mx', (e.clientX / window.innerWidth * 100).toFixed(1) + '%');
+      document.documentElement.style.setProperty('--my', (e.clientY / window.innerHeight * 100).toFixed(1) + '%');
+    });
+    window.__showToast = function(ev, msg) {
+      ev.preventDefault();
+      const t = document.getElementById('live-toast');
+      t.textContent = '✓ ' + msg;
+      t.style.display = 'block';
+      setTimeout(() => { t.style.display = 'none'; }, 4500);
+    };
     
     (function() {
       const canvas = document.getElementById('glb-canvas');
       if (!canvas || typeof THREE === 'undefined') return;
       const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true, preserveDrawingBuffer: true });
-      const W = canvas.clientWidth || 360;
-      const H = canvas.clientHeight || 340;
+      const W = canvas.clientWidth || 440, H = canvas.clientHeight || 400;
       renderer.setSize(W, H, false);
       renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
-      renderer.outputEncoding = THREE.sRGBEncoding;
       renderer.toneMapping = THREE.ACESFilmicToneMapping;
-      renderer.toneMappingExposure = 0.96;
+      renderer.toneMappingExposure = 0.90;
 
       const scene = new THREE.Scene();
-      const camera = new THREE.PerspectiveCamera(34, W / H, 0.1, 100);
-      camera.position.set(0, 0.06, 5.4);
+      const camera = new THREE.PerspectiveCamera(36, W / H, 0.1, 100);
+      camera.position.set(0, 0.15, 5.4);
 
-      const accentInt = parseInt("e51b1b", 16);
-      const accent2Int = parseInt("e09f21", 16);
-      const isLight = false;
-      const KIND = "kinetic_turbine";
-
-      scene.add(new THREE.AmbientLight(0xffffff, isLight ? 0.44 : 0.34));
-      const keyL = new THREE.DirectionalLight(0xffffff, 1.35);
-      keyL.position.set(4.2, 5.4, 5.5);
+      scene.add(new THREE.AmbientLight(0xffffff, 0.42));
+      const keyL = new THREE.DirectionalLight(0xfff8eb, 2.0);
+      keyL.position.set(3.6, 4.4, 4.8);
       scene.add(keyL);
-      const rim1 = new THREE.PointLight(accentInt, isLight ? 2.2 : 3.4, 22);
-      rim1.position.set(-3.8, 2.2, 3.0);
-      scene.add(rim1);
-      const rim2 = new THREE.PointLight(accent2Int, isLight ? 1.6 : 2.4, 20);
-      rim2.position.set(3.8, -1.8, 2.8);
-      scene.add(rim2);
+      const fillL = new THREE.DirectionalLight(0xe51b1b, 1.25);
+      fillL.position.set(-4.0, 1.5, 3.0);
+      scene.add(fillL);
+      const rimL = new THREE.PointLight(0x38bdf8, 1.35, 16);
+      rimL.position.set(0.5, -3.2, -2.5);
+      scene.add(rimL);
 
-      const rig = new THREE.Group();
-      scene.add(rig);
+      const mPri = new THREE.MeshStandardMaterial({ color: 0xe51b1b, metalness: 0.48, roughness: 0.24 });
+      const mSec = new THREE.MeshStandardMaterial({ color: 0x334155, metalness: 0.35, roughness: 0.28 });
+      const mMet = new THREE.MeshStandardMaterial({ color: 0xe2e8f0, metalness: 0.84, roughness: 0.18 });
+      const mGem = new THREE.MeshPhysicalMaterial({ color: 0xf8fafc, metalness: 0.08, roughness: 0.06, clearcoat: 1.0, reflectivity: 1.0 });
+      const mDark = new THREE.MeshStandardMaterial({ color: 0x1e293b, metalness: 0.62, roughness: 0.30 });
 
-      const matMain = new THREE.MeshStandardMaterial({ color: accentInt, metalness: 0.42, roughness: 0.28, emissive: accentInt, emissiveIntensity: isLight ? 0.10 : 0.22 });
-      const matSec  = new THREE.MeshStandardMaterial({ color: accent2Int, metalness: 0.55, roughness: 0.24, emissive: accent2Int, emissiveIntensity: isLight ? 0.08 : 0.18 });
-      const matPearl = new THREE.MeshStandardMaterial({ color: 0xf8fafc, metalness: 0.22, roughness: 0.22 });
+      const root = new THREE.Group();
+      const gOuter = new THREE.Group();
+      const gMid = new THREE.Group();
+      const gCore = new THREE.Group();
+      root.add(gOuter); root.add(gMid); root.add(gCore);
+      scene.add(root);
 
-      const movers = [];
-      const pieces = [];
+      const mode = "mendoza_shield";
 
-      if (KIND === 'scales_of_justice') {
-        // Multi-Piece 3D Scales of Justice: Sculpted Gold Pillar + Gently Tipping Beam + Dual Hanging Balance Pans!
-        const pillar = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.14, 2.2, 24), matMain);
-        const base = new THREE.Mesh(new THREE.CylinderGeometry(0.56, 0.68, 0.16, 32), matMain);
-        base.position.y = -1.12;
-        const finial = new THREE.Mesh(new THREE.OctahedronGeometry(0.18, 0), matPearl);
-        finial.position.y = 1.18;
-        rig.add(pillar); rig.add(base); rig.add(finial);
-        const beamGrp = new THREE.Group(); beamGrp.position.y = 0.85; rig.add(beamGrp);
-        const beam = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.045, 2.15, 16), matSec);
-        beam.rotation.z = Math.PI / 2; beamGrp.add(beam);
-        [-1.02, 1.02].forEach((x) => {
-          const rod = new THREE.Mesh(new THREE.CylinderGeometry(0.015, 0.015, 0.72, 10), matPearl);
-          rod.position.set(x, -0.36, 0); beamGrp.add(rod);
-          const pan = new THREE.Mesh(new THREE.CylinderGeometry(0.36, 0.22, 0.10, 28), matMain);
-          pan.position.set(x, -0.74, 0); beamGrp.add(pan);
+      if (mode === "shine_compass") {
+        // Ascending Compass Rose & Family Pathway Rings (John F. Shine Immigration)
+        gOuter.add(new THREE.Mesh(new THREE.TorusGeometry(1.58, 0.038, 20, 96), mMet));
+        const r2 = new THREE.Mesh(new THREE.TorusGeometry(1.32, 0.028, 18, 90), mPri);
+        r2.rotation.x = 0.65; gMid.add(r2);
+        for (let i = 0; i < 4; i++) {
+          const needle = new THREE.Mesh(new THREE.ConeGeometry(0.19, 1.12, 4), i % 2 === 0 ? mMet : mPri);
+          needle.rotation.z = i * Math.PI / 2;
+          needle.position.set(Math.sin(-i * Math.PI / 2) * 0.56, Math.cos(i * Math.PI / 2) * 0.56, 0);
+          gCore.add(needle);
+        }
+        for (let i = 0; i < 4; i++) {
+          const sub = new THREE.Mesh(new THREE.ConeGeometry(0.11, 0.72, 4), mSec);
+          const a = Math.PI / 4 + i * Math.PI / 2;
+          sub.rotation.z = -a;
+          sub.position.set(Math.sin(a) * 0.42, Math.cos(a) * 0.42, 0.06);
+          gCore.add(sub);
+        }
+        gCore.add(new THREE.Mesh(new THREE.OctahedronGeometry(0.28, 1), mMet));
+      } else if (mode === "wakenight_scales") {
+        // Stabilized Equilibrium Scales & Sanctuary Shield Rings (Wakenight Family Law)
+        const pillar = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.14, 2.35, 28), mMet);
+        pillar.position.y = -0.15; gCore.add(pillar);
+        const base = new THREE.Mesh(new THREE.CylinderGeometry(0.55, 0.68, 0.16, 32), mDark);
+        base.position.y = -1.32; gCore.add(base);
+        const beam = new THREE.Mesh(new THREE.BoxGeometry(2.35, 0.08, 0.10), mMet);
+        beam.position.y = 0.88; gMid.add(beam);
+        [-1.08, 1.08].forEach((xPos) => {
+          const hanger = new THREE.Mesh(new THREE.CylinderGeometry(0.016, 0.016, 0.88, 12), mMet);
+          hanger.position.set(xPos, 0.42, 0); gMid.add(hanger);
+          const pan = new THREE.Mesh(new THREE.CylinderGeometry(0.42, 0.22, 0.13, 28), mPri);
+          pan.position.set(xPos, -0.04, 0); gMid.add(pan);
         });
-        movers.push({ obj: beamGrp, rz: 0.0 }, { obj: finial, ry: 1.4 });
-        pieces.push({ obj: beamGrp, flutter: true, baseRx: 0, phase: 0 });
-      } else if (KIND === 'diamond_ring') {
-        // Multi-Piece 3D Brilliant-Cut Diamond + Spinning Gold Solitaire Band + 3 Orbiting Sparkle Facets!
-        const band = new THREE.Mesh(new THREE.TorusGeometry(0.95, 0.11, 24, 96), matMain);
-        band.position.y = -0.22;
-        rig.add(band);
-        const gemGrp = new THREE.Group(); gemGrp.position.y = 0.92; rig.add(gemGrp);
-        const crown = new THREE.Mesh(new THREE.CylinderGeometry(0.38, 0.56, 0.24, 8), matPearl);
-        crown.position.y = 0.14;
-        const pav = new THREE.Mesh(new THREE.ConeGeometry(0.56, 0.62, 8), matPearl);
-        pav.rotation.x = Math.PI; pav.position.y = -0.28;
-        gemGrp.add(crown); gemGrp.add(pav);
-        movers.push({ obj: band, ry: 0.65 }, { obj: gemGrp, ry: -1.15, bob: 0.08 });
-      } else if (KIND === 'equity_bars') {
-        // Multi-Piece 3D Ascending Executive Equity Bars + Orbiting Precision Calibration Ring!
-        const barGrp = new THREE.Group(); rig.add(barGrp);
-        [[-0.78, 0.75], [-0.26, 1.15], [0.26, 1.55], [0.78, 2.05]].forEach(([x, h], idx) => {
-          const bar = new THREE.Mesh(new THREE.BoxGeometry(0.34, h, 0.34), idx % 2 === 0 ? matMain : matSec);
-          bar.position.set(x, -1.05 + h / 2, 0);
-          barGrp.add(bar);
-          pieces.push({ obj: bar, baseY: -1.05 + h / 2, phase: idx * 0.75 });
+        const halo = new THREE.Mesh(new THREE.TorusGeometry(1.62, 0.03, 16, 96), mPri);
+        halo.rotation.y = 0.45; halo.rotation.x = 0.35; gOuter.add(halo);
+        const halo2 = new THREE.Mesh(new THREE.TorusGeometry(1.48, 0.022, 16, 96), mMet);
+        halo2.rotation.x = 1.15; gOuter.add(halo2);
+      } else if (mode === "teil_armillary") {
+        // Global Trade Armillary Sphere & 6-Continent Meridian Gyroscope (TEIL Firms)
+        for (let i = 0; i < 4; i++) {
+          const mer = new THREE.Mesh(new THREE.TorusGeometry(1.38, 0.032, 18, 96), i === 0 ? mMet : mPri);
+          mer.rotation.y = (i * Math.PI) / 4;
+          gMid.add(mer);
+        }
+        const eq = new THREE.Mesh(new THREE.TorusGeometry(1.56, 0.045, 20, 96), mMet);
+        eq.rotation.x = Math.PI / 2.2; gOuter.add(eq);
+        const coreGlobe = new THREE.Mesh(new THREE.IcosahedronGeometry(0.62, 2), mSec);
+        gCore.add(coreGlobe);
+        for (let i = 0; i < 6; i++) {
+          const node = new THREE.Mesh(new THREE.SphereGeometry(0.09, 16, 16), mMet);
+          const a = (i / 6) * Math.PI * 2;
+          node.position.set(Math.cos(a) * 1.56, Math.sin(a) * 0.25, Math.sin(a) * 1.56);
+          gOuter.add(node);
+        }
+      } else if (mode === "mendoza_shield") {
+        // Kinetic Advocate Shield Crest & Balancing Justice Column (Alex Mendoza Law)
+        const shShape = new THREE.Shape();
+        shShape.moveTo(0, 1.25); shShape.quadraticCurveTo(1.05, 1.15, 1.0, 0.2);
+        shShape.quadraticCurveTo(0.85, -0.78, 0, -1.32);
+        shShape.quadraticCurveTo(-0.85, -0.78, -1.0, 0.2);
+        shShape.quadraticCurveTo(-1.05, 1.15, 0, 1.25);
+        const shGeo = new THREE.ExtrudeGeometry(shShape, { depth: 0.22, bevelEnabled: true, bevelThickness: 0.07, bevelSize: 0.06, bevelSegments: 4 });
+        shGeo.center();
+        gCore.add(new THREE.Mesh(shGeo, mPri));
+        const star = new THREE.Mesh(new THREE.OctahedronGeometry(0.42, 0), mMet);
+        star.position.z = 0.22; gMid.add(star);
+        const o1 = new THREE.Mesh(new THREE.TorusGeometry(1.58, 0.036, 18, 96), mMet);
+        o1.rotation.x = 0.72; gOuter.add(o1);
+        const o2 = new THREE.Mesh(new THREE.TorusGeometry(1.44, 0.025, 18, 96), mSec);
+        o2.rotation.y = 0.85; gOuter.add(o2);
+      } else if (mode === "dinatale_column") {
+        // Fluted Classical Courthouse Column & Brass Balance Rings (DiNatale Law North Riverside)
+        const shaft = new THREE.Mesh(new THREE.CylinderGeometry(0.44, 0.50, 2.05, 16), mSec);
+        gCore.add(shaft);
+        const cap = new THREE.Mesh(new THREE.BoxGeometry(1.24, 0.22, 1.24), mMet);
+        cap.position.y = 1.12; gCore.add(cap);
+        const plinth = new THREE.Mesh(new THREE.BoxGeometry(1.32, 0.24, 1.32), mMet);
+        plinth.position.y = -1.12; gCore.add(plinth);
+        [-0.45, 0.45].forEach((x) => {
+          const vol = new THREE.Mesh(new THREE.TorusGeometry(0.18, 0.055, 14, 32), mPri);
+          vol.position.set(x, 0.96, 0.52); gCore.add(vol);
         });
-        const orbit = new THREE.Mesh(new THREE.TorusGeometry(1.42, 0.035, 16, 80), matPearl);
-        orbit.rotation.x = Math.PI / 2.6;
-        rig.add(orbit);
-        movers.push({ obj: barGrp, ry: 0.42 }, { obj: orbit, rz: 0.85, ry: -0.55 });
-      } else if (KIND === 'dental_tooth_stars') {
-        // Sculpted 3D Pearlescent Tooth Crown + 3 Orbiting 4-Point Crystal Stars + Dual Ribbons
-        const sh = new THREE.Shape();
-        sh.moveTo(-0.55, 0.85);
-        sh.bezierCurveTo(-1.05, 0.85, -1.18, 0.28, -0.95, -0.35);
-        sh.bezierCurveTo(-0.78, -0.82, -0.58, -1.12, -0.34, -1.08);
-        sh.bezierCurveTo(-0.16, -1.05, -0.10, -0.52, 0.0, -0.52);
-        sh.bezierCurveTo(0.10, -0.52, 0.16, -1.05, 0.34, -1.08);
-        sh.bezierCurveTo(0.58, -1.12, 0.78, -0.82, 0.95, -0.35);
-        sh.bezierCurveTo(1.18, 0.28, 1.05, 0.85, 0.55, 0.85);
-        sh.bezierCurveTo(0.28, 0.85, 0.14, 0.62, 0.0, 0.62);
-        sh.bezierCurveTo(-0.14, 0.62, -0.28, 0.85, -0.55, 0.85);
-        const toothGeo = new THREE.ExtrudeGeometry(sh, { depth: 0.36, bevelEnabled: true, bevelThickness: 0.16, bevelSize: 0.14, bevelSegments: 5 });
-        toothGeo.center();
-        const tooth = new THREE.Mesh(toothGeo, matMain);
-        tooth.scale.setScalar(0.86);
-        rig.add(tooth);
-        movers.push({ obj: tooth, ry: 0.55, bob: 0.09 });
-
-        // 3 Independent Orbiting 3D Crystal Gleam Stars
-        const starGeo = new THREE.OctahedronGeometry(0.18, 0);
+        const r1 = new THREE.Mesh(new THREE.TorusGeometry(1.58, 0.034, 18, 96), mMet);
+        r1.rotation.x = 1.08; gOuter.add(r1);
+        const r2 = new THREE.Mesh(new THREE.TorusGeometry(1.42, 0.026, 18, 96), mPri);
+        r2.rotation.y = 0.78; gMid.add(r2);
+      } else if (mode === "jw_bridal_bands") {
+        // Brilliant-Cut Diamond Suspended Inside Intertwined Gold & Platinum Bands (James & Williams)
+        const band1 = new THREE.Mesh(new THREE.TorusGeometry(1.28, 0.105, 28, 96), mMet);
+        band1.rotation.x = 0.42; gOuter.add(band1);
+        const band2 = new THREE.Mesh(new THREE.TorusGeometry(1.12, 0.088, 28, 96), mSec);
+        band2.rotation.y = 0.78; band2.rotation.x = -0.35; gMid.add(band2);
+        const crown = new THREE.Mesh(new THREE.CylinderGeometry(0.36, 0.62, 0.26, 8), mGem);
+        crown.position.y = 0.18; gCore.add(crown);
+        const pav = new THREE.Mesh(new THREE.ConeGeometry(0.62, 0.76, 8), mGem);
+        pav.rotation.x = Math.PI; pav.position.y = -0.33; gCore.add(pav);
+      } else if (mode === "paolucci_halo") {
+        // Ruby-Hearted Cushion Gemstone & 16-Stone Diamond Pavé Halo (Paolucci Jewelers Since 1972)
+        const rubyMat = new THREE.MeshPhysicalMaterial({ color: 0xe51b1b, metalness: 0.15, roughness: 0.08, clearcoat: 1.0 });
+        const centerGem = new THREE.Mesh(new THREE.OctahedronGeometry(0.68, 1), rubyMat);
+        centerGem.scale.set(1.0, 1.18, 0.72); gCore.add(centerGem);
+        const setting = new THREE.Mesh(new THREE.TorusGeometry(1.08, 0.055, 22, 80), mMet);
+        gMid.add(setting);
+        for (let i = 0; i < 16; i++) {
+          const a = (i / 16) * Math.PI * 2;
+          const d = new THREE.Mesh(new THREE.OctahedronGeometry(0.11, 0), mGem);
+          d.position.set(Math.cos(a) * 1.08, Math.sin(a) * 1.08, 0.04);
+          gMid.add(d);
+        }
+        const shank = new THREE.Mesh(new THREE.TorusGeometry(1.52, 0.036, 20, 96), mMet);
+        shank.rotation.x = 1.05; gOuter.add(shank);
+      } else if (mode === "dariusz_bench") {
+        // Exploded Custom Bench Ring Architecture (Floating Emerald-Cut Gem + 4-Prong Basket + Sculpted Band)
+        const band = new THREE.Mesh(new THREE.TorusGeometry(1.08, 0.115, 28, 96), mMet);
+        band.position.y = -0.32; gMid.add(band);
+        for (let i = 0; i < 4; i++) {
+          const a = Math.PI / 4 + (i * Math.PI) / 2;
+          const prong = new THREE.Mesh(new THREE.CylinderGeometry(0.032, 0.022, 0.62, 12), mMet);
+          prong.position.set(Math.cos(a) * 0.36, 0.88, Math.sin(a) * 0.26);
+          gCore.add(prong);
+        }
+        const emGem = new THREE.Mesh(new THREE.BoxGeometry(0.68, 0.38, 0.50), mGem);
+        emGem.position.y = 1.05; gCore.add(emGem);
+        const orbit = new THREE.Mesh(new THREE.TorusGeometry(1.56, 0.026, 18, 96), mPri);
+        orbit.rotation.x = 0.85; orbit.rotation.y = 0.35; gOuter.add(orbit);
+      } else if (mode === "delreal_pillars") {
+        // 4-Tier Ascending Cobalt & Gold Tax-Savings Pillars + Year-Round Orbit (Del Real Tax)
+        const heights = [0.75, 1.22, 1.72, 2.24];
+        heights.forEach((h, i) => {
+          const bar = new THREE.Mesh(new THREE.BoxGeometry(0.38, h, 0.38), i === 3 ? mMet : (i % 2 === 0 ? mPri : mSec));
+          bar.position.set(-0.82 + i * 0.55, -1.05 + h / 2, (i - 1.5) * 0.14);
+          gCore.add(bar);
+        });
+        const r1 = new THREE.Mesh(new THREE.TorusGeometry(1.58, 0.036, 18, 96), mMet);
+        r1.rotation.x = 1.12; gOuter.add(r1);
+        const r2 = new THREE.Mesh(new THREE.TorusGeometry(1.38, 0.024, 18, 96), mPri);
+        r2.rotation.y = 0.65; gMid.add(r2);
+      } else if (mode === "vaneck_gyro") {
+        // Precision Teal & Silver Numbers Compass Gyroscope (Van Eck & Dykstra La Grange)
+        gOuter.add(new THREE.Mesh(new THREE.TorusGeometry(1.52, 0.05, 22, 96), mPri));
+        const rMid = new THREE.Mesh(new THREE.TorusGeometry(1.18, 0.045, 22, 96), mMet);
+        rMid.rotation.y = Math.PI / 3; gMid.add(rMid);
+        const rIn = new THREE.Mesh(new THREE.TorusGeometry(0.84, 0.04, 22, 80), mSec);
+        rIn.rotation.x = Math.PI / 2.5; gCore.add(rIn);
+        gCore.add(new THREE.Mesh(new THREE.DodecahedronGeometry(0.46, 0), mMet));
+      } else if (mode === "taxstitch_thread") {
+        // Flowing Golden Thread Weaving Through 5 Tailored Ledger Plates (Tax Stitch — Edward)
+        for (let i = 0; i < 5; i++) {
+          const plate = new THREE.Mesh(new THREE.BoxGeometry(1.55, 0.11, 0.95), i % 2 === 0 ? mDark : mSec);
+          plate.position.y = -0.92 + i * 0.46;
+          plate.rotation.y = (i - 2) * 0.14;
+          gCore.add(plate);
+        }
+        const pts = [];
+        for (let i = 0; i <= 60; i++) {
+          const t = (i / 60) * Math.PI * 2.5;
+          pts.push(new THREE.Vector3(Math.sin(t) * 0.95, -1.25 + (i / 60) * 2.5, Math.cos(t) * 0.68));
+        }
+        const curve = new THREE.CatmullRomCurve3(pts);
+        const thread = new THREE.Mesh(new THREE.TubeGeometry(curve, 96, 0.055, 16, false), mMet);
+        gMid.add(thread);
+        const needleRing = new THREE.Mesh(new THREE.TorusGeometry(1.58, 0.028, 16, 96), mMet);
+        needleRing.rotation.x = 1.15; gOuter.add(needleRing);
+      } else if (mode === "taxwise_shield") {
+        // Ascending Emerald Savings Tiers & Orbiting Shield Ring (Tax Wise Saver Hickory Hills)
         for (let i = 0; i < 3; i++) {
-          const pivot = new THREE.Group();
-          const st = new THREE.Mesh(starGeo, i === 0 ? matPearl : matSec);
-          st.scale.set(0.65, 1.45, 0.65);
-          st.position.set(1.28 + i * 0.14, (i - 1) * 0.42, 0);
-          pivot.add(st);
-          pivot.rotation.z = i * 0.75;
-          rig.add(pivot);
-          movers.push({ obj: pivot, ry: (i % 2 === 0 ? 1.15 : -0.95), rz: 0.35 * (i - 1) });
+          const coin = new THREE.Mesh(new THREE.CylinderGeometry(0.78 - i * 0.14, 0.78 - i * 0.14, 0.24, 36), i === 2 ? mMet : mPri);
+          coin.position.y = -0.58 + i * 0.48;
+          coin.rotation.x = 0.18;
+          gCore.add(coin);
         }
-      } else if (KIND === 'pet_paw_constellation') {
-        // Sculpted Central Heart Pad + 4 Independent Floating Toe-Pad Orbs Oscillating in Wave
-        const hs = new THREE.Shape();
-        hs.moveTo(0, -0.62);
-        hs.bezierCurveTo(-0.78, -0.10, -0.82, 0.58, -0.35, 0.62);
-        hs.bezierCurveTo(-0.12, 0.64, 0, 0.42, 0, 0.42);
-        hs.bezierCurveTo(0, 0.42, 0.12, 0.64, 0.35, 0.62);
-        hs.bezierCurveTo(0.82, 0.58, 0.78, -0.10, 0, -0.62);
-        const hGeo = new THREE.ExtrudeGeometry(hs, { depth: 0.24, bevelEnabled: true, bevelThickness: 0.12, bevelSize: 0.10, bevelSegments: 4 });
-        hGeo.center();
-        const heart = new THREE.Mesh(hGeo, matMain);
-        heart.position.y = -0.38;
-        rig.add(heart);
-        movers.push({ obj: heart, ry: 0.62, pulse: true });
-
-        const toeOffsets = [[-0.92, 0.26, 0.24], [-0.36, 0.82, 0.10], [0.36, 0.82, -0.10], [0.92, 0.26, -0.24]];
-        toeOffsets.forEach(([x, y, rz], idx) => {
-          const toe = new THREE.Mesh(new THREE.SphereGeometry(0.26, 24, 24), idx % 2 === 0 ? matSec : matPearl);
-          toe.scale.set(0.85, 1.18, 0.72);
-          toe.position.set(x, y, 0);
-          toe.rotation.z = rz;
-          rig.add(toe);
-          pieces.push({ obj: toe, baseY: y, phase: idx * 0.9 });
-        });
-      } else if (KIND === 'botanical_bloom') {
-        // Multi-Piece 3D Blooming Botanical Leaf Canopy (Outer 10 leaves + Counter-Spinning Inner 8 leaves + Sun Core!)
-        function mkLeaf(l, w) {
-          const s = new THREE.Shape();
-          s.moveTo(0, 0);
-          s.bezierCurveTo(w, l * 0.3, w * 0.85, l * 0.82, 0, l);
-          s.bezierCurveTo(-w * 0.85, l * 0.82, -w, l * 0.3, 0, 0);
-          return new THREE.ExtrudeGeometry(s, { depth: 0.04, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.02, bevelSegments: 3 });
+        const checkCrown = new THREE.Mesh(new THREE.OctahedronGeometry(0.34, 0), mMet);
+        checkCrown.position.y = 0.92; gMid.add(checkCrown);
+        const ring = new THREE.Mesh(new THREE.TorusGeometry(1.52, 0.038, 18, 96), mPri);
+        ring.rotation.x = 0.95; gOuter.add(ring);
+      } else if (mode === "grandvein_helix") {
+        // Dual-Channel Vascular Circulation Helix & Pulse Nodes (Grand Vein Specialists — Dr. Flores)
+        for (let s = 0; s < 2; s++) {
+          const pts = [];
+          for (let i = 0; i <= 54; i++) {
+            const a = (i / 54) * Math.PI * 3.0 + s * Math.PI;
+            pts.push(new THREE.Vector3(Math.cos(a) * 0.78, -1.35 + (i / 54) * 2.7, Math.sin(a) * 0.78));
+          }
+          const tube = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 84, 0.075, 16, false), s === 0 ? mPri : mSec);
+          gCore.add(tube);
         }
-        const gOut = mkLeaf(1.32, 0.34), gIn = mkLeaf(0.92, 0.24);
-        const cOut = new THREE.Group(), cIn = new THREE.Group();
-        cIn.position.z = 0.14;
-        rig.add(cOut); rig.add(cIn);
-        for (let i = 0; i < 10; i++) {
-          const hld = new THREE.Group(); hld.rotation.z = (i / 10) * Math.PI * 2;
-          const lf = new THREE.Mesh(gOut, matMain); lf.position.y = 0.22; lf.rotation.x = 0.18;
-          hld.add(lf); cOut.add(hld);
-          pieces.push({ obj: lf, flutter: true, phase: i * 0.62, baseRx: 0.18 });
+        for (let i = 0; i < 7; i++) {
+          const pulse = new THREE.Mesh(new THREE.SphereGeometry(0.11, 18, 18), mMet);
+          const a = (i / 7) * Math.PI * 2.6;
+          pulse.position.set(Math.cos(a) * 0.42, -1.05 + i * 0.35, Math.sin(a) * 0.42);
+          gMid.add(pulse);
         }
+        const oRing = new THREE.Mesh(new THREE.TorusGeometry(1.54, 0.028, 16, 96), mPri);
+        oRing.rotation.x = 1.1; gOuter.add(oRing);
+      } else if (mode === "essential_botanical") {
+        // Blooming Terracotta-Gold Botanical Petals & Dewdrop Constellation (Nicole's Essential Skin Care)
+        const pGeo = new THREE.SphereGeometry(0.46, 22, 18);
+        pGeo.scale(0.36, 1.0, 0.14);
+        for (let i = 0; i < 12; i++) {
+          const a = (i / 12) * Math.PI * 2;
+          const pet = new THREE.Mesh(pGeo, i % 2 === 0 ? mPri : mSec);
+          pet.position.set(Math.cos(a) * 0.68, Math.sin(a) * 0.68, -0.05);
+          pet.rotation.z = a - Math.PI / 2;
+          pet.rotation.x = 0.25;
+          gMid.add(pet);
+        }
+        gCore.add(new THREE.Mesh(new THREE.SphereGeometry(0.34, 28, 28), mMet));
         for (let i = 0; i < 8; i++) {
-          const hld = new THREE.Group(); hld.rotation.z = (i / 8) * Math.PI * 2 + 0.3;
-          const lf = new THREE.Mesh(gIn, matSec); lf.position.y = 0.16; lf.rotation.x = -0.18;
-          hld.add(lf); cIn.add(hld);
-          pieces.push({ obj: lf, flutter: true, phase: i * 0.78, baseRx: -0.18 });
+          const a = (i / 8) * Math.PI * 2;
+          const dew = new THREE.Mesh(new THREE.SphereGeometry(0.095, 18, 18), mGem);
+          dew.position.set(Math.cos(a) * 1.38, Math.sin(a) * 1.38, Math.sin(a * 2) * 0.22);
+          gOuter.add(dew);
         }
-        const core = new THREE.Mesh(new THREE.IcosahedronGeometry(0.34, 1), matPearl);
-        core.position.z = 0.22;
-        rig.add(core);
-        movers.push({ obj: cOut, rz: 0.34 }, { obj: cIn, rz: -0.62 }, { obj: core, ry: 1.2, rx: 0.7 });
-      } else if (KIND === 'kinetic_turbine') {
-        // Multi-Piece 3D Kinetic Turbine: 8 Sculpted Blades + Counter-Spinning Slotted Ring + Star Hub
-        const blades = new THREE.Group();
-        rig.add(blades);
-        const bGeo = new THREE.BoxGeometry(0.18, 0.92, 0.06);
-        for (let i = 0; i < 8; i++) {
-          const hld = new THREE.Group(); hld.rotation.z = (i / 8) * Math.PI * 2;
-          const b = new THREE.Mesh(bGeo, i % 2 === 0 ? matMain : matSec);
-          b.position.y = 0.64; b.rotation.y = 0.42;
-          hld.add(b); blades.add(hld);
-        }
-        const outerRing = new THREE.Mesh(new THREE.TorusGeometry(1.22, 0.075, 20, 64), matPearl);
-        const innerRing = new THREE.Mesh(new THREE.TorusGeometry(1.06, 0.032, 16, 64), matMain);
-        const hub = new THREE.Mesh(new THREE.OctahedronGeometry(0.32, 0), matSec);
-        rig.add(outerRing); rig.add(innerRing); rig.add(hub);
-        movers.push({ obj: blades, rz: 1.35 }, { obj: outerRing, ry: -0.55 }, { obj: innerRing, rx: 0.85 }, { obj: hub, ry: -1.4, rz: 0.6 });
-      } else if (KIND === 'kinetic_ribbons') {
-        // Dual Flowing 3D Helical Ribbons + 3 Pulsing Pearlescent Balance Spheres
-        const pts1 = [], pts2 = [];
-        for (let i = 0; i <= 44; i++) {
-          const u = i / 44, a = u * Math.PI * 2.8, y = (u - 0.5) * 2.5, r = 0.68;
-          pts1.push(new THREE.Vector3(Math.cos(a) * r, y, Math.sin(a) * r));
-          pts2.push(new THREE.Vector3(Math.cos(a + Math.PI) * r, y, Math.sin(a + Math.PI) * r));
-        }
-        const rib = new THREE.Group();
-        rib.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts1), 64, 0.08, 12, false), matMain));
-        rib.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts2), 64, 0.072, 12, false), matSec));
-        rig.add(rib);
-        movers.push({ obj: rib, ry: 0.92 });
-        [-0.75, 0, 0.75].forEach((y, idx) => {
-          const sp = new THREE.Mesh(new THREE.SphereGeometry(idx === 1 ? 0.24 : 0.16, 24, 24), matPearl);
-          sp.position.y = y;
-          rig.add(sp);
-          pieces.push({ obj: sp, baseY: y, phase: idx * 1.1 });
-        });
+        gOuter.add(new THREE.Mesh(new THREE.TorusGeometry(1.38, 0.022, 16, 96), mMet));
       } else {
-        // Multi-Piece 3D Gyroscopic Artisan Sculpture (3 Counter-Tumbling Gimbal Rings + Faceted Core)
-        const r1 = new THREE.Mesh(new THREE.TorusGeometry(1.24, 0.062, 20, 80), matMain);
-        const r2 = new THREE.Mesh(new THREE.TorusGeometry(0.96, 0.048, 20, 80), matSec);
-        const r3 = new THREE.Mesh(new THREE.TorusGeometry(0.68, 0.036, 16, 64), matPearl);
-        const core = new THREE.Mesh(new THREE.OctahedronGeometry(0.38, 0), matMain);
-        r2.rotation.x = Math.PI / 3;
-        r3.rotation.y = Math.PI / 3;
-        rig.add(r1); rig.add(r2); rig.add(r3); rig.add(core);
-        movers.push({ obj: r1, ry: 0.55, rx: 0.22 }, { obj: r2, rx: -0.92, rz: 0.45 }, { obj: r3, ry: -1.25, rx: 0.65 }, { obj: core, ry: 1.4, rz: -0.7 });
+        // Flowing Magenta-Rose & Champagne Silk Contours + Luminous Pearls (Express Med Spa La Grange)
+        for (let r = 0; r < 3; r++) {
+          const pts = [];
+          for (let i = 0; i <= 60; i++) {
+            const a = (i / 60) * Math.PI * 2;
+            const rad = 1.08 + 0.24 * Math.sin(a * 3 + r * 2.1);
+            pts.push(new THREE.Vector3(Math.cos(a) * rad, Math.sin(a) * rad * 0.88, Math.sin(a * 2 + r) * 0.36));
+          }
+          const silk = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts, true), 96, 0.052, 16, true), r === 0 ? mPri : (r === 1 ? mSec : mMet));
+          if (r === 0) gOuter.add(silk); else if (r === 1) gMid.add(silk); else gCore.add(silk);
+        }
+        gCore.add(new THREE.Mesh(new THREE.SphereGeometry(0.36, 32, 32), mGem));
       }
 
-      // Dual Luminous Orbital Halo Rings + 52 Floating Sparkle Motes
-      const h1 = new THREE.Mesh(new THREE.TorusGeometry(1.62, 0.015, 16, 96), new THREE.MeshBasicMaterial({ color: accentInt, transparent: true, opacity: isLight ? 0.48 : 0.68 }));
-      h1.rotation.x = 1.18; scene.add(h1);
-      const h2 = new THREE.Mesh(new THREE.TorusGeometry(1.82, 0.010, 12, 96), new THREE.MeshBasicMaterial({ color: accent2Int, transparent: true, opacity: isLight ? 0.30 : 0.42 }));
-      h2.rotation.x = -1.06; h2.rotation.y = 0.42; scene.add(h2);
-
-      const pCount = 52;
-      const pPos = new Float32Array(pCount * 3);
-      for (let i = 0; i < pCount; i++) {
-        const ang = (i / pCount) * Math.PI * 2 + (i % 5) * 0.4;
-        const rad = 1.38 + (i % 7) * 0.18;
-        pPos[i * 3] = Math.cos(ang) * rad;
-        pPos[i * 3 + 1] = ((i % 9) - 4) * 0.34;
-        pPos[i * 3 + 2] = Math.sin(ang) * rad * 0.72;
-      }
-      const pGeo = new THREE.BufferGeometry();
-      pGeo.setAttribute('position', new THREE.BufferAttribute(pPos, 3));
-      const particles = new THREE.Points(pGeo, new THREE.PointsMaterial({ color: accentInt, size: isLight ? 0.064 : 0.078, transparent: true, opacity: isLight ? 0.65 : 0.85 }));
-      scene.add(particles);
-
-      let tx = 0, ty = 0, cx = 0, cy = 0;
+      let mx = 0, my = 0;
       window.addEventListener('mousemove', (e) => {
-        tx = (e.clientX / window.innerWidth - 0.5) * 1.15;
-        ty = (e.clientY / window.innerHeight - 0.5) * 0.8;
+        mx = (e.clientX / window.innerWidth - 0.5) * 0.55;
+        my = (e.clientY / window.innerHeight - 0.5) * 0.35;
       });
 
-      window.__renderAtTime = function(tSec) {
-        cx += (tx - cx) * 0.08;
-        cy += (ty - cy) * 0.08;
-        rig.rotation.y = Math.sin(tSec * 0.55) * 0.22 + cx;
-        rig.rotation.x = Math.cos(tSec * 0.48) * 0.12 + cy;
-        rig.position.y = Math.sin(tSec * 1.45) * 0.06;
-        for (const m of movers) {
-          if (m.ry) m.obj.rotation.y = tSec * m.ry;
-          if (m.rx) m.obj.rotation.x = tSec * m.rx;
-          if (m.rz) m.obj.rotation.z = tSec * m.rz;
-          if (m.bob) m.obj.position.y = Math.sin(tSec * 1.8) * m.bob;
-          if (m.pulse) { const s = 1.0 + Math.sin(tSec * 2.2) * 0.05; m.obj.scale.set(s, s, s); }
-        }
-        for (const pc of pieces) {
-          if (pc.flutter) pc.obj.rotation.x = pc.baseRx + Math.sin(tSec * 2.1 + pc.phase) * 0.16;
-          else if (typeof pc.baseY === 'number') pc.obj.position.y = pc.baseY + Math.sin(tSec * 2.4 + pc.phase) * 0.10;
-        }
-        h1.rotation.z = tSec * 0.52;
-        h2.rotation.z = -tSec * 0.36;
-        particles.rotation.y = tSec * 0.26;
+      window.__renderAtTime = function(t) {
+        gOuter.rotation.y = t * 0.52 + mx;
+        gOuter.rotation.z = Math.sin(t * 0.7) * 0.14;
+        gMid.rotation.y = -t * 0.68 + mx * 0.6;
+        gMid.rotation.x = Math.cos(t * 0.6) * 0.18 + my;
+        gCore.rotation.y = t * 0.85;
+        root.position.y = Math.sin(t * 1.35) * 0.08;
         renderer.render(scene, camera);
       };
 
-      window.__renderAtTime(0.85);
-      let t0 = performance.now();
-      (function loop(now) {
-        if (!window.__hyperframesManual) window.__renderAtTime(0.85 + (now - t0) / 1000);
-        requestAnimationFrame(loop);
-      })(t0);
-    })();
-    
-    
-    (function() {
-      // Inject Volumetric Ambient Lighting + Cursor Spotlight + Live Toast
-      const amb = document.createElement('div');
-      amb.className = 'fx-ambient';
-      amb.innerHTML = '<div class="fx-orb o1"></div><div class="fx-orb o2"></div><div class="fx-beam"></div>';
-      document.body.prepend(amb);
-      const cg = document.createElement('div');
-      cg.className = 'fx-cursor-glow';
-      document.body.prepend(cg);
-      const toast = document.createElement('div');
-      toast.className = 'fx-toast';
-      toast.id = 'fxToast';
-      document.body.appendChild(toast);
-
-      // Live Cursor Spotlight Tracking
-      window.addEventListener('mousemove', (e) => {
-        document.documentElement.style.setProperty('--mx', e.clientX + 'px');
-        document.documentElement.style.setProperty('--my', e.clientY + 'px');
-      });
-
-      // Sync Glowing Range Slider Track Fill
-      function syncRange(inp) {
-        const mn = parseFloat(inp.min || 0), mx = parseFloat(inp.max || 100), vl = parseFloat(inp.value || 0);
-        const pct = ((vl - mn) / Math.max(1, mx - mn)) * 100;
-        inp.style.setProperty('--pct', pct.toFixed(1) + '%');
-      }
-      document.querySelectorAll('input[type=range]').forEach((inp) => {
-        syncRange(inp);
-        inp.addEventListener('input', () => {
-          syncRange(inp);
-          const est = document.getElementById('cEst');
-          if (est) {
-            est.classList.remove('pop-tick');
-            void est.offsetWidth;
-            est.classList.add('pop-tick');
-            setTimeout(() => est.classList.remove('pop-tick'), 180);
-          }
-        });
-      });
-
-      // Interactive Tactile Form Submission Toast
-      document.querySelectorAll('form').forEach((fm) => {
-        fm.addEventListener('submit', (ev) => {
-          ev.preventDefault();
-          const inp = fm.querySelector('input[type=tel], input[type=text]');
-          const val = inp && inp.value.trim() ? inp.value.trim() : 'your number';
-          toast.innerHTML = '<span class="live-dot"></span> Priority Request Confirmed — Local Dispatch Texting ' + val.replace(/</g,'');
-          toast.classList.add('show');
-          setTimeout(() => toast.classList.remove('show'), 4200);
-        });
-      });
-
-      // Inject Live Pulsing Beacon Dot on Kicker/Status tags
-      document.querySelectorAll('.tag, .eyebrow, .idx, .pill-tag, .status').forEach((el) => {
-        if (!el.querySelector('.live-dot')) {
-          el.innerHTML = '<span class="live-dot"></span>' + el.innerHTML.replace(/^●\s*/, '');
+      const t0 = performance.now();
+      function tick() {
+        if (!window.__hyperframesManual) {
+          window.__renderAtTime((performance.now() - t0) / 1000);
         }
-      });
-
-      // GSAP Staggered Kinetic Entrance (skipped only in headless screenshot snapshot mode if __skipIntro)
-      if (typeof gsap !== 'undefined' && !window.__hyperframesManual) {
-        const targets = document.querySelectorAll('header, h1, .sub, .lead, .desc, .hm-desc, .acts, .dispatch-card, .calc-box, .est-cell, .concierge, .hud-calc, .print-frame, .photo-cell, .arch-photo, .trust-pill, footer > *');
-        gsap.from(targets, {
-          y: 20,
-          opacity: 0,
-          duration: 0.65,
-          stagger: 0.045,
-          ease: 'power3.out',
-          clearProps: 'transform,opacity',
-        });
+        requestAnimationFrame(tick);
       }
+      tick();
     })();
     
   </script>
