@@ -6,9 +6,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Prairie Path Group — Paver Patios &amp; Landscaping in La Grange, IL</title>
   <meta name="description" content="Prairie Path Group delivers trusted paver patios &amp; landscaping in La Grange, IL. Call (708) 354-2182 for instant upfront estimates.">
-  <link rel="canonical" href="https://www.prairiepathgroup.com/">
+  <link rel="canonical" href="https://prairiepathgroup.com">
   <meta property="og:title" content="Prairie Path Group — La Grange, IL">
-  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Prairie Path Group", "telephone": "(708) 354-2182", "email": "info@prairiepathgroup.com", "url": "https://www.prairiepathgroup.com/", "address": {"@type": "PostalAddress", "streetAddress": "500 E Cossitt Ave, La Grange, IL 60525", "addressLocality": "La Grange", "addressRegion": "IL", "addressCountry": "US"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How deep is your base for Illinois winters?", "acceptedAnswer": {"@type": "Answer", "text": "We excavate and compact multi-lift aggregate bases engineered against Midwest frost heave."}}]}]</script>
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Prairie Path Group", "telephone": "(708) 354-2182", "email": "info@prairiepathgroup.com", "url": "https://prairiepathgroup.com", "address": {"@type": "PostalAddress", "streetAddress": "500 E Cossitt Ave, La Grange, IL 60525", "addressLocality": "La Grange", "addressRegion": "IL", "addressCountry": "US"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How deep is your base for Illinois winters?", "acceptedAnswer": {"@type": "Answer", "text": "We excavate and compact multi-lift aggregate bases engineered against Midwest frost heave."}}]}]</script>
   <script src="../assets/three.min.js"></script>
   <script src="../assets/GLTFLoader.js"></script>
   <script src="../assets/gsap.min.js"></script>
@@ -200,11 +200,181 @@
         transition: transform 0.35s cubic-bezier(0.22,1,0.36,1), opacity 0.35s ease;
       }
       .fx-toast.show { transform: translateY(0); opacity: 1; }
+
+      /* RESPONSIVE FULL-WIDTH CENTERED SHELL (Fixes left-alignment on wide monitors + enables full scrollable site) */
+      html { scroll-behavior: smooth; width: 100%; }
+      body {
+        width: 100% !important;
+        min-height: 100vh !important;
+        height: auto !important;
+        overflow-x: hidden !important;
+        overflow-y: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+      .hero-fold-wrap {
+        width: 100%;
+        min-height: 860px;
+        position: relative;
+        display: flex;
+        justify-content: center;
+      }
+      .hero-fold-inner {
+        width: 100%;
+        max-width: 1280px;
+        min-height: 860px;
+        margin: 0 auto;
+        position: relative;
+      }
+      .hud-frame {
+        margin: 18px auto !important;
+      }
+
+      /* FULL-SITE BELOW-THE-FOLD SECTIONS (Centered max-width 1240px, theme-matched) */
+      .site-full-body {
+        width: 100%;
+        background: #f6f4ef;
+        color: #162328;
+        border-top: 1px solid rgba(22,35,40,0.12);
+        padding: 72px 24px 0;
+        position: relative;
+        z-index: 3;
+      }
+      .sf-container {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+      .sf-info-strip {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 18px;
+        margin-bottom: 68px;
+      }
+      .sf-info-card {
+        background: #ffffff;
+        border: 1px solid rgba(22,35,40,0.12);
+        border-top: 3px solid var(--ac);
+        border-radius: 12px;
+        padding: 20px 22px;
+        box-shadow: 0 14px 36px -12px rgba(0,0,0,0.10);
+        transition: transform 0.22s ease, box-shadow 0.22s ease;
+      }
+      .sf-info-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 18px 42px -10px rgba(23,177,234,0.22);
+      }
+      .sf-info-lbl {
+        font-size: 11px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase;
+        color: var(--ac); margin-bottom: 6px;
+      }
+      .sf-info-val {
+        font-size: 15px; font-weight: 700; line-height: 1.45;
+        color: #132026;
+        word-break: break-word;
+      }
+      .sf-info-val a { color: inherit; text-decoration: none; }
+      .sf-info-val a:hover { color: var(--ac); }
+
+      .sf-sec { margin-bottom: 72px; }
+      .sf-eyebrow {
+        font-size: 11.5px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase;
+        color: var(--ac); margin-bottom: 10px;
+      }
+      .sf-h2 {
+        font-size: 34px; font-weight: 800; letter-spacing: -0.7px; margin-bottom: 16px;
+        color: #132026;
+      }
+      .sf-about-grid {
+        display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 36px; align-items: start;
+      }
+      .sf-about-p {
+        font-size: 16px; line-height: 1.72;
+        color: #44555e;
+        margin-bottom: 18px;
+      }
+      .sf-towns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+      .sf-town {
+        font-size: 12px; font-weight: 700; padding: 6px 12px; border-radius: 999px;
+        background: rgba(23,177,234,0.11);
+        color: #132026;
+        border: 1px solid rgba(23,177,234,0.32);
+      }
+      .sf-cred-box {
+        background: #ffffff;
+        border: 1px solid rgba(22,35,40,0.12);
+        border-radius: 14px; padding: 24px;
+        box-shadow: 0 18px 44px -14px rgba(0,0,0,0.10);
+      }
+      .sf-cred-item {
+        display: flex; align-items: flex-start; gap: 12px;
+        padding: 11px 0; border-bottom: 1px solid rgba(22,35,40,0.08);
+      }
+      .sf-cred-item:last-child { border-bottom: none; }
+      .sf-check {
+        width: 22px; height: 22px; border-radius: 50%; flex-shrink: 0;
+        background: var(--ac); color: #ffffff; font-weight: 900; font-size: 12px;
+        display: flex; align-items: center; justify-content: center; margin-top: 2px;
+      }
+
+      .sf-svc-grid {
+        display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 20px;
+      }
+      .sf-svc-card {
+        background: #ffffff;
+        border: 1px solid rgba(22,35,40,0.12);
+        border-radius: 14px; padding: 24px;
+        transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+      }
+      .sf-svc-card:hover {
+        transform: translateY(-4px);
+        border-color: var(--ac);
+        box-shadow: 0 20px 44px -12px rgba(23,177,234,0.22);
+      }
+      .sf-svc-card h3 { font-size: 18px; font-weight: 800; margin-bottom: 8px; color: #132026; }
+      .sf-svc-card p { font-size: 14px; line-height: 1.55; color: #52636c; margin-bottom: 14px; }
+      .sf-svc-link { font-size: 13px; font-weight: 800; color: var(--ac); text-decoration: none; }
+
+      .sf-faq-list { display: grid; gap: 12px; }
+      details.sf-faq {
+        background: #ffffff;
+        border: 1px solid rgba(22,35,40,0.12);
+        border-radius: 12px; padding: 18px 22px;
+      }
+      details.sf-faq[open] { border-color: var(--ac); box-shadow: 0 12px 30px -10px rgba(23,177,234,0.24); }
+      details.sf-faq summary {
+        cursor: pointer; font-weight: 800; font-size: 15.5px; list-style: none;
+        display: flex; justify-content: space-between; align-items: center;
+        color: #132026;
+      }
+      details.sf-faq summary::after { content: "+"; font-size: 20px; color: var(--ac); font-weight: 700; }
+      details.sf-faq[open] summary::after { content: "−"; }
+      details.sf-faq p { margin-top: 12px; font-size: 14.5px; line-height: 1.62; color: #52636c; }
+
+      .sf-footer {
+        margin-top: 24px;
+        border-top: 1px solid rgba(22,35,40,0.12);
+        padding: 44px 0 54px;
+        display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 32px; align-items: start;
+      }
+      .sf-footer h4 { font-size: 14px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; color: var(--ac); margin-bottom: 12px; }
+      .sf-footer p, .sf-footer a { font-size: 14px; line-height: 1.65; color: #475861; text-decoration: none; display: block; }
+      .sf-footer a:hover { color: var(--ac); }
+      .sf-copy {
+        text-align: center; padding: 20px 0 34px; font-size: 12.5px;
+        color: #64748b;
+        border-top: 1px solid rgba(22,35,40,0.08);
+      }
+      @media (max-width: 960px) {
+        .sf-about-grid, .sf-footer { grid-template-columns: 1fr; }
+      }
     </style>
     
 </head>
 <body>
-  
+  <div class="hero-fold-wrap">
+    <div class="hero-fold-inner">
+      
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
         <style>
           *{box-sizing:border-box;margin:0;padding:0;}
@@ -239,7 +409,7 @@
           .v-note p{font-size:12.5px;color:#a9bbb1;line-height:1.5;}
         </style>
         <header class="top-rule">
-          <div class="brand"><span style="width:11px;height:11px;background:#17b1ea;border-radius:2px;display:inline-block;"></span><span>Prairie Path Group</span></div>
+          <div class="brand"><svg width="38" height="38" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;filter:drop-shadow(0 4px 12px rgba(23,177,234,0.42));" aria-label="Prairie Path Group logo"><defs><linearGradient id="lg23177234" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#17b1ea"/><stop offset="100%" stop-color="#0d6687"/></linearGradient></defs><rect x="3" y="3" width="58" height="58" rx="14" fill="url(#lg23177234)"/><rect x="5" y="5" width="54" height="54" rx="12" stroke="rgba(255,255,255,0.42)" stroke-width="1.5"/><path d="M16 49 L48 49" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.55"/><text x="32" y="39" text-anchor="middle" fill="#ffffff" font-family="Plus Jakarta Sans,Segoe UI,sans-serif" font-weight="800" font-size="24" letter-spacing="-0.8">PP</text></svg><span>Prairie Path Group</span></div>
           <div class="addr">Locally Owned &amp; Operated &nbsp;—&nbsp; La Grange, IL</div>
           <a class="tel-btn" href="tel:+17083542182">Call (708) 354-2182</a>
         </header>
@@ -278,6 +448,90 @@
           </aside>
         </main>
         
+    </div>
+  </div>
+  
+    <section class="site-full-body" id="about">
+      <div class="sf-container">
+        <div class="sf-info-strip">
+          <div class="sf-info-card">
+            <div class="sf-info-lbl">Direct Phone</div>
+            <div class="sf-info-val"><a href="tel:+17083542182">(708) 354-2182</a></div>
+          </div>
+          <div class="sf-info-card">
+            <div class="sf-info-lbl">Location &amp; Service Hub</div>
+            <div class="sf-info-val">500 E Cossitt Ave, La Grange, IL 60525</div>
+          </div>
+          <div class="sf-info-card">
+            <div class="sf-info-lbl">Hours &amp; Availability</div>
+            <div class="sf-info-val">Mon–Sat: 7:00 AM – 6:00 PM (Emergency Dispatch Available)</div>
+          </div>
+          <div class="sf-info-card">
+            <div class="sf-info-lbl">Direct Email</div>
+            <div class="sf-info-val"><a href="mailto:info@prairiepathgroup.com">info@prairiepathgroup.com</a></div>
+          </div>
+        </div>
+
+        <div class="sf-sec">
+          <div class="sf-eyebrow">About Prairie Path Group</div>
+          <h2 class="sf-h2">Trusted Paver Patios &amp; Landscaping in La Grange, IL</h2>
+          <div class="sf-about-grid">
+            <div>
+              <p class="sf-about-p">We know how much your outdoor space means to you—it&#x27;s not just land, but a canvas for memories and relaxation. That&#x27;s why, with over 40 years of trusted experience and a dedication to excellence recognized by industry awards, we&#x27;re not just a landscape company; we&#x27;re your partners in crafting the perfect outdoor experience.</p>
+              <p class="sf-about-p">Whether you need immediate dispatch or a scheduled walkthrough, our La Grange crew arrives prepared, communicates clearly, and stands behind every job.</p>
+              <div class="sf-towns">
+                <span class="sf-town">La Grange, IL</span><span class="sf-town">Riverside, IL</span><span class="sf-town">Berwyn, IL</span><span class="sf-town">Brookfield, IL</span><span class="sf-town">Oak Park, IL</span><span class="sf-town">Elmhurst, IL</span><span class="sf-town">Hinsdale, IL</span>
+              </div>
+            </div>
+            <div class="sf-cred-box">
+              <div class="sf-cred-item"><span class="sf-check">✓</span><div><strong>Locally Owned &amp; Operated</strong><br><span style="font-size:13px;opacity:0.78;">Real local technicians serving La Grange</span></div></div>
+              <div class="sf-cred-item"><span class="sf-check">✓</span><div><strong>Upfront Written Scope</strong><br><span style="font-size:13px;opacity:0.78;">Clear pricing before any work begins</span></div></div>
+              <div class="sf-cred-item"><span class="sf-check">✓</span><div><strong>1-Tap Mobile &amp; Fast Callback</strong><br><span style="font-size:13px;opacity:0.78;">Direct desk at (708) 354-2182</span></div></div>
+              <div class="sf-cred-item"><span class="sf-check">✓</span><div><strong>2027 AI &amp; Maps Verified</strong><br><span style="font-size:13px;opacity:0.78;">Structured LocalBusiness &amp; FAQPage AEO Schema</span></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sf-sec" id="services">
+          <div class="sf-eyebrow">Complete Capabilities</div>
+          <h2 class="sf-h2">Services &amp; Specialties</h2>
+          <div class="sf-svc-grid">
+            <div class="sf-svc-card"><h3>Architectural Paver Patios</h3><p>Natural stone &amp; Unilock on 42&quot; freeze-thaw bases.</p><a class="sf-svc-link" href="tel:+17083542182">Request Estimate →</a></div><div class="sf-svc-card"><h3>Retaining Walls &amp; Drainage</h3><p>Laser-graded walls, French drains &amp; yard grading.</p><a class="sf-svc-link" href="tel:+17083542182">Request Estimate →</a></div><div class="sf-svc-card"><h3>Four-Season Plantings</h3><p>Specimen trees, perennials &amp; estate turf care.</p><a class="sf-svc-link" href="tel:+17083542182">Request Estimate →</a></div><div class="sf-svc-card"><h3>FOUR DECADES OF OUTDOOR EXCELLENCE</h3><p>Dedicated local four decades of outdoor excellence performed to spec across La Grange &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+17083542182">Request Estimate →</a></div><div class="sf-svc-card"><h3>LANDSCAPE DESIGN &amp; BUILD</h3><p>Dedicated local landscape design &amp; build performed to spec across La Grange &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+17083542182">Request Estimate →</a></div><div class="sf-svc-card"><h3>LANDSCAPE MAINTENANCE</h3><p>Dedicated local landscape maintenance performed to spec across La Grange &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+17083542182">Request Estimate →</a></div>
+          </div>
+        </div>
+
+        <div class="sf-sec" id="faq">
+          <div class="sf-eyebrow">Frequently Asked Questions</div>
+          <h2 class="sf-h2">Quick Answers Before You Book</h2>
+          <div class="sf-faq-list">
+            <details class="sf-faq" open><summary>How deep is your base for Illinois winters?</summary><p>We excavate and compact multi-lift aggregate bases engineered against Midwest frost heave.</p></details><details class="sf-faq" ><summary>Which suburbs around La Grange do you serve?</summary><p>We dispatch daily across La Grange, Riverside, Berwyn, Brookfield, Oak Park, and surrounding western Chicagoland communities.</p></details><details class="sf-faq" ><summary>How do I get an upfront written estimate?</summary><p>Use the live ballpark estimator above, submit your mobile number for a rapid callback, or call (708) 354-2182 directly for a clear, no-surprise quote.</p></details><details class="sf-faq" ><summary>Are your technicians licensed and insured locally?</summary><p>Yes — Prairie Path Group operates locally in Illinois with full liability coverage and direct owner-backed workmanship standards.</p></details>
+          </div>
+        </div>
+
+        <footer class="sf-footer" id="contact">
+          <div>
+            <h4>Prairie Path Group</h4>
+            <p>500 E Cossitt Ave, La Grange, IL 60525</p>
+            <p style="margin-top:8px;">Mon–Sat: 7:00 AM – 6:00 PM (Emergency Dispatch Available)</p>
+          </div>
+          <div>
+            <h4>Direct Contact</h4>
+            <a href="tel:+17083542182">Phone: (708) 354-2182</a>
+            <a href="mailto:info@prairiepathgroup.com">Email: info@prairiepathgroup.com</a>
+            <a href="https://prairiepathgroup.com" target="_blank" rel="noopener">Website: https://prairiepathgroup.com</a>
+          </div>
+          <div>
+            <h4>Priority Callback</h4>
+            <form class="hc-form" onsubmit="return false;" style="display:flex;gap:8px;margin-top:6px;">
+              <input type="tel" placeholder="Your Mobile #" style="flex:1;padding:10px 12px;border-radius:6px;border:1px solid rgba(148,163,184,0.35);background:rgba(148,163,184,0.08);color:inherit;font-size:13px;">
+              <button type="submit" class="btn-pop" style="border:none;padding:10px 16px;border-radius:6px;font-weight:800;font-size:13px;cursor:pointer;">Call Me →</button>
+            </form>
+          </div>
+        </footer>
+        <div class="sf-copy">© Prairie Path Group • La Grange, IL • LocalBusiness &amp; FAQPage AEO Schema Ready</div>
+      </div>
+    </section>
+    
   <script>
     
     function updCalc(v) {
