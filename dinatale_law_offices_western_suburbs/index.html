@@ -4,889 +4,594 @@
   <meta name="robots" content="noindex, nofollow">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DiNatale Law Offices — Law Firm in Western Suburbs, IL</title>
-  <meta name="description" content="DiNatale Law Offices delivers trusted law firm in Western Suburbs, IL. Call +1-708-447-2900 for instant upfront estimates.">
-  <link rel="canonical" href="https://www.dinatalelaw.com/lander">
-  <meta property="og:title" content="DiNatale Law Offices — Western Suburbs, IL">
-  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "DiNatale Law Offices", "telephone": "+1-708-447-2900", "email": "", "url": "https://www.dinatalelaw.com/lander", "address": {"@type": "PostalAddress", "streetAddress": "Serving Western Suburbs, IL & Western Suburbs", "addressLocality": "Western Suburbs", "addressRegion": "IL", "addressCountry": "US"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do you offer a confidential initial consultation?", "acceptedAnswer": {"@type": "Answer", "text": "Yes \u2014 call our office or submit the private request form above to speak directly with an attorney."}}]}]</script>
+  <title>DiNatale Law Offices, P.C. — Trial, Real Estate &amp; General Practice Law Firm in North Riverside, IL</title>
+  <meta name="description" content="DiNatale Law Offices, P.C. (Joseph N. DiNatale) at 2501 S. Des Plaines Ave, North Riverside, IL provides experienced criminal defense, civil litigation, real estate, and business law counsel.">
+  <meta property="og:title" content="DiNatale Law Offices, P.C. — North Riverside, IL">
+  <meta property="og:description" content="DiNatale Law Offices, P.C. (Joseph N. DiNatale) at 2501 S. Des Plaines Ave, North Riverside, IL provides experienced criminal defense, civil litigation, real estate, and business law counsel.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "LegalService", "name": "DiNatale Law Offices, P.C.", "url": "http://www.dinatalelaw.com/", "telephone": "(708) 447-2900", "email": "", "description": "DiNatale Law Offices, P.C. (Joseph N. DiNatale) at 2501 S. Des Plaines Ave, North Riverside, IL provides experienced criminal defense, civil litigation, real estate, and business law counsel.", "address": {"@type": "PostalAddress", "streetAddress": "2501 S. Des Plaines Ave, North Riverside, IL 60546", "addressLocality": "North Riverside", "addressRegion": "IL", "addressCountry": "US"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is DiNatale Law Offices located?", "acceptedAnswer": {"@type": "Answer", "text": "Our office is at 2501 S. Des Plaines Ave, North Riverside, IL 60546, just north of Cermak Road and minutes from Riverside and Maybrook."}}, {"@type": "Question", "name": "How do I schedule an appointment with Attorney DiNatale?", "acceptedAnswer": {"@type": "Answer", "text": "Call our North Riverside desk directly at (708) 447-2900 or leave your number in the callback box above."}}, {"@type": "Question", "name": "Do you handle both litigation and real estate closings?", "acceptedAnswer": {"@type": "Answer", "text": "Yes \u2014 we represent individuals and local businesses across criminal defense, civil litigation, real estate transactions, and corporate matters."}}, {"@type": "Question", "name": "Will I work directly with an experienced attorney?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every matter receives direct principal oversight and plain-English communication."}}]}]</script>
   <script src="../assets/three.min.js"></script>
-  <script src="../assets/GLTFLoader.js"></script>
   <script src="../assets/gsap.min.js"></script>
-  
-    <style id="v4-kinetic-fx">
-      :root {
-        --ac: #42c699;
-        --ac-r: 66; --ac-g: 198; --ac-b: 153;
-        --mx: 50%; --my: 35%;
-      }
-      /* Volumetric Ambient Lighting Layer */
-      .fx-ambient {
-        position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden;
-      }
-      .fx-orb {
-        position: absolute; border-radius: 50%; filter: blur(78px); opacity: 0.34;
-        animation: orbFloat 11s ease-in-out infinite alternate;
-      }
-      .fx-orb.o1 { width: 520px; height: 520px; top: -160px; right: -80px; background: radial-gradient(circle, rgba(66,198,153,0.9), transparent 70%); }
-      .fx-orb.o2 { width: 420px; height: 420px; bottom: -140px; left: -90px; background: radial-gradient(circle, rgba(66,198,153,0.65), transparent 72%); animation-delay: -4s; animation-duration: 14s; }
-      .fx-beam {
-        position: absolute; inset: -30% -20%;
-        background: conic-gradient(from 115deg at 72% 28%, transparent 0deg, rgba(66,198,153,0.16) 22deg, transparent 58deg, rgba(255,255,255,0.06) 76deg, transparent 120deg);
-        animation: beamSweep 18s linear infinite;
-      }
-      .fx-cursor-glow {
-        position: fixed; inset: 0; pointer-events: none; z-index: 1;
-        background: radial-gradient(460px circle at var(--mx) var(--my), rgba(66,198,153,0.16), transparent 65%);
-      }
-      body > *:not(.fx-ambient):not(.fx-cursor-glow):not(.fx-toast) { position: relative; z-index: 2; }
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: radial-gradient(circle at 80% 25%, rgba(200,157,84,0.18), transparent 46%), linear-gradient(150deg, #12100e 0%, #1c1917 58%, #100e0c 100%);
+      
+      color: #fafaf9;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+      position: relative;
+    }
+    .ambient-spot {
+      position: fixed; inset: 0; pointer-events: none; z-index: 0;
+      background: radial-gradient(620px circle at var(--mx, 68%) var(--my, 32%), rgba(217,177,102,0.14), transparent 62%);
+    }
+    .shell { max-width: 1280px; margin: 0 auto; position: relative; z-index: 1; }
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center; gap: 18px;
+      padding: 18px 44px; border-bottom: 1px solid rgba(200, 157, 84, 0.25);
+    }
+    .brand-wrap { display: flex; align-items: center; gap: 13px; text-decoration: none; color: #fafaf9; }
+    .brand-name { font-family: 'Libre Baskerville', Georgia, serif; font-weight: 700; font-size: 20px; letter-spacing: -0.3px; }
+    .brand-sub { display: block; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 11px; text-transform: uppercase; letter-spacing: 1.1px; color: #d6d3d1; margin-top: 1px; }
+    .nav-links { display: flex; align-items: center; gap: 22px; font-size: 13px; font-weight: 600; }
+    .nav-links a { color: #d6d3d1; text-decoration: none; transition: color .2s; }
+    .nav-links a:hover { color: #d9b166; }
+    .btn-call {
+      background: #d9b166; color: #12100e; text-decoration: none;
+      padding: 10px 20px; border-radius: 999px; font-weight: 800; font-size: 13px;
+      box-shadow: 0 8px 22px -6px rgba(200,157,84,0.30);
+      transition: transform .2s, box-shadow .2s;
+    }
+    .btn-call:hover { transform: translateY(-2px); }
+    .hero-stage { display:grid;grid-template-columns:1.08fr 0.92fr;gap:32px;align-items:center;min-height:640px;padding:20px 44px 28px; }
+    .buried-pill {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 13px; border-radius: 999px; max-width: 100%;
+      background: rgba(33, 29, 26, 0.86); border: 1px solid rgba(200, 157, 84, 0.25);
+      color: #d9b166; font-size: 11px; font-weight: 800; letter-spacing: 0.55px;
+      text-transform: uppercase; margin-bottom: 12px;
+    }
+    .dict-line {
+      font-family: 'Libre Baskerville', Georgia, serif; font-style: italic; font-size: 15.5px;
+      color: #d9b166; margin-bottom: 8px;
+    }
+    h1 {
+      font-family: 'Libre Baskerville', Georgia, serif;
+      font-size: 50px;
+      line-height: 1.04; letter-spacing: -0.9px; margin-bottom: 13px;
+    }
+    h1 em, h1 span { color: #d9b166; font-style: italic; }
+    .lead-p { font-size: 14.8px; line-height: 1.58; color: #d6d3d1; margin-bottom: 14px; max-width: 585px; }
+    .owner-quote {
+      border-left: 3px solid #d9b166; padding: 8px 13px; margin-bottom: 14px;
+      background: rgba(33, 29, 26, 0.86); border-radius: 0 10px 10px 0;
+      font-size: 13px; font-style: italic; color: #fafaf9; line-height: 1.48;
+    }
+    .owner-quote footer { font-style: normal; font-weight: 700; font-size: 11px; color: #d9b166; margin-top: 3px; }
+    .owner-photo-wrap { width: 100%; height: 100%; position: relative; overflow: hidden; border-radius: 18px; }
+    .photo-cap {
+      position: absolute; bottom: 10px; left: 10px; right: 10px;
+      background: rgba(10, 14, 22, 0.82); backdrop-filter: blur(10px);
+      color: #f8fafc; padding: 6px 10px; border-radius: 8px;
+      font-size: 11px; font-weight: 600; text-align: center;
+    }
+    .ten-sec-box {
+      background: rgba(33, 29, 26, 0.86); border: 1px solid rgba(200, 157, 84, 0.25);
+      border-top: 3px solid #d9b166; border-radius: 15px;
+      padding: 14px 16px; box-shadow: 0 16px 38px -18px rgba(0,0,0,0.25);
+    }
+    .ts-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 9px; flex-wrap: wrap; }
+    .ts-kicker { font-size: 11.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; color: #fafaf9; }
+    .ts-badge { font-size: 11px; font-weight: 700; color: #d9b166; }
+    .ts-form { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 8px; }
+    .ts-form select, .ts-form input {
+      width: 100%; min-width: 0;
+      padding: 9px 11px; border-radius: 8px; border: 1px solid rgba(200, 157, 84, 0.25);
+      background: rgba(15,23,42,0.78);
+      color: #fafaf9; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 12.5px;
+    }
+    .btn-sheen {
+      background: linear-gradient(135deg, #d9b166, #991b1b);
+      color: #12100e; border: none; border-radius: 9px; padding: 10px 18px;
+      font-weight: 800; font-size: 13px; cursor: pointer; white-space: nowrap;
+      box-shadow: 0 10px 24px -8px rgba(200,157,84,0.30);
+      transition: transform .18s;
+    }
+    .btn-sheen:hover { transform: translateY(-2px); }
+    .pillar-strip {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid rgba(200, 157, 84, 0.25); border-bottom: 1px solid rgba(200, 157, 84, 0.25);
+      background: rgba(33, 29, 26, 0.86);
+    }
+    .pillar-cell {
+      padding: 18px 34px; border-right: 1px solid rgba(200, 157, 84, 0.25);
+      display: flex; gap: 13px; align-items: flex-start;
+    }
+    .pillar-cell:last-child { border-right: none; }
+    .p-idx { font-family: 'Libre Baskerville', Georgia, serif; font-weight: 700; font-size: 18px; color: #d9b166; }
+    .pillar-cell strong { display: block; font-size: 14px; margin-bottom: 3px; }
+    .pillar-cell span { font-size: 12.5px; color: #d6d3d1; line-height: 1.45; }
 
-      @keyframes orbFloat {
-        0% { transform: translate3d(0, 0, 0) scale(1); }
-        100% { transform: translate3d(-34px, 28px, 0) scale(1.14); }
-      }
-      @keyframes beamSweep {
-        0% { transform: rotate(0deg); }
-        100% { transform: rotate(360deg); }
-      }
-      @keyframes sheenSweep {
-        0%, 62% { transform: translateX(-140%) skewX(-24deg); }
-        100% { transform: translateX(260%) skewX(-24deg); }
-      }
-      @keyframes pulseBeacon {
-        0% { box-shadow: 0 0 0 0 rgba(66,198,153,0.75); }
-        70% { box-shadow: 0 0 0 11px rgba(66,198,153,0); }
-        100% { box-shadow: 0 0 0 0 rgba(66,198,153,0); }
-      }
-      @keyframes borderGlow {
-        0%, 100% { border-color: rgba(66,198,153,0.45); }
-        50% { border-color: rgba(66,198,153,0.95); }
-      }
-
-      /* Live Pulsing Status Beacon */
-      .live-dot {
-        display: inline-block; width: 8px; height: 8px; border-radius: 50%;
-        background: var(--ac); margin-right: 7px; vertical-align: middle;
-        box-shadow: 0 0 10px var(--ac);
-        animation: pulseBeacon 2s infinite;
-      }
-
-      /* POPPING 3D TACTILE BUTTONS (Specular Bevel + Neon Rim Halo + Gloss Sweep + Magnetic Lift) */
-      .btn-pop, .call-pill, .btn-main, .tel-btn, .tel, .nav-call, .ht-call,
-      .dc-row button, .cb-form button, .est-cell button, .c-row button, .hc-form button {
-        position: relative !important;
-        overflow: hidden !important;
-        color: #090c12 !important;
-        background: linear-gradient(180deg, rgba(255,255,255,0.28) 0%, rgba(255,255,255,0) 48%, rgba(0,0,0,0.18) 100%), var(--ac) !important;
-        box-shadow:
-          0 1px 0 rgba(255,255,255,0.48) inset,
-          0 -2px 0 rgba(0,0,0,0.26) inset,
-          0 10px 26px -4px rgba(66,198,153,0.58),
-          0 0 0 1px rgba(66,198,153,0.55) !important;
-        transition: transform 0.22s cubic-bezier(0.22,1,0.36,1), box-shadow 0.22s ease, filter 0.22s ease !important;
-        will-change: transform;
-      }
-      .btn-pop::after, .call-pill::after, .btn-main::after, .tel-btn::after, .tel::after, .nav-call::after, .ht-call::after,
-      .dc-row button::after, .cb-form button::after, .est-cell button::after, .c-row button::after, .hc-form button::after {
-        content: "";
-        position: absolute; top: 0; left: 0; width: 46%; height: 100%;
-        background: linear-gradient(90deg, transparent, rgba(255,255,255,0.52), transparent);
-        transform: translateX(-140%) skewX(-24deg);
-        animation: sheenSweep 3.8s ease-in-out infinite;
-        pointer-events: none;
-      }
-      .btn-pop:hover, .call-pill:hover, .btn-main:hover, .tel-btn:hover, .tel:hover, .nav-call:hover, .ht-call:hover,
-      .dc-row button:hover, .cb-form button:hover, .est-cell button:hover, .c-row button:hover, .hc-form button:hover {
-        transform: translateY(-3px) scale(1.025) !important;
-        filter: brightness(1.09);
-        box-shadow:
-          0 1px 0 rgba(255,255,255,0.62) inset,
-          0 -2px 0 rgba(0,0,0,0.22) inset,
-          0 16px 36px -4px rgba(66,198,153,0.82),
-          0 0 22px rgba(66,198,153,0.55) !important;
-      }
-      .btn-pop:active, .call-pill:active, .btn-main:active, .dc-row button:active, .cb-form button:active, .est-cell button:active, .c-row button:active, .hc-form button:active {
-        transform: translateY(1px) scale(0.985) !important;
-      }
-      .btn-sec {
-        position: relative; overflow: hidden;
-        box-shadow: 0 1px 0 rgba(255,255,255,0.25) inset, 0 10px 26px rgba(0,0,0,0.45);
-        backdrop-filter: blur(12px);
-        transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
-      }
-      .btn-sec:hover {
-        transform: translateY(-2px);
-        border-color: var(--ac) !important;
-        box-shadow: 0 0 24px rgba(66,198,153,0.38), 0 12px 28px rgba(0,0,0,0.5);
-      }
-
-      /* LUMINOUS GLASS & RIM-LIT INTERACTIVE CARDS */
-      .dispatch-card, .calc-box, .est-cell, .concierge, .hud-calc {
-        position: relative;
-        box-shadow:
-          0 1px 0 rgba(255,255,255,0.18) inset,
-          0 22px 54px -14px rgba(0,0,0,0.72),
-          0 0 36px -10px rgba(66,198,153,0.34) !important;
-        animation: borderGlow 4.5s ease-in-out infinite;
-        transition: transform 0.28s cubic-bezier(0.22,1,0.36,1), box-shadow 0.28s ease;
-      }
-      .dispatch-card:hover, .calc-box:hover, .est-cell:hover, .concierge:hover, .hud-calc:hover {
-        transform: translateY(-3px);
-        box-shadow:
-          0 1px 0 rgba(255,255,255,0.26) inset,
-          0 28px 64px -12px rgba(0,0,0,0.85),
-          0 0 46px -6px rgba(66,198,153,0.52) !important;
-      }
-
-      /* Luminous Price Readout Glow */
-      #cEst {
-        text-shadow: 0 0 24px rgba(66,198,153,0.55);
-        transition: transform 0.16s ease, color 0.16s ease;
-      }
-      #cEst.pop-tick { transform: scale(1.045); color: var(--ac); }
-
-      /* Custom Glowing Range Slider */
-      input[type=range] {
-        -webkit-appearance: none; appearance: none; height: 8px; border-radius: 999px;
-        background: linear-gradient(90deg, var(--ac) 0%, var(--ac) var(--pct, 42%), rgba(255,255,255,0.16) var(--pct, 42%));
-        outline: none; cursor: pointer;
-        box-shadow: 0 0 14px rgba(66,198,153,0.35);
-      }
-      input[type=range]::-webkit-slider-thumb {
-        -webkit-appearance: none; width: 22px; height: 22px; border-radius: 50%;
-        background: #ffffff; border: 3px solid var(--ac);
-        box-shadow: 0 0 0 4px rgba(66,198,153,0.28), 0 4px 14px rgba(0,0,0,0.45);
-        transition: transform 0.16s ease, box-shadow 0.16s ease;
-      }
-      input[type=range]::-webkit-slider-thumb:hover {
-        transform: scale(1.22);
-        box-shadow: 0 0 0 7px rgba(66,198,153,0.42), 0 6px 18px rgba(0,0,0,0.55);
-      }
-
-      /* Subtle Card Hover Elevation on Bottom Service Strips */
-      .bs-cell, .svc-item, .bf, .cb, .hb-c {
-        transition: background 0.25s ease, transform 0.25s ease;
-      }
-      .bs-cell:hover, .bf:hover, .hb-c:hover {
-        background: rgba(66,198,153,0.10);
-        transform: translateY(-2px);
-      }
-      .svc-item:hover, .cb:hover {
-        transform: translateY(-2px);
-      }
-
-      /* Glowing Photo Frames & 3D Stage Backlight */
-      .print-frame, .photo-cell, .arch-photo, .img-cell {
-        box-shadow: 0 24px 56px -14px rgba(0,0,0,0.68), 0 0 28px -8px rgba(66,198,153,0.28);
-        transition: transform 0.35s ease, box-shadow 0.35s ease;
-      }
-      .print-frame:hover, .photo-cell:hover, .arch-photo:hover {
-        transform: translateY(-4px) scale(1.012);
-        box-shadow: 0 30px 68px -12px rgba(0,0,0,0.82), 0 0 40px -4px rgba(66,198,153,0.46);
-      }
-
-      /* Headline Accent Luminescence */
-      h1 span, h1 em {
-        text-shadow: 0 0 34px rgba(66,198,153,0.52);
-      }
-
-      /* Live Dispatch Confirmation Toast */
-      .fx-toast {
-        position: fixed; bottom: 24px; right: 24px; z-index: 9999;
-        background: rgba(9, 14, 24, 0.94); color: #f8fafc;
-        border: 1px solid var(--ac); border-left: 4px solid var(--ac);
-        padding: 14px 20px; border-radius: 10px; font-size: 13.5px; font-weight: 700;
-        box-shadow: 0 18px 44px rgba(0,0,0,0.55), 0 0 26px rgba(66,198,153,0.45);
-        transform: translateY(120%); opacity: 0; pointer-events: none;
-        transition: transform 0.35s cubic-bezier(0.22,1,0.36,1), opacity 0.35s ease;
-      }
-      .fx-toast.show { transform: translateY(0); opacity: 1; }
-
-      /* RESPONSIVE FULL-WIDTH CENTERED SHELL (Fixes left-alignment on wide monitors + enables full scrollable site) */
-      html { scroll-behavior: smooth; width: 100%; }
-      body {
-        width: 100% !important;
-        min-height: 100vh !important;
-        height: auto !important;
-        overflow-x: hidden !important;
-        overflow-y: auto !important;
-        margin: 0 !important;
-        padding: 0 !important;
-      }
-      .hero-fold-wrap {
-        width: 100%;
-        min-height: 860px;
-        position: relative;
-        display: flex;
-        justify-content: center;
-      }
-      .hero-fold-inner {
-        width: 100%;
-        max-width: 1280px;
-        min-height: 860px;
-        margin: 0 auto;
-        position: relative;
-      }
-      .hud-frame {
-        margin: 18px auto !important;
-      }
-
-      /* FULL-SITE BELOW-THE-FOLD SECTIONS (Centered max-width 1240px, theme-matched) */
-      .site-full-body {
-        width: 100%;
-        background: #070a10;
-        color: #f1f5f9;
-        border-top: 1px solid rgba(255,255,255,0.10);
-        padding: 72px 24px 0;
-        position: relative;
-        z-index: 3;
-      }
-      .sf-container {
-        width: 100%;
-        max-width: 1200px;
-        margin: 0 auto;
-      }
-      .sf-info-strip {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-        gap: 18px;
-        margin-bottom: 68px;
-      }
-      .sf-info-card {
-        background: rgba(15,21,34,0.88);
-        border: 1px solid rgba(148,163,184,0.18);
-        border-top: 3px solid var(--ac);
-        border-radius: 12px;
-        padding: 20px 22px;
-        box-shadow: 0 14px 36px -12px rgba(0,0,0,0.55);
-        transition: transform 0.22s ease, box-shadow 0.22s ease;
-      }
-      .sf-info-card:hover {
-        transform: translateY(-3px);
-        box-shadow: 0 18px 42px -10px rgba(66,198,153,0.35);
-      }
-      .sf-info-lbl {
-        font-size: 11px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase;
-        color: var(--ac); margin-bottom: 6px;
-      }
-      .sf-info-val {
-        font-size: 15px; font-weight: 700; line-height: 1.45;
-        color: #f8fafc;
-        word-break: break-word;
-      }
-      .sf-info-val a { color: inherit; text-decoration: none; }
-      .sf-info-val a:hover { color: var(--ac); }
-
-      .sf-sec { margin-bottom: 72px; }
-      .sf-eyebrow {
-        font-size: 11.5px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase;
-        color: var(--ac); margin-bottom: 10px;
-      }
-      .sf-h2 {
-        font-size: 34px; font-weight: 800; letter-spacing: -0.7px; margin-bottom: 16px;
-        color: #ffffff;
-      }
-      .sf-about-grid {
-        display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 36px; align-items: start;
-      }
-      .sf-about-p {
-        font-size: 16px; line-height: 1.72;
-        color: #cbd5e1;
-        margin-bottom: 18px;
-      }
-      .sf-towns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
-      .sf-town {
-        font-size: 12px; font-weight: 700; padding: 6px 12px; border-radius: 999px;
-        background: rgba(66,198,153,0.14);
-        color: #e2e8f0;
-        border: 1px solid rgba(66,198,153,0.32);
-      }
-      .sf-cred-box {
-        background: rgba(15,21,34,0.88);
-        border: 1px solid rgba(148,163,184,0.20);
-        border-radius: 14px; padding: 24px;
-        box-shadow: 0 18px 44px -14px rgba(0,0,0,0.60);
-      }
-      .sf-cred-item {
-        display: flex; align-items: flex-start; gap: 12px;
-        padding: 11px 0; border-bottom: 1px solid rgba(255,255,255,0.08);
-      }
-      .sf-cred-item:last-child { border-bottom: none; }
-      .sf-check {
-        width: 22px; height: 22px; border-radius: 50%; flex-shrink: 0;
-        background: var(--ac); color: #090c12; font-weight: 900; font-size: 12px;
-        display: flex; align-items: center; justify-content: center; margin-top: 2px;
-      }
-
-      .sf-svc-grid {
-        display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 20px;
-      }
-      .sf-svc-card {
-        background: rgba(15,21,34,0.86);
-        border: 1px solid rgba(148,163,184,0.18);
-        border-radius: 14px; padding: 24px;
-        transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
-      }
-      .sf-svc-card:hover {
-        transform: translateY(-4px);
-        border-color: var(--ac);
-        box-shadow: 0 20px 44px -12px rgba(66,198,153,0.34);
-      }
-      .sf-svc-card h3 { font-size: 18px; font-weight: 800; margin-bottom: 8px; color: #ffffff; }
-      .sf-svc-card p { font-size: 14px; line-height: 1.55; color: #94a3b8; margin-bottom: 14px; }
-      .sf-svc-link { font-size: 13px; font-weight: 800; color: var(--ac); text-decoration: none; }
-
-      .sf-faq-list { display: grid; gap: 12px; }
-      details.sf-faq {
-        background: rgba(15,21,34,0.88);
-        border: 1px solid rgba(148,163,184,0.18);
-        border-radius: 12px; padding: 18px 22px;
-      }
-      details.sf-faq[open] { border-color: var(--ac); box-shadow: 0 12px 30px -10px rgba(66,198,153,0.24); }
-      details.sf-faq summary {
-        cursor: pointer; font-weight: 800; font-size: 15.5px; list-style: none;
-        display: flex; justify-content: space-between; align-items: center;
-        color: #f8fafc;
-      }
-      details.sf-faq summary::after { content: "+"; font-size: 20px; color: var(--ac); font-weight: 700; }
-      details.sf-faq[open] summary::after { content: "−"; }
-      details.sf-faq p { margin-top: 12px; font-size: 14.5px; line-height: 1.62; color: #cbd5e1; }
-
-      .sf-footer {
-        margin-top: 24px;
-        border-top: 1px solid rgba(255,255,255,0.12);
-        padding: 44px 0 54px;
-        display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 32px; align-items: start;
-      }
-      .sf-footer h4 { font-size: 14px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; color: var(--ac); margin-bottom: 12px; }
-      .sf-footer p, .sf-footer a { font-size: 14px; line-height: 1.65; color: #94a3b8; text-decoration: none; display: block; }
-      .sf-footer a:hover { color: var(--ac); }
-      .sf-copy {
-        text-align: center; padding: 20px 0 34px; font-size: 12.5px;
-        color: #64748b;
-        border-top: 1px solid rgba(255,255,255,0.08);
-      }
-      @media (max-width: 960px) {
-        .sf-about-grid, .sf-footer { grid-template-columns: 1fr; }
-      }
-    </style>
-    
+    .below-fold { max-width: 1200px; margin: 0 auto; padding: 56px 44px 72px; position: relative; z-index: 1; }
+    .sec-head { margin-bottom: 26px; }
+    .sec-eyebrow { font-size: 11.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 1.2px; color: #d9b166; margin-bottom: 6px; }
+    .sec-title { font-family: 'Libre Baskerville', Georgia, serif; font-size: 34px; letter-spacing: -0.6px; }
+    .origin-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 32px; margin-bottom: 54px; align-items: start; }
+    .origin-p { font-size: 15.5px; line-height: 1.72; color: #d6d3d1; margin-bottom: 16px; }
+    .pol-box { background: rgba(33, 29, 26, 0.86); border: 1px solid rgba(200, 157, 84, 0.25); border-radius: 18px; padding: 22px 24px; display: flex; flex-direction: column; gap: 14px; }
+    .pol-item { display: flex; gap: 11px; align-items: flex-start; }
+    .pol-dot { color: #d9b166; font-weight: 900; font-size: 15px; margin-top: 1px; }
+    .pol-item strong { display: block; font-size: 14px; margin-bottom: 2px; }
+    .pol-item p { font-size: 12.8px; color: #d6d3d1; line-height: 1.5; }
+    .svc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 54px; }
+    .svc-card {
+      background: rgba(33, 29, 26, 0.86); border: 1px solid rgba(200, 157, 84, 0.25); border-radius: 16px;
+      padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+      transition: transform .2s, border-color .2s;
+    }
+    .svc-card:hover { transform: translateY(-4px); border-color: #d9b166; }
+    .svc-card h3 { font-family: 'Libre Baskerville', Georgia, serif; font-size: 20px; }
+    .svc-card p { font-size: 13.5px; color: #d6d3d1; line-height: 1.55; }
+    .svc-card a { color: #d9b166; font-weight: 800; font-size: 13px; text-decoration: none; }
+    .faq-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 52px; }
+    .faq-d { background: rgba(33, 29, 26, 0.86); border: 1px solid rgba(200, 157, 84, 0.25); border-radius: 12px; padding: 16px 18px; }
+    .faq-d summary { font-weight: 700; font-size: 14.5px; cursor: pointer; }
+    .faq-d p { margin-top: 10px; font-size: 13.5px; color: #d6d3d1; line-height: 1.6; }
+    .site-foot {
+      border-top: 1px solid rgba(200, 157, 84, 0.25); padding-top: 28px;
+      display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 24px; font-size: 13.5px; color: #d6d3d1;
+    }
+    .site-foot strong { color: #fafaf9; display: block; margin-bottom: 6px; font-size: 15px; }
+    .site-foot a { color: #d9b166; text-decoration: none; display: block; margin-top: 4px; font-weight: 600; }
+    #live-toast {
+      position: fixed; bottom: 26px; right: 26px; z-index: 999;
+      background: #0f172a; color: #f8fafc; border: 1px solid #d9b166;
+      padding: 14px 20px; border-radius: 12px; font-size: 13.5px; font-weight: 700;
+      box-shadow: 0 18px 40px rgba(0,0,0,0.45); display: none;
+    }
+    @media (max-width: 1024px) {
+      .hero-stage, .origin-grid, .svc-grid, .faq-wrap, .site-foot, .pillar-strip, .ts-form { grid-template-columns: 1fr !important; }
+      .topbar { padding: 14px 20px; flex-wrap: wrap; }
+      .hero-stage, .below-fold { padding-left: 20px !important; padding-right: 20px !important; }
+    }
+  </style>
 </head>
 <body>
-  <div class="hero-fold-wrap">
-    <div class="hero-fold-inner">
-      
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=JetBrains+Mono:wght@600&display=swap">
-        <style>
-          *{box-sizing:border-box;margin:0;padding:0;}
-          body{width:1280px;height:860px;overflow:hidden;background: radial-gradient(circle at 75% 30%, #1c2434, #06080d);color:#f8fafc;font-family:'Plus Jakarta Sans',sans-serif;position:relative;}
-          .mast{display:flex;justify-content:space-between;align-items:center;padding:24px 44px;border-bottom:1px solid rgba(255,255,255,0.12);}
-          .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:18px;letter-spacing:-0.3px;}
-          .mast-meta{font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#cbd5e1;letter-spacing:0.6px;}
-          .call-pill{background:#42c699;color:#090c12;text-decoration:none;padding:10px 20px;border-radius:4px;font-weight:800;font-size:13.5px;}
-          .poster-grid{display:grid;grid-template-columns:1.25fr 0.75fr;height:668px;padding:0 44px;align-items:end;}
-          .left-anchor{padding-bottom:36px;}
-          .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#42c699;letter-spacing:1.4px;margin-bottom:14px;text-transform:uppercase;}
-          h1{font-family:'Syne',sans-serif;font-size:58px;line-height:0.98;letter-spacing:-1.8px;margin-bottom:18px;max-width:680px;}
-          h1 span{color:#42c699;}
-          .sub{font-size:15.5px;color:#cbd5e1;max-width:540px;line-height:1.55;margin-bottom:24px;}
-          .acts{display:flex;gap:14px;align-items:center;}
-          .btn-main{background:#42c699;color:#090c12;text-decoration:none;padding:14px 26px;font-weight:800;font-size:14px;border-radius:4px;}
-          .btn-sec{border:1px solid rgba(255,255,255,0.35);color:#fff;text-decoration:none;padding:13px 22px;font-weight:700;font-size:14px;border-radius:4px;background:rgba(0,0,0,0.45);}
-          .right-col{display:flex;flex-direction:column;justify-content:space-between;height:100%;padding:12px 0 36px;align-items:flex-end;}
-          #glb-canvas{width:410px;height:330px;}
-          .dispatch-card{width:100%;background:rgba(9,12,19,0.86);backdrop-filter:blur(16px);border:1px solid rgba(66,198,153,0.45);border-left:4px solid #42c699;padding:20px 22px;border-radius:6px;}
-          .dc-top{font-family:'JetBrains Mono',monospace;font-size:11px;color:#42c699;margin-bottom:8px;display:flex;justify-content:space-between;}
-          .dc-est{font-size:26px;font-weight:800;color:#fff;margin:6px 0 10px;}
-          input[type=range]{width:100%;accent-color:#42c699;margin-bottom:12px;}
-          .dc-row{display:flex;gap:8px;}
-          .dc-row input{flex:1;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.2);color:#fff;padding:9px 11px;border-radius:4px;font-size:13px;}
-          .dc-row button{background:#42c699;color:#090c12;border:none;padding:9px 16px;font-weight:800;border-radius:4px;font-size:13px;cursor:pointer;}
-          .bottom-strip{position:absolute;bottom:0;left:0;right:0;height:96px;background:rgba(6,8,13,0.94);border-top:1px solid rgba(255,255,255,0.12);display:grid;grid-template-columns:repeat(3,1fr);}
-          .bs-cell{padding:18px 44px;border-right:1px solid rgba(255,255,255,0.1);}
-          .bs-cell strong{display:block;font-size:14.5px;color:#fff;margin-bottom:3px;}
-          .bs-cell span{font-size:12.5px;color:#94a3b8;}
-        </style>
-        <header class="mast">
-          <div class="brand"><svg width="42" height="42" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;filter:drop-shadow(0 5px 14px rgba(66,198,153,0.42));" aria-label="DiNatale Law Offices graphic logo"><defs><linearGradient id="g66198153" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#236a52"/><stop offset="100%" stop-color="#0f172a"/></linearGradient></defs><rect x="6" y="6" width="244" height="244" rx="56" fill="url(#g66198153)" stroke="#42c699" stroke-width="10"/><g transform="translate(24,24) scale(0.81)">
-          <path d="M128 24 C178 52 214 102 214 156 C214 196 184 224 148 228 C166 196 168 148 128 96 C88 148 90 196 108 228 C72 224 42 196 42 156 C42 102 78 52 128 24 Z" fill="#42c699" stroke="#a9e5d1" stroke-width="5"/>
-          <path d="M36 144 C54 114 82 98 112 96 C92 124 88 156 100 186 C64 182 42 166 36 144 Z" fill="#a9e5d1" opacity="0.9"/>
-          <path d="M220 144 C202 114 174 98 144 96 C164 124 168 156 156 186 C192 182 214 166 220 144 Z" fill="#a9e5d1" opacity="0.9"/>
-        
-          <path d="M128 66 C150 96 158 134 146 174 L128 198 L110 174 C98 134 106 96 128 66 Z" fill="#236a52" stroke="#ffffff" stroke-width="5"/>
-          <line x1="128" y1="88" x2="128" y2="196" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/>
-          <circle cx="128" cy="130" r="11" fill="#a9e5d1"/>
-        </g></svg><span>DiNatale Law Offices</span></div>
-          <div class="mast-meta">SERVING WESTERN SUBURBS, IL &amp; WESTERN SUBURBS &nbsp;•&nbsp; LOCALLY OWNED &amp; OPERATED</div>
-          <a class="call-pill" href="tel:+17084472900">TAP TO CALL: +1-708-447-2900</a>
-        </header>
-        <main class="poster-grid">
-          <div class="left-anchor">
-            <div class="tag">● COUNSEL &amp; LEGAL REPRESENTATION</div>
-            <h1>Decisive Legal Counsel<br><span>in Western Suburbs.</span></h1>
-            <p class="sub">DiNatale Law Offices delivers decisive, plain-English legal representation across Western Suburbs, IL — backed by direct partner counsel, transparent fee structures, and confidential case strategy.</p>
-            <div class="acts">
-              <a class="btn-main" href="tel:+17084472900">Book Case Review →</a>
-              <a class="btn-sec" href="#calc">Instant Ballpark Estimator</a>
-            </div>
-          </div>
-          <div class="right-col">
-            <canvas id="glb-canvas"></canvas>
-            <div class="dispatch-card" id="calc">
-              <div class="dc-top"><span>CASE COMPLEXITY SCOPE</span><span id="cVal">1 hrs consult</span></div>
-              <div class="dc-est" id="cEst">$0 – $149</div>
-              <input type="range" min="1" max="5" value="1" oninput="updCalc(this.value)">
-              <form class="dc-row" onsubmit="return false;">
-                <input type="tel" placeholder="Your Mobile # for 5-Min Callback">
-                <button type="submit">Send →</button>
-              </form>
-            </div>
-          </div>
-        </main>
-        <footer class="bottom-strip">
-          <div class="bs-cell"><strong>01 &nbsp; Direct Partner Counsel</strong><span>Work directly with experienced local attorneys — never passed to a call center.</span></div><div class="bs-cell"><strong>02 &nbsp; Clear Case Strategy</strong><span>Plain-English roadmap, transparent fee options &amp; rapid court responsiveness.</span></div><div class="bs-cell"><strong>03 &nbsp; Protected Confidentiality</strong><span>Private consultations in-person or by phone across western Chicagoland.</span></div>
-        </footer>
-        
-    </div>
-  </div>
   
-    <section class="site-full-body" id="about">
-      <div class="sf-container">
-        <div class="sf-info-strip">
-          <div class="sf-info-card">
-            <div class="sf-info-lbl">Direct Phone</div>
-            <div class="sf-info-val"><a href="tel:+17084472900">+1-708-447-2900</a></div>
-          </div>
-          <div class="sf-info-card">
-            <div class="sf-info-lbl">Location &amp; Office</div>
-            <div class="sf-info-val">Serving Western Suburbs, IL &amp; Western Suburbs</div>
-          </div>
-          <div class="sf-info-card">
-            <div class="sf-info-lbl">Hours &amp; Availability</div>
-            <div class="sf-info-val">Mon–Sat: 7:00 AM – 6:00 PM (Emergency Dispatch Available)</div>
-          </div>
-          <div class="sf-info-card">
-            <div class="sf-info-lbl">Direct Email</div>
-            <div class="sf-info-val"><a href="#">Direct Callback Online</a></div>
-          </div>
+    <svg width="0" height="0" style="position:absolute;pointer-events:none;" aria-hidden="true">
+      <defs>
+        <clipPath id="maskCloud" clipPathUnits="objectBoundingBox">
+          <path d="M0.22,0.92 C0.08,0.92 0.01,0.79 0.03,0.62 C0.05,0.48 0.13,0.39 0.21,0.36 C0.22,0.16 0.36,0.03 0.54,0.05 C0.68,0.06 0.78,0.17 0.81,0.30 C0.92,0.33 0.99,0.46 0.98,0.62 C0.97,0.80 0.86,0.92 0.71,0.92 Z"/>
+        </clipPath>
+        <clipPath id="maskPetal" clipPathUnits="objectBoundingBox">
+          <path d="M0.50,0.03 C0.80,0.07 0.97,0.33 0.94,0.65 C0.91,0.88 0.73,0.97 0.48,0.97 C0.21,0.97 0.04,0.81 0.04,0.54 C0.04,0.25 0.23,0.03 0.50,0.03 Z"/>
+        </clipPath>
+        <clipPath id="maskGem" clipPathUnits="objectBoundingBox">
+          <polygon points="0.18,0.03 0.82,0.03 0.98,0.22 0.98,0.78 0.82,0.97 0.18,0.97 0.02,0.78 0.02,0.22"/>
+        </clipPath>
+      </defs>
+    </svg>
+    
+  <div class="ambient-spot"></div>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand-wrap" href="#">
+        <svg width="44" height="44" viewBox="0 0 64 64" fill="none"><rect x="3" y="3" width="58" height="58" rx="14" fill="#1c1917" stroke="#c89d54" stroke-width="2.2"/><path d="M18 18 H46 M22 18 V46 M32 18 V46 M42 18 V46 M16 46 H48" stroke="#c89d54" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <div>
+          <span class="brand-name">DiNatale Law Offices, P.C.</span>
+          <span class="brand-sub">Joseph N. DiNatale • 2501 S. Des Plaines Ave, North Riverside, IL</span>
         </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#story">Firm Heritage</a>
+        <a href="#services">Practice Areas</a>
+        <a href="#faq">Client FAQs</a>
+      </nav>
+      <a class="btn-call" href="tel:+17084472900">Office Desk: (708) 447-2900</a>
+    </header>
 
-        <div class="sf-sec">
-          <div class="sf-eyebrow">About DiNatale Law Offices</div>
-          <h2 class="sf-h2">Trusted Law Firm in Western Suburbs, IL</h2>
-          <div class="sf-about-grid">
-            <div>
-              <p class="sf-about-p">Disclaimer: References to any specific company, product or services on this Site are not controlled by GoDaddy.com LLC and do not constitute or imply its association with or endorsement of third party advertisers.</p>
-              <p class="sf-about-p">Whether you're scheduling a private consultation or need direct guidance, our Western Suburbs team communicates clearly and stands behind every detail.</p>
-              <div class="sf-towns">
-                <span class="sf-town">Western Suburbs, IL</span><span class="sf-town">Riverside, IL</span><span class="sf-town">Berwyn, IL</span><span class="sf-town">La Grange, IL</span><span class="sf-town">Brookfield, IL</span><span class="sf-town">Oak Park, IL</span><span class="sf-town">Elmhurst, IL</span>
-              </div>
-            </div>
-            <div class="sf-cred-box">
-              <div class="sf-cred-item"><span class="sf-check">✓</span><div><strong>Locally Owned &amp; Operated</strong><br><span style="font-size:13px;opacity:0.78;">Experienced local professionals serving Western Suburbs</span></div></div>
-              <div class="sf-cred-item"><span class="sf-check">✓</span><div><strong>Transparent Upfront Scope</strong><br><span style="font-size:13px;opacity:0.78;">Clear expectations before anything begins</span></div></div>
-              <div class="sf-cred-item"><span class="sf-check">✓</span><div><strong>1-Tap Mobile &amp; Fast Callback</strong><br><span style="font-size:13px;opacity:0.78;">Direct desk at +1-708-447-2900</span></div></div>
-              <div class="sf-cred-item"><span class="sf-check">✓</span><div><strong>2027 AI &amp; Maps Verified</strong><br><span style="font-size:13px;opacity:0.78;">Structured LocalBusiness &amp; FAQPage AEO Schema</span></div></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="sf-sec" id="services">
-          <div class="sf-eyebrow">Complete Capabilities</div>
-          <h2 class="sf-h2">Services &amp; Specialties</h2>
-          <div class="sf-svc-grid">
-            <div class="sf-svc-card"><h3>Direct Partner Counsel</h3><p>Work directly with experienced local attorneys — never passed to a call center.</p><a class="sf-svc-link" href="tel:+17084472900">Book Case Review →</a></div><div class="sf-svc-card"><h3>Clear Case Strategy</h3><p>Plain-English roadmap, transparent fee options &amp; rapid court responsiveness.</p><a class="sf-svc-link" href="tel:+17084472900">Book Case Review →</a></div><div class="sf-svc-card"><h3>Protected Confidentiality</h3><p>Private consultations in-person or by phone across western Chicagoland.</p><a class="sf-svc-link" href="tel:+17084472900">Book Case Review →</a></div><div class="sf-svc-card"><h3>Lawyer</h3><p>Dedicated local lawyer tailored for clients across Western Suburbs &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+17084472900">Book Case Review →</a></div><div class="sf-svc-card"><h3>Law Firm</h3><p>Dedicated local law firm tailored for clients across Western Suburbs &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+17084472900">Book Case Review →</a></div><div class="sf-svc-card"><h3>Family Lawyer</h3><p>Dedicated local family lawyer tailored for clients across Western Suburbs &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+17084472900">Book Case Review →</a></div>
-          </div>
-        </div>
-
-        <div class="sf-sec" id="faq">
-          <div class="sf-eyebrow">Frequently Asked Questions</div>
-          <h2 class="sf-h2">Quick Answers Before You Book</h2>
-          <div class="sf-faq-list">
-            <details class="sf-faq" open><summary>Do you offer a confidential initial consultation?</summary><p>Yes — call our office or submit the private request form above to speak directly with an attorney.</p></details><details class="sf-faq" ><summary>Which suburbs around Western Suburbs do you serve?</summary><p>We proudly serve clients across Western Suburbs, Riverside, Berwyn, La Grange, Brookfield, and surrounding western Chicagoland communities.</p></details><details class="sf-faq" ><summary>How do I schedule a consultation or quote?</summary><p>Use the interactive tool above, submit your mobile number for a rapid callback, or call +1-708-447-2900 directly.</p></details><details class="sf-faq" ><summary>Are your professionals licensed and established locally?</summary><p>Yes — DiNatale Law Offices operates locally in Illinois with full credentials and direct partner-backed standards.</p></details>
-          </div>
-        </div>
-
-        <footer class="sf-footer" id="contact">
-          <div>
-            <h4>DiNatale Law Offices</h4>
-            <p>Serving Western Suburbs, IL &amp; Western Suburbs</p>
-            <p style="margin-top:8px;">Mon–Sat: 7:00 AM – 6:00 PM (Emergency Dispatch Available)</p>
-          </div>
-          <div>
-            <h4>Direct Contact</h4>
-            <a href="tel:+17084472900">Phone: +1-708-447-2900</a>
-            
-            <a href="https://www.dinatalelaw.com/lander" target="_blank" rel="noopener">Website: https://www.dinatalelaw.com/lander</a>
-          </div>
-          <div>
-            <h4>Priority Callback</h4>
-            <form class="hc-form" onsubmit="return false;" style="display:flex;gap:8px;margin-top:6px;">
-              <input type="tel" placeholder="Your Mobile #" style="flex:1;padding:10px 12px;border-radius:6px;border:1px solid rgba(148,163,184,0.35);background:rgba(148,163,184,0.08);color:inherit;font-size:13px;">
-              <button type="submit" class="btn-pop" style="border:none;padding:10px 16px;border-radius:6px;font-weight:800;font-size:13px;cursor:pointer;">Call Me →</button>
-            </form>
-          </div>
-        </footer>
-        <div class="sf-copy">© DiNatale Law Offices • Western Suburbs, IL • LocalBusiness &amp; FAQPage AEO Schema Ready</div>
+    <main class="hero-stage">
+      
+        <div class="story-col" style="min-width:0;">
+          <div class="buried-pill">✦ Established North Riverside Counsel • 2501 S. Des Plaines Ave • (708) 447-2900</div>
+          <h1>Experienced Trial &amp; Real Estate Counsel in <em>North Riverside.</em></h1>
+          <p class="lead-p">Led by Attorney Joseph N. DiNatale at 2501 S. Des Plaines Ave, DiNatale Law Offices, P.C. provides seasoned, plain-spoken representation across Criminal Defense, Civil Litigation, Real Estate Transactions, and Corporate Matters for Riverside and western Cook County clients.</p>
+          
+        <blockquote class="owner-quote">
+          “Direct partner judgment from a courtroom-tested North Riverside attorney — never passed down a chain of junior associates.”
+          <footer>— DiNatale Law Offices, P.C. • 2501 S. Des Plaines Ave</footer>
+        </blockquote>
+        
+          
+    <div class="ten-sec-box" id="action-box">
+      <div class="ts-top">
+        <span class="ts-kicker">Direct Attorney Consultation Request — North Riverside Office</span>
+        <span class="ts-badge">(708) 447-2900</span>
       </div>
+      <form class="ts-form" onsubmit="window.__showToast(event, 'Consultation request logged for Attorney Joseph DiNatale&#x27;s Des Plaines Ave office.')">
+        <select aria-label="Select Need"><option value="Criminal Defense / Court Representation">Criminal Defense / Court Representation</option><option value="Civil &amp; Commercial Litigation">Civil &amp; Commercial Litigation</option><option value="Residential or Commercial Real Estate Closing">Residential or Commercial Real Estate Closing</option><option value="Corporate / Small-Business Counsel">Corporate / Small-Business Counsel</option></select>
+        <input type="text" placeholder="Your Full Name" required />
+        <input type="tel" placeholder="Direct Phone #" required />
+        <button type="submit" class="btn-sheen">Request Callback →</button>
+      </form>
+    </div>
+    
+        </div>
+        <div style="min-width:0;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;">
+          <canvas id="glb-canvas" style="width:410px;height:380px;"></canvas>
+          <div style="font-size:11.5px;font-weight:700;letter-spacing:0.8px;text-transform:uppercase;color:#d6d3d1;margin-top:4px;text-align:center;">North Riverside Courtroom Pillar</div>
+        </div>
+        
+    </main>
+
+    <section class="pillar-strip">
+      <div class="pillar-cell"><span class="p-idx">01</span><div><strong>Direct Principal Counsel</strong><span>Work directly with Joseph N. DiNatale from initial consultation through resolution.</span></div></div><div class="pillar-cell"><span class="p-idx">02</span><div><strong>Courtroom &amp; Transaction Fluency</strong><span>Rare versatility spanning criminal/civil trial defense and real estate/corporate deals.</span></div></div><div class="pillar-cell"><span class="p-idx">03</span><div><strong>Des Plaines Ave Convenience</strong><span>Minutes from Riverside, Brookfield, Berwyn, and the Maybrook courthouse.</span></div></div>
     </section>
-    
+  </div>
+
+  <section class="below-fold">
+    <div class="origin-grid" id="story">
+      <div>
+        <div class="sec-head">
+          <div class="sec-eyebrow">2501 S. Des Plaines Ave • North Riverside</div>
+          <h2 class="sec-title">A Trusted Neighborhood Law Office Built on Direct Accountability</h2>
+        </div>
+        <p class="origin-p">When a legal matter threatens your freedom, property, or family business, you want an attorney who knows Cook County courtrooms firsthand and answers you directly.</p><p class="origin-p">From 2501 S. Des Plaines Ave in North Riverside, DiNatale Law Offices, P.C. serves longtime neighbors, property owners, and local businesses with practical, battle-tested legal judgment.</p>
+      </div>
+      <aside class="pol-box">
+        <div class="sec-eyebrow">Practice Standards</div>
+        <div class="pol-item"><span class="pol-dot">✓</span><div><strong>Confidential Direct Evaluation</strong><p>Speak directly with counsel regarding timelines, court dates, and fee clarity.</p></div></div><div class="pol-item"><span class="pol-dot">✓</span><div><strong>Maybrook &amp; Cook County Proximity</strong><p>Located moments from the 4th Municipal District Maybrook Courthouse.</p></div></div><div class="pol-item"><span class="pol-dot">✓</span><div><strong>Clear Transactional &amp; Trial Scope</strong><p>Upfront expectations for real estate closings, corporate filings, and litigation.</p></div></div>
+      </aside>
+    </div>
+
+    <div id="services">
+      <div class="sec-head">
+        <div class="sec-eyebrow">Core Legal Capabilities</div>
+        <h2 class="sec-title">Representation Across Courtroom &amp; Property Matters</h2>
+      </div>
+      <div class="svc-grid">
+        <div class="svc-card"><h3>Criminal Defense</h3><p>Experienced defense in felony, misdemeanor, and municipal court proceedings.</p><a href="#action-box">Request Callback →</a></div><div class="svc-card"><h3>Civil Litigation</h3><p>Strategic prosecution and defense of contract, property, and commercial disputes.</p><a href="#action-box">Request Callback →</a></div><div class="svc-card"><h3>Real Estate Closings &amp; Property</h3><p>Residential and commercial buy/sell closings, leases, and title protection.</p><a href="#action-box">Request Callback →</a></div><div class="svc-card"><h3>Corporate &amp; Business Law</h3><p>Entity formation, shareholder agreements, contracts, and ongoing counsel.</p><a href="#action-box">Request Callback →</a></div>
+      </div>
+    </div>
+
+    <div id="faq">
+      <div class="sec-head">
+        <div class="sec-eyebrow">Clear Answers &amp; Client Expectations</div>
+        <h2 class="sec-title">Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-wrap">
+        <details class="faq-d" open><summary>Where is DiNatale Law Offices located?</summary><p>Our office is at 2501 S. Des Plaines Ave, North Riverside, IL 60546, just north of Cermak Road and minutes from Riverside and Maybrook.</p></details><details class="faq-d" ><summary>How do I schedule an appointment with Attorney DiNatale?</summary><p>Call our North Riverside desk directly at (708) 447-2900 or leave your number in the callback box above.</p></details><details class="faq-d" ><summary>Do you handle both litigation and real estate closings?</summary><p>Yes — we represent individuals and local businesses across criminal defense, civil litigation, real estate transactions, and corporate matters.</p></details><details class="faq-d" ><summary>Will I work directly with an experienced attorney?</summary><p>Yes. Every matter receives direct principal oversight and plain-English communication.</p></details>
+      </div>
+    </div>
+
+    <footer class="site-foot">
+      <div>
+        <strong>DiNatale Law Offices, P.C.</strong>
+        <div>2501 S. Des Plaines Ave, North Riverside, IL 60546</div>
+        <div style="margin-top:6px;">Mon–Fri: 9:00 AM – 5:00 PM • 2501 S. Des Plaines Ave</div>
+      </div>
+      <div>
+        <strong>Direct Contact</strong>
+        <a href="tel:+17084472900">Phone: (708) 447-2900</a>
+        
+      </div>
+      <div>
+        <strong>Local &amp; AI-Verified Presence</strong>
+        <div>2501 S. Des Plaines Ave, North Riverside, IL 60546 • Serving North Riverside, Riverside, Brookfield, Berwyn &amp; Oak Park.</div>
+      </div>
+    </footer>
+  </section>
+
+  <div id="live-toast"></div>
+
   <script>
-    
-    function updCalc(v) {
-      const n = parseFloat(v);
-      document.getElementById('cVal').textContent = n + ' hrs consult';
-      const lo = Math.round(0 + n * 0);
-      const hi = Math.round(lo * 1.25);
-      document.getElementById('cEst').textContent = '$' + lo.toLocaleString() + ' – $' + hi.toLocaleString();
-    }
-    
+    window.addEventListener('mousemove', (e) => {
+      document.documentElement.style.setProperty('--mx', (e.clientX / window.innerWidth * 100).toFixed(1) + '%');
+      document.documentElement.style.setProperty('--my', (e.clientY / window.innerHeight * 100).toFixed(1) + '%');
+    });
+    window.__showToast = function(ev, msg) {
+      ev.preventDefault();
+      const t = document.getElementById('live-toast');
+      t.textContent = '✓ ' + msg;
+      t.style.display = 'block';
+      setTimeout(() => { t.style.display = 'none'; }, 4500);
+    };
     
     (function() {
       const canvas = document.getElementById('glb-canvas');
       if (!canvas || typeof THREE === 'undefined') return;
       const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true, preserveDrawingBuffer: true });
-      const W = canvas.clientWidth || 360;
-      const H = canvas.clientHeight || 340;
+      const W = canvas.clientWidth || 440, H = canvas.clientHeight || 400;
       renderer.setSize(W, H, false);
       renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
-      renderer.outputEncoding = THREE.sRGBEncoding;
       renderer.toneMapping = THREE.ACESFilmicToneMapping;
-      renderer.toneMappingExposure = 0.96;
+      renderer.toneMappingExposure = 0.90;
 
       const scene = new THREE.Scene();
-      const camera = new THREE.PerspectiveCamera(34, W / H, 0.1, 100);
-      camera.position.set(0, 0.06, 5.4);
+      const camera = new THREE.PerspectiveCamera(36, W / H, 0.1, 100);
+      camera.position.set(0, 0.15, 5.4);
 
-      const accentInt = parseInt("42c699", 16);
-      const accent2Int = parseInt("4ab0e0", 16);
-      const isLight = false;
-      const KIND = "scales_of_justice";
-
-      scene.add(new THREE.AmbientLight(0xffffff, isLight ? 0.44 : 0.34));
-      const keyL = new THREE.DirectionalLight(0xffffff, 1.35);
-      keyL.position.set(4.2, 5.4, 5.5);
+      scene.add(new THREE.AmbientLight(0xffffff, 0.42));
+      const keyL = new THREE.DirectionalLight(0xfff8eb, 2.0);
+      keyL.position.set(3.6, 4.4, 4.8);
       scene.add(keyL);
-      const rim1 = new THREE.PointLight(accentInt, isLight ? 2.2 : 3.4, 22);
-      rim1.position.set(-3.8, 2.2, 3.0);
-      scene.add(rim1);
-      const rim2 = new THREE.PointLight(accent2Int, isLight ? 1.6 : 2.4, 20);
-      rim2.position.set(3.8, -1.8, 2.8);
-      scene.add(rim2);
+      const fillL = new THREE.DirectionalLight(0x881337, 1.25);
+      fillL.position.set(-4.0, 1.5, 3.0);
+      scene.add(fillL);
+      const rimL = new THREE.PointLight(0x38bdf8, 1.35, 16);
+      rimL.position.set(0.5, -3.2, -2.5);
+      scene.add(rimL);
 
-      const rig = new THREE.Group();
-      scene.add(rig);
+      const mPri = new THREE.MeshStandardMaterial({ color: 0x881337, metalness: 0.48, roughness: 0.24 });
+      const mSec = new THREE.MeshStandardMaterial({ color: 0xd6d3d1, metalness: 0.35, roughness: 0.28 });
+      const mMet = new THREE.MeshStandardMaterial({ color: 0xd9b166, metalness: 0.84, roughness: 0.18 });
+      const mGem = new THREE.MeshPhysicalMaterial({ color: 0xf8fafc, metalness: 0.08, roughness: 0.06, clearcoat: 1.0, reflectivity: 1.0 });
+      const mDark = new THREE.MeshStandardMaterial({ color: 0x1e293b, metalness: 0.62, roughness: 0.30 });
 
-      const matMain = new THREE.MeshStandardMaterial({ color: accentInt, metalness: 0.42, roughness: 0.28, emissive: accentInt, emissiveIntensity: isLight ? 0.10 : 0.22 });
-      const matSec  = new THREE.MeshStandardMaterial({ color: accent2Int, metalness: 0.55, roughness: 0.24, emissive: accent2Int, emissiveIntensity: isLight ? 0.08 : 0.18 });
-      const matPearl = new THREE.MeshStandardMaterial({ color: 0xf8fafc, metalness: 0.22, roughness: 0.22 });
+      const root = new THREE.Group();
+      const gOuter = new THREE.Group();
+      const gMid = new THREE.Group();
+      const gCore = new THREE.Group();
+      root.add(gOuter); root.add(gMid); root.add(gCore);
+      scene.add(root);
 
-      const movers = [];
-      const pieces = [];
+      const mode = "dinatale_column";
 
-      if (KIND === 'scales_of_justice') {
-        // Multi-Piece 3D Scales of Justice: Sculpted Gold Pillar + Gently Tipping Beam + Dual Hanging Balance Pans!
-        const pillar = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.14, 2.2, 24), matMain);
-        const base = new THREE.Mesh(new THREE.CylinderGeometry(0.56, 0.68, 0.16, 32), matMain);
-        base.position.y = -1.12;
-        const finial = new THREE.Mesh(new THREE.OctahedronGeometry(0.18, 0), matPearl);
-        finial.position.y = 1.18;
-        rig.add(pillar); rig.add(base); rig.add(finial);
-        const beamGrp = new THREE.Group(); beamGrp.position.y = 0.85; rig.add(beamGrp);
-        const beam = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.045, 2.15, 16), matSec);
-        beam.rotation.z = Math.PI / 2; beamGrp.add(beam);
-        [-1.02, 1.02].forEach((x) => {
-          const rod = new THREE.Mesh(new THREE.CylinderGeometry(0.015, 0.015, 0.72, 10), matPearl);
-          rod.position.set(x, -0.36, 0); beamGrp.add(rod);
-          const pan = new THREE.Mesh(new THREE.CylinderGeometry(0.36, 0.22, 0.10, 28), matMain);
-          pan.position.set(x, -0.74, 0); beamGrp.add(pan);
+      if (mode === "shine_compass") {
+        // Ascending Compass Rose & Family Pathway Rings (John F. Shine Immigration)
+        gOuter.add(new THREE.Mesh(new THREE.TorusGeometry(1.58, 0.038, 20, 96), mMet));
+        const r2 = new THREE.Mesh(new THREE.TorusGeometry(1.32, 0.028, 18, 90), mPri);
+        r2.rotation.x = 0.65; gMid.add(r2);
+        for (let i = 0; i < 4; i++) {
+          const needle = new THREE.Mesh(new THREE.ConeGeometry(0.19, 1.12, 4), i % 2 === 0 ? mMet : mPri);
+          needle.rotation.z = i * Math.PI / 2;
+          needle.position.set(Math.sin(-i * Math.PI / 2) * 0.56, Math.cos(i * Math.PI / 2) * 0.56, 0);
+          gCore.add(needle);
+        }
+        for (let i = 0; i < 4; i++) {
+          const sub = new THREE.Mesh(new THREE.ConeGeometry(0.11, 0.72, 4), mSec);
+          const a = Math.PI / 4 + i * Math.PI / 2;
+          sub.rotation.z = -a;
+          sub.position.set(Math.sin(a) * 0.42, Math.cos(a) * 0.42, 0.06);
+          gCore.add(sub);
+        }
+        gCore.add(new THREE.Mesh(new THREE.OctahedronGeometry(0.28, 1), mMet));
+      } else if (mode === "wakenight_scales") {
+        // Stabilized Equilibrium Scales & Sanctuary Shield Rings (Wakenight Family Law)
+        const pillar = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.14, 2.35, 28), mMet);
+        pillar.position.y = -0.15; gCore.add(pillar);
+        const base = new THREE.Mesh(new THREE.CylinderGeometry(0.55, 0.68, 0.16, 32), mDark);
+        base.position.y = -1.32; gCore.add(base);
+        const beam = new THREE.Mesh(new THREE.BoxGeometry(2.35, 0.08, 0.10), mMet);
+        beam.position.y = 0.88; gMid.add(beam);
+        [-1.08, 1.08].forEach((xPos) => {
+          const hanger = new THREE.Mesh(new THREE.CylinderGeometry(0.016, 0.016, 0.88, 12), mMet);
+          hanger.position.set(xPos, 0.42, 0); gMid.add(hanger);
+          const pan = new THREE.Mesh(new THREE.CylinderGeometry(0.42, 0.22, 0.13, 28), mPri);
+          pan.position.set(xPos, -0.04, 0); gMid.add(pan);
         });
-        movers.push({ obj: beamGrp, rz: 0.0 }, { obj: finial, ry: 1.4 });
-        pieces.push({ obj: beamGrp, flutter: true, baseRx: 0, phase: 0 });
-      } else if (KIND === 'diamond_ring') {
-        // Multi-Piece 3D Brilliant-Cut Diamond + Spinning Gold Solitaire Band + 3 Orbiting Sparkle Facets!
-        const band = new THREE.Mesh(new THREE.TorusGeometry(0.95, 0.11, 24, 96), matMain);
-        band.position.y = -0.22;
-        rig.add(band);
-        const gemGrp = new THREE.Group(); gemGrp.position.y = 0.92; rig.add(gemGrp);
-        const crown = new THREE.Mesh(new THREE.CylinderGeometry(0.38, 0.56, 0.24, 8), matPearl);
-        crown.position.y = 0.14;
-        const pav = new THREE.Mesh(new THREE.ConeGeometry(0.56, 0.62, 8), matPearl);
-        pav.rotation.x = Math.PI; pav.position.y = -0.28;
-        gemGrp.add(crown); gemGrp.add(pav);
-        movers.push({ obj: band, ry: 0.65 }, { obj: gemGrp, ry: -1.15, bob: 0.08 });
-      } else if (KIND === 'equity_bars') {
-        // Multi-Piece 3D Ascending Executive Equity Bars + Orbiting Precision Calibration Ring!
-        const barGrp = new THREE.Group(); rig.add(barGrp);
-        [[-0.78, 0.75], [-0.26, 1.15], [0.26, 1.55], [0.78, 2.05]].forEach(([x, h], idx) => {
-          const bar = new THREE.Mesh(new THREE.BoxGeometry(0.34, h, 0.34), idx % 2 === 0 ? matMain : matSec);
-          bar.position.set(x, -1.05 + h / 2, 0);
-          barGrp.add(bar);
-          pieces.push({ obj: bar, baseY: -1.05 + h / 2, phase: idx * 0.75 });
+        const halo = new THREE.Mesh(new THREE.TorusGeometry(1.62, 0.03, 16, 96), mPri);
+        halo.rotation.y = 0.45; halo.rotation.x = 0.35; gOuter.add(halo);
+        const halo2 = new THREE.Mesh(new THREE.TorusGeometry(1.48, 0.022, 16, 96), mMet);
+        halo2.rotation.x = 1.15; gOuter.add(halo2);
+      } else if (mode === "teil_armillary") {
+        // Global Trade Armillary Sphere & 6-Continent Meridian Gyroscope (TEIL Firms)
+        for (let i = 0; i < 4; i++) {
+          const mer = new THREE.Mesh(new THREE.TorusGeometry(1.38, 0.032, 18, 96), i === 0 ? mMet : mPri);
+          mer.rotation.y = (i * Math.PI) / 4;
+          gMid.add(mer);
+        }
+        const eq = new THREE.Mesh(new THREE.TorusGeometry(1.56, 0.045, 20, 96), mMet);
+        eq.rotation.x = Math.PI / 2.2; gOuter.add(eq);
+        const coreGlobe = new THREE.Mesh(new THREE.IcosahedronGeometry(0.62, 2), mSec);
+        gCore.add(coreGlobe);
+        for (let i = 0; i < 6; i++) {
+          const node = new THREE.Mesh(new THREE.SphereGeometry(0.09, 16, 16), mMet);
+          const a = (i / 6) * Math.PI * 2;
+          node.position.set(Math.cos(a) * 1.56, Math.sin(a) * 0.25, Math.sin(a) * 1.56);
+          gOuter.add(node);
+        }
+      } else if (mode === "mendoza_shield") {
+        // Kinetic Advocate Shield Crest & Balancing Justice Column (Alex Mendoza Law)
+        const shShape = new THREE.Shape();
+        shShape.moveTo(0, 1.25); shShape.quadraticCurveTo(1.05, 1.15, 1.0, 0.2);
+        shShape.quadraticCurveTo(0.85, -0.78, 0, -1.32);
+        shShape.quadraticCurveTo(-0.85, -0.78, -1.0, 0.2);
+        shShape.quadraticCurveTo(-1.05, 1.15, 0, 1.25);
+        const shGeo = new THREE.ExtrudeGeometry(shShape, { depth: 0.22, bevelEnabled: true, bevelThickness: 0.07, bevelSize: 0.06, bevelSegments: 4 });
+        shGeo.center();
+        gCore.add(new THREE.Mesh(shGeo, mPri));
+        const star = new THREE.Mesh(new THREE.OctahedronGeometry(0.42, 0), mMet);
+        star.position.z = 0.22; gMid.add(star);
+        const o1 = new THREE.Mesh(new THREE.TorusGeometry(1.58, 0.036, 18, 96), mMet);
+        o1.rotation.x = 0.72; gOuter.add(o1);
+        const o2 = new THREE.Mesh(new THREE.TorusGeometry(1.44, 0.025, 18, 96), mSec);
+        o2.rotation.y = 0.85; gOuter.add(o2);
+      } else if (mode === "dinatale_column") {
+        // Fluted Classical Courthouse Column & Brass Balance Rings (DiNatale Law North Riverside)
+        const shaft = new THREE.Mesh(new THREE.CylinderGeometry(0.44, 0.50, 2.05, 16), mSec);
+        gCore.add(shaft);
+        const cap = new THREE.Mesh(new THREE.BoxGeometry(1.24, 0.22, 1.24), mMet);
+        cap.position.y = 1.12; gCore.add(cap);
+        const plinth = new THREE.Mesh(new THREE.BoxGeometry(1.32, 0.24, 1.32), mMet);
+        plinth.position.y = -1.12; gCore.add(plinth);
+        [-0.45, 0.45].forEach((x) => {
+          const vol = new THREE.Mesh(new THREE.TorusGeometry(0.18, 0.055, 14, 32), mPri);
+          vol.position.set(x, 0.96, 0.52); gCore.add(vol);
         });
-        const orbit = new THREE.Mesh(new THREE.TorusGeometry(1.42, 0.035, 16, 80), matPearl);
-        orbit.rotation.x = Math.PI / 2.6;
-        rig.add(orbit);
-        movers.push({ obj: barGrp, ry: 0.42 }, { obj: orbit, rz: 0.85, ry: -0.55 });
-      } else if (KIND === 'dental_tooth_stars') {
-        // Sculpted 3D Pearlescent Tooth Crown + 3 Orbiting 4-Point Crystal Stars + Dual Ribbons
-        const sh = new THREE.Shape();
-        sh.moveTo(-0.55, 0.85);
-        sh.bezierCurveTo(-1.05, 0.85, -1.18, 0.28, -0.95, -0.35);
-        sh.bezierCurveTo(-0.78, -0.82, -0.58, -1.12, -0.34, -1.08);
-        sh.bezierCurveTo(-0.16, -1.05, -0.10, -0.52, 0.0, -0.52);
-        sh.bezierCurveTo(0.10, -0.52, 0.16, -1.05, 0.34, -1.08);
-        sh.bezierCurveTo(0.58, -1.12, 0.78, -0.82, 0.95, -0.35);
-        sh.bezierCurveTo(1.18, 0.28, 1.05, 0.85, 0.55, 0.85);
-        sh.bezierCurveTo(0.28, 0.85, 0.14, 0.62, 0.0, 0.62);
-        sh.bezierCurveTo(-0.14, 0.62, -0.28, 0.85, -0.55, 0.85);
-        const toothGeo = new THREE.ExtrudeGeometry(sh, { depth: 0.36, bevelEnabled: true, bevelThickness: 0.16, bevelSize: 0.14, bevelSegments: 5 });
-        toothGeo.center();
-        const tooth = new THREE.Mesh(toothGeo, matMain);
-        tooth.scale.setScalar(0.86);
-        rig.add(tooth);
-        movers.push({ obj: tooth, ry: 0.55, bob: 0.09 });
-
-        // 3 Independent Orbiting 3D Crystal Gleam Stars
-        const starGeo = new THREE.OctahedronGeometry(0.18, 0);
+        const r1 = new THREE.Mesh(new THREE.TorusGeometry(1.58, 0.034, 18, 96), mMet);
+        r1.rotation.x = 1.08; gOuter.add(r1);
+        const r2 = new THREE.Mesh(new THREE.TorusGeometry(1.42, 0.026, 18, 96), mPri);
+        r2.rotation.y = 0.78; gMid.add(r2);
+      } else if (mode === "jw_bridal_bands") {
+        // Brilliant-Cut Diamond Suspended Inside Intertwined Gold & Platinum Bands (James & Williams)
+        const band1 = new THREE.Mesh(new THREE.TorusGeometry(1.28, 0.105, 28, 96), mMet);
+        band1.rotation.x = 0.42; gOuter.add(band1);
+        const band2 = new THREE.Mesh(new THREE.TorusGeometry(1.12, 0.088, 28, 96), mSec);
+        band2.rotation.y = 0.78; band2.rotation.x = -0.35; gMid.add(band2);
+        const crown = new THREE.Mesh(new THREE.CylinderGeometry(0.36, 0.62, 0.26, 8), mGem);
+        crown.position.y = 0.18; gCore.add(crown);
+        const pav = new THREE.Mesh(new THREE.ConeGeometry(0.62, 0.76, 8), mGem);
+        pav.rotation.x = Math.PI; pav.position.y = -0.33; gCore.add(pav);
+      } else if (mode === "paolucci_halo") {
+        // Ruby-Hearted Cushion Gemstone & 16-Stone Diamond Pavé Halo (Paolucci Jewelers Since 1972)
+        const rubyMat = new THREE.MeshPhysicalMaterial({ color: 0x881337, metalness: 0.15, roughness: 0.08, clearcoat: 1.0 });
+        const centerGem = new THREE.Mesh(new THREE.OctahedronGeometry(0.68, 1), rubyMat);
+        centerGem.scale.set(1.0, 1.18, 0.72); gCore.add(centerGem);
+        const setting = new THREE.Mesh(new THREE.TorusGeometry(1.08, 0.055, 22, 80), mMet);
+        gMid.add(setting);
+        for (let i = 0; i < 16; i++) {
+          const a = (i / 16) * Math.PI * 2;
+          const d = new THREE.Mesh(new THREE.OctahedronGeometry(0.11, 0), mGem);
+          d.position.set(Math.cos(a) * 1.08, Math.sin(a) * 1.08, 0.04);
+          gMid.add(d);
+        }
+        const shank = new THREE.Mesh(new THREE.TorusGeometry(1.52, 0.036, 20, 96), mMet);
+        shank.rotation.x = 1.05; gOuter.add(shank);
+      } else if (mode === "dariusz_bench") {
+        // Exploded Custom Bench Ring Architecture (Floating Emerald-Cut Gem + 4-Prong Basket + Sculpted Band)
+        const band = new THREE.Mesh(new THREE.TorusGeometry(1.08, 0.115, 28, 96), mMet);
+        band.position.y = -0.32; gMid.add(band);
+        for (let i = 0; i < 4; i++) {
+          const a = Math.PI / 4 + (i * Math.PI) / 2;
+          const prong = new THREE.Mesh(new THREE.CylinderGeometry(0.032, 0.022, 0.62, 12), mMet);
+          prong.position.set(Math.cos(a) * 0.36, 0.88, Math.sin(a) * 0.26);
+          gCore.add(prong);
+        }
+        const emGem = new THREE.Mesh(new THREE.BoxGeometry(0.68, 0.38, 0.50), mGem);
+        emGem.position.y = 1.05; gCore.add(emGem);
+        const orbit = new THREE.Mesh(new THREE.TorusGeometry(1.56, 0.026, 18, 96), mPri);
+        orbit.rotation.x = 0.85; orbit.rotation.y = 0.35; gOuter.add(orbit);
+      } else if (mode === "delreal_pillars") {
+        // 4-Tier Ascending Cobalt & Gold Tax-Savings Pillars + Year-Round Orbit (Del Real Tax)
+        const heights = [0.75, 1.22, 1.72, 2.24];
+        heights.forEach((h, i) => {
+          const bar = new THREE.Mesh(new THREE.BoxGeometry(0.38, h, 0.38), i === 3 ? mMet : (i % 2 === 0 ? mPri : mSec));
+          bar.position.set(-0.82 + i * 0.55, -1.05 + h / 2, (i - 1.5) * 0.14);
+          gCore.add(bar);
+        });
+        const r1 = new THREE.Mesh(new THREE.TorusGeometry(1.58, 0.036, 18, 96), mMet);
+        r1.rotation.x = 1.12; gOuter.add(r1);
+        const r2 = new THREE.Mesh(new THREE.TorusGeometry(1.38, 0.024, 18, 96), mPri);
+        r2.rotation.y = 0.65; gMid.add(r2);
+      } else if (mode === "vaneck_gyro") {
+        // Precision Teal & Silver Numbers Compass Gyroscope (Van Eck & Dykstra La Grange)
+        gOuter.add(new THREE.Mesh(new THREE.TorusGeometry(1.52, 0.05, 22, 96), mPri));
+        const rMid = new THREE.Mesh(new THREE.TorusGeometry(1.18, 0.045, 22, 96), mMet);
+        rMid.rotation.y = Math.PI / 3; gMid.add(rMid);
+        const rIn = new THREE.Mesh(new THREE.TorusGeometry(0.84, 0.04, 22, 80), mSec);
+        rIn.rotation.x = Math.PI / 2.5; gCore.add(rIn);
+        gCore.add(new THREE.Mesh(new THREE.DodecahedronGeometry(0.46, 0), mMet));
+      } else if (mode === "taxstitch_thread") {
+        // Flowing Golden Thread Weaving Through 5 Tailored Ledger Plates (Tax Stitch — Edward)
+        for (let i = 0; i < 5; i++) {
+          const plate = new THREE.Mesh(new THREE.BoxGeometry(1.55, 0.11, 0.95), i % 2 === 0 ? mDark : mSec);
+          plate.position.y = -0.92 + i * 0.46;
+          plate.rotation.y = (i - 2) * 0.14;
+          gCore.add(plate);
+        }
+        const pts = [];
+        for (let i = 0; i <= 60; i++) {
+          const t = (i / 60) * Math.PI * 2.5;
+          pts.push(new THREE.Vector3(Math.sin(t) * 0.95, -1.25 + (i / 60) * 2.5, Math.cos(t) * 0.68));
+        }
+        const curve = new THREE.CatmullRomCurve3(pts);
+        const thread = new THREE.Mesh(new THREE.TubeGeometry(curve, 96, 0.055, 16, false), mMet);
+        gMid.add(thread);
+        const needleRing = new THREE.Mesh(new THREE.TorusGeometry(1.58, 0.028, 16, 96), mMet);
+        needleRing.rotation.x = 1.15; gOuter.add(needleRing);
+      } else if (mode === "taxwise_shield") {
+        // Ascending Emerald Savings Tiers & Orbiting Shield Ring (Tax Wise Saver Hickory Hills)
         for (let i = 0; i < 3; i++) {
-          const pivot = new THREE.Group();
-          const st = new THREE.Mesh(starGeo, i === 0 ? matPearl : matSec);
-          st.scale.set(0.65, 1.45, 0.65);
-          st.position.set(1.28 + i * 0.14, (i - 1) * 0.42, 0);
-          pivot.add(st);
-          pivot.rotation.z = i * 0.75;
-          rig.add(pivot);
-          movers.push({ obj: pivot, ry: (i % 2 === 0 ? 1.15 : -0.95), rz: 0.35 * (i - 1) });
+          const coin = new THREE.Mesh(new THREE.CylinderGeometry(0.78 - i * 0.14, 0.78 - i * 0.14, 0.24, 36), i === 2 ? mMet : mPri);
+          coin.position.y = -0.58 + i * 0.48;
+          coin.rotation.x = 0.18;
+          gCore.add(coin);
         }
-      } else if (KIND === 'pet_paw_constellation') {
-        // Sculpted Central Heart Pad + 4 Independent Floating Toe-Pad Orbs Oscillating in Wave
-        const hs = new THREE.Shape();
-        hs.moveTo(0, -0.62);
-        hs.bezierCurveTo(-0.78, -0.10, -0.82, 0.58, -0.35, 0.62);
-        hs.bezierCurveTo(-0.12, 0.64, 0, 0.42, 0, 0.42);
-        hs.bezierCurveTo(0, 0.42, 0.12, 0.64, 0.35, 0.62);
-        hs.bezierCurveTo(0.82, 0.58, 0.78, -0.10, 0, -0.62);
-        const hGeo = new THREE.ExtrudeGeometry(hs, { depth: 0.24, bevelEnabled: true, bevelThickness: 0.12, bevelSize: 0.10, bevelSegments: 4 });
-        hGeo.center();
-        const heart = new THREE.Mesh(hGeo, matMain);
-        heart.position.y = -0.38;
-        rig.add(heart);
-        movers.push({ obj: heart, ry: 0.62, pulse: true });
-
-        const toeOffsets = [[-0.92, 0.26, 0.24], [-0.36, 0.82, 0.10], [0.36, 0.82, -0.10], [0.92, 0.26, -0.24]];
-        toeOffsets.forEach(([x, y, rz], idx) => {
-          const toe = new THREE.Mesh(new THREE.SphereGeometry(0.26, 24, 24), idx % 2 === 0 ? matSec : matPearl);
-          toe.scale.set(0.85, 1.18, 0.72);
-          toe.position.set(x, y, 0);
-          toe.rotation.z = rz;
-          rig.add(toe);
-          pieces.push({ obj: toe, baseY: y, phase: idx * 0.9 });
-        });
-      } else if (KIND === 'botanical_bloom') {
-        // Multi-Piece 3D Blooming Botanical Leaf Canopy (Outer 10 leaves + Counter-Spinning Inner 8 leaves + Sun Core!)
-        function mkLeaf(l, w) {
-          const s = new THREE.Shape();
-          s.moveTo(0, 0);
-          s.bezierCurveTo(w, l * 0.3, w * 0.85, l * 0.82, 0, l);
-          s.bezierCurveTo(-w * 0.85, l * 0.82, -w, l * 0.3, 0, 0);
-          return new THREE.ExtrudeGeometry(s, { depth: 0.04, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.02, bevelSegments: 3 });
+        const checkCrown = new THREE.Mesh(new THREE.OctahedronGeometry(0.34, 0), mMet);
+        checkCrown.position.y = 0.92; gMid.add(checkCrown);
+        const ring = new THREE.Mesh(new THREE.TorusGeometry(1.52, 0.038, 18, 96), mPri);
+        ring.rotation.x = 0.95; gOuter.add(ring);
+      } else if (mode === "grandvein_helix") {
+        // Dual-Channel Vascular Circulation Helix & Pulse Nodes (Grand Vein Specialists — Dr. Flores)
+        for (let s = 0; s < 2; s++) {
+          const pts = [];
+          for (let i = 0; i <= 54; i++) {
+            const a = (i / 54) * Math.PI * 3.0 + s * Math.PI;
+            pts.push(new THREE.Vector3(Math.cos(a) * 0.78, -1.35 + (i / 54) * 2.7, Math.sin(a) * 0.78));
+          }
+          const tube = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 84, 0.075, 16, false), s === 0 ? mPri : mSec);
+          gCore.add(tube);
         }
-        const gOut = mkLeaf(1.32, 0.34), gIn = mkLeaf(0.92, 0.24);
-        const cOut = new THREE.Group(), cIn = new THREE.Group();
-        cIn.position.z = 0.14;
-        rig.add(cOut); rig.add(cIn);
-        for (let i = 0; i < 10; i++) {
-          const hld = new THREE.Group(); hld.rotation.z = (i / 10) * Math.PI * 2;
-          const lf = new THREE.Mesh(gOut, matMain); lf.position.y = 0.22; lf.rotation.x = 0.18;
-          hld.add(lf); cOut.add(hld);
-          pieces.push({ obj: lf, flutter: true, phase: i * 0.62, baseRx: 0.18 });
+        for (let i = 0; i < 7; i++) {
+          const pulse = new THREE.Mesh(new THREE.SphereGeometry(0.11, 18, 18), mMet);
+          const a = (i / 7) * Math.PI * 2.6;
+          pulse.position.set(Math.cos(a) * 0.42, -1.05 + i * 0.35, Math.sin(a) * 0.42);
+          gMid.add(pulse);
         }
+        const oRing = new THREE.Mesh(new THREE.TorusGeometry(1.54, 0.028, 16, 96), mPri);
+        oRing.rotation.x = 1.1; gOuter.add(oRing);
+      } else if (mode === "essential_botanical") {
+        // Blooming Terracotta-Gold Botanical Petals & Dewdrop Constellation (Nicole's Essential Skin Care)
+        const pGeo = new THREE.SphereGeometry(0.46, 22, 18);
+        pGeo.scale(0.36, 1.0, 0.14);
+        for (let i = 0; i < 12; i++) {
+          const a = (i / 12) * Math.PI * 2;
+          const pet = new THREE.Mesh(pGeo, i % 2 === 0 ? mPri : mSec);
+          pet.position.set(Math.cos(a) * 0.68, Math.sin(a) * 0.68, -0.05);
+          pet.rotation.z = a - Math.PI / 2;
+          pet.rotation.x = 0.25;
+          gMid.add(pet);
+        }
+        gCore.add(new THREE.Mesh(new THREE.SphereGeometry(0.34, 28, 28), mMet));
         for (let i = 0; i < 8; i++) {
-          const hld = new THREE.Group(); hld.rotation.z = (i / 8) * Math.PI * 2 + 0.3;
-          const lf = new THREE.Mesh(gIn, matSec); lf.position.y = 0.16; lf.rotation.x = -0.18;
-          hld.add(lf); cIn.add(hld);
-          pieces.push({ obj: lf, flutter: true, phase: i * 0.78, baseRx: -0.18 });
+          const a = (i / 8) * Math.PI * 2;
+          const dew = new THREE.Mesh(new THREE.SphereGeometry(0.095, 18, 18), mGem);
+          dew.position.set(Math.cos(a) * 1.38, Math.sin(a) * 1.38, Math.sin(a * 2) * 0.22);
+          gOuter.add(dew);
         }
-        const core = new THREE.Mesh(new THREE.IcosahedronGeometry(0.34, 1), matPearl);
-        core.position.z = 0.22;
-        rig.add(core);
-        movers.push({ obj: cOut, rz: 0.34 }, { obj: cIn, rz: -0.62 }, { obj: core, ry: 1.2, rx: 0.7 });
-      } else if (KIND === 'kinetic_turbine') {
-        // Multi-Piece 3D Kinetic Turbine: 8 Sculpted Blades + Counter-Spinning Slotted Ring + Star Hub
-        const blades = new THREE.Group();
-        rig.add(blades);
-        const bGeo = new THREE.BoxGeometry(0.18, 0.92, 0.06);
-        for (let i = 0; i < 8; i++) {
-          const hld = new THREE.Group(); hld.rotation.z = (i / 8) * Math.PI * 2;
-          const b = new THREE.Mesh(bGeo, i % 2 === 0 ? matMain : matSec);
-          b.position.y = 0.64; b.rotation.y = 0.42;
-          hld.add(b); blades.add(hld);
-        }
-        const outerRing = new THREE.Mesh(new THREE.TorusGeometry(1.22, 0.075, 20, 64), matPearl);
-        const innerRing = new THREE.Mesh(new THREE.TorusGeometry(1.06, 0.032, 16, 64), matMain);
-        const hub = new THREE.Mesh(new THREE.OctahedronGeometry(0.32, 0), matSec);
-        rig.add(outerRing); rig.add(innerRing); rig.add(hub);
-        movers.push({ obj: blades, rz: 1.35 }, { obj: outerRing, ry: -0.55 }, { obj: innerRing, rx: 0.85 }, { obj: hub, ry: -1.4, rz: 0.6 });
-      } else if (KIND === 'kinetic_ribbons') {
-        // Dual Flowing 3D Helical Ribbons + 3 Pulsing Pearlescent Balance Spheres
-        const pts1 = [], pts2 = [];
-        for (let i = 0; i <= 44; i++) {
-          const u = i / 44, a = u * Math.PI * 2.8, y = (u - 0.5) * 2.5, r = 0.68;
-          pts1.push(new THREE.Vector3(Math.cos(a) * r, y, Math.sin(a) * r));
-          pts2.push(new THREE.Vector3(Math.cos(a + Math.PI) * r, y, Math.sin(a + Math.PI) * r));
-        }
-        const rib = new THREE.Group();
-        rib.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts1), 64, 0.08, 12, false), matMain));
-        rib.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts2), 64, 0.072, 12, false), matSec));
-        rig.add(rib);
-        movers.push({ obj: rib, ry: 0.92 });
-        [-0.75, 0, 0.75].forEach((y, idx) => {
-          const sp = new THREE.Mesh(new THREE.SphereGeometry(idx === 1 ? 0.24 : 0.16, 24, 24), matPearl);
-          sp.position.y = y;
-          rig.add(sp);
-          pieces.push({ obj: sp, baseY: y, phase: idx * 1.1 });
-        });
+        gOuter.add(new THREE.Mesh(new THREE.TorusGeometry(1.38, 0.022, 16, 96), mMet));
       } else {
-        // Multi-Piece 3D Gyroscopic Artisan Sculpture (3 Counter-Tumbling Gimbal Rings + Faceted Core)
-        const r1 = new THREE.Mesh(new THREE.TorusGeometry(1.24, 0.062, 20, 80), matMain);
-        const r2 = new THREE.Mesh(new THREE.TorusGeometry(0.96, 0.048, 20, 80), matSec);
-        const r3 = new THREE.Mesh(new THREE.TorusGeometry(0.68, 0.036, 16, 64), matPearl);
-        const core = new THREE.Mesh(new THREE.OctahedronGeometry(0.38, 0), matMain);
-        r2.rotation.x = Math.PI / 3;
-        r3.rotation.y = Math.PI / 3;
-        rig.add(r1); rig.add(r2); rig.add(r3); rig.add(core);
-        movers.push({ obj: r1, ry: 0.55, rx: 0.22 }, { obj: r2, rx: -0.92, rz: 0.45 }, { obj: r3, ry: -1.25, rx: 0.65 }, { obj: core, ry: 1.4, rz: -0.7 });
+        // Flowing Magenta-Rose & Champagne Silk Contours + Luminous Pearls (Express Med Spa La Grange)
+        for (let r = 0; r < 3; r++) {
+          const pts = [];
+          for (let i = 0; i <= 60; i++) {
+            const a = (i / 60) * Math.PI * 2;
+            const rad = 1.08 + 0.24 * Math.sin(a * 3 + r * 2.1);
+            pts.push(new THREE.Vector3(Math.cos(a) * rad, Math.sin(a) * rad * 0.88, Math.sin(a * 2 + r) * 0.36));
+          }
+          const silk = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts, true), 96, 0.052, 16, true), r === 0 ? mPri : (r === 1 ? mSec : mMet));
+          if (r === 0) gOuter.add(silk); else if (r === 1) gMid.add(silk); else gCore.add(silk);
+        }
+        gCore.add(new THREE.Mesh(new THREE.SphereGeometry(0.36, 32, 32), mGem));
       }
 
-      // Dual Luminous Orbital Halo Rings + 52 Floating Sparkle Motes
-      const h1 = new THREE.Mesh(new THREE.TorusGeometry(1.62, 0.015, 16, 96), new THREE.MeshBasicMaterial({ color: accentInt, transparent: true, opacity: isLight ? 0.48 : 0.68 }));
-      h1.rotation.x = 1.18; scene.add(h1);
-      const h2 = new THREE.Mesh(new THREE.TorusGeometry(1.82, 0.010, 12, 96), new THREE.MeshBasicMaterial({ color: accent2Int, transparent: true, opacity: isLight ? 0.30 : 0.42 }));
-      h2.rotation.x = -1.06; h2.rotation.y = 0.42; scene.add(h2);
-
-      const pCount = 52;
-      const pPos = new Float32Array(pCount * 3);
-      for (let i = 0; i < pCount; i++) {
-        const ang = (i / pCount) * Math.PI * 2 + (i % 5) * 0.4;
-        const rad = 1.38 + (i % 7) * 0.18;
-        pPos[i * 3] = Math.cos(ang) * rad;
-        pPos[i * 3 + 1] = ((i % 9) - 4) * 0.34;
-        pPos[i * 3 + 2] = Math.sin(ang) * rad * 0.72;
-      }
-      const pGeo = new THREE.BufferGeometry();
-      pGeo.setAttribute('position', new THREE.BufferAttribute(pPos, 3));
-      const particles = new THREE.Points(pGeo, new THREE.PointsMaterial({ color: accentInt, size: isLight ? 0.064 : 0.078, transparent: true, opacity: isLight ? 0.65 : 0.85 }));
-      scene.add(particles);
-
-      let tx = 0, ty = 0, cx = 0, cy = 0;
+      let mx = 0, my = 0;
       window.addEventListener('mousemove', (e) => {
-        tx = (e.clientX / window.innerWidth - 0.5) * 1.15;
-        ty = (e.clientY / window.innerHeight - 0.5) * 0.8;
+        mx = (e.clientX / window.innerWidth - 0.5) * 0.55;
+        my = (e.clientY / window.innerHeight - 0.5) * 0.35;
       });
 
-      window.__renderAtTime = function(tSec) {
-        cx += (tx - cx) * 0.08;
-        cy += (ty - cy) * 0.08;
-        rig.rotation.y = Math.sin(tSec * 0.55) * 0.22 + cx;
-        rig.rotation.x = Math.cos(tSec * 0.48) * 0.12 + cy;
-        rig.position.y = Math.sin(tSec * 1.45) * 0.06;
-        for (const m of movers) {
-          if (m.ry) m.obj.rotation.y = tSec * m.ry;
-          if (m.rx) m.obj.rotation.x = tSec * m.rx;
-          if (m.rz) m.obj.rotation.z = tSec * m.rz;
-          if (m.bob) m.obj.position.y = Math.sin(tSec * 1.8) * m.bob;
-          if (m.pulse) { const s = 1.0 + Math.sin(tSec * 2.2) * 0.05; m.obj.scale.set(s, s, s); }
-        }
-        for (const pc of pieces) {
-          if (pc.flutter) pc.obj.rotation.x = pc.baseRx + Math.sin(tSec * 2.1 + pc.phase) * 0.16;
-          else if (typeof pc.baseY === 'number') pc.obj.position.y = pc.baseY + Math.sin(tSec * 2.4 + pc.phase) * 0.10;
-        }
-        h1.rotation.z = tSec * 0.52;
-        h2.rotation.z = -tSec * 0.36;
-        particles.rotation.y = tSec * 0.26;
+      window.__renderAtTime = function(t) {
+        gOuter.rotation.y = t * 0.52 + mx;
+        gOuter.rotation.z = Math.sin(t * 0.7) * 0.14;
+        gMid.rotation.y = -t * 0.68 + mx * 0.6;
+        gMid.rotation.x = Math.cos(t * 0.6) * 0.18 + my;
+        gCore.rotation.y = t * 0.85;
+        root.position.y = Math.sin(t * 1.35) * 0.08;
         renderer.render(scene, camera);
       };
 
-      window.__renderAtTime(0.85);
-      let t0 = performance.now();
-      (function loop(now) {
-        if (!window.__hyperframesManual) window.__renderAtTime(0.85 + (now - t0) / 1000);
-        requestAnimationFrame(loop);
-      })(t0);
-    })();
-    
-    
-    (function() {
-      // Inject Volumetric Ambient Lighting + Cursor Spotlight + Live Toast
-      const amb = document.createElement('div');
-      amb.className = 'fx-ambient';
-      amb.innerHTML = '<div class="fx-orb o1"></div><div class="fx-orb o2"></div><div class="fx-beam"></div>';
-      document.body.prepend(amb);
-      const cg = document.createElement('div');
-      cg.className = 'fx-cursor-glow';
-      document.body.prepend(cg);
-      const toast = document.createElement('div');
-      toast.className = 'fx-toast';
-      toast.id = 'fxToast';
-      document.body.appendChild(toast);
-
-      // Live Cursor Spotlight Tracking
-      window.addEventListener('mousemove', (e) => {
-        document.documentElement.style.setProperty('--mx', e.clientX + 'px');
-        document.documentElement.style.setProperty('--my', e.clientY + 'px');
-      });
-
-      // Sync Glowing Range Slider Track Fill
-      function syncRange(inp) {
-        const mn = parseFloat(inp.min || 0), mx = parseFloat(inp.max || 100), vl = parseFloat(inp.value || 0);
-        const pct = ((vl - mn) / Math.max(1, mx - mn)) * 100;
-        inp.style.setProperty('--pct', pct.toFixed(1) + '%');
-      }
-      document.querySelectorAll('input[type=range]').forEach((inp) => {
-        syncRange(inp);
-        inp.addEventListener('input', () => {
-          syncRange(inp);
-          const est = document.getElementById('cEst');
-          if (est) {
-            est.classList.remove('pop-tick');
-            void est.offsetWidth;
-            est.classList.add('pop-tick');
-            setTimeout(() => est.classList.remove('pop-tick'), 180);
-          }
-        });
-      });
-
-      // Interactive Tactile Form Submission Toast
-      document.querySelectorAll('form').forEach((fm) => {
-        fm.addEventListener('submit', (ev) => {
-          ev.preventDefault();
-          const inp = fm.querySelector('input[type=tel], input[type=text]');
-          const val = inp && inp.value.trim() ? inp.value.trim() : 'your number';
-          toast.innerHTML = '<span class="live-dot"></span> Priority Request Confirmed — Local Dispatch Texting ' + val.replace(/</g,'');
-          toast.classList.add('show');
-          setTimeout(() => toast.classList.remove('show'), 4200);
-        });
-      });
-
-      // Inject Live Pulsing Beacon Dot on Kicker/Status tags
-      document.querySelectorAll('.tag, .eyebrow, .idx, .pill-tag, .status').forEach((el) => {
-        if (!el.querySelector('.live-dot')) {
-          el.innerHTML = '<span class="live-dot"></span>' + el.innerHTML.replace(/^●\s*/, '');
+      const t0 = performance.now();
+      function tick() {
+        if (!window.__hyperframesManual) {
+          window.__renderAtTime((performance.now() - t0) / 1000);
         }
-      });
-
-      // GSAP Staggered Kinetic Entrance (skipped only in headless screenshot snapshot mode if __skipIntro)
-      if (typeof gsap !== 'undefined' && !window.__hyperframesManual) {
-        const targets = document.querySelectorAll('header, h1, .sub, .lead, .desc, .hm-desc, .acts, .dispatch-card, .calc-box, .est-cell, .concierge, .hud-calc, .print-frame, .photo-cell, .arch-photo, .trust-pill, footer > *');
-        gsap.from(targets, {
-          y: 20,
-          opacity: 0,
-          duration: 0.65,
-          stagger: 0.045,
-          ease: 'power3.out',
-          clearProps: 'transform,opacity',
-        });
+        requestAnimationFrame(tick);
       }
+      tick();
     })();
     
   </script>
