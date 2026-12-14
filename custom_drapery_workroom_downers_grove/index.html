@@ -1,0 +1,899 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Custom Drapery Workroom — Interior Decoration in Burr Ridge, IL</title>
+  <meta name="description" content="Custom Drapery Workroom delivers trusted interior decoration in Burr Ridge, IL. Call +1-630-652-9999 for instant upfront estimates.">
+  <link rel="canonical" href="https://www.draperyavenue.com/">
+  <meta property="og:title" content="Custom Drapery Workroom — Burr Ridge, IL">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Custom Drapery Workroom", "telephone": "+1-630-652-9999", "email": "", "url": "https://www.draperyavenue.com/", "address": {"@type": "PostalAddress", "streetAddress": "1999 Unparalleled Design Dr", "addressLocality": "Burr Ridge", "addressRegion": "IL", "addressCountry": "US"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do your trucks carry parts for same-day water heater or furnace repair?", "acceptedAnswer": {"@type": "Answer", "text": "Yes \u2014 our stocked western-suburb service trucks resolve most calls on the first visit."}}]}]</script>
+  <script src="../assets/three.min.js"></script>
+  <script src="../assets/GLTFLoader.js"></script>
+  <script src="../assets/gsap.min.js"></script>
+  
+    <style id="v4-kinetic-fx">
+      :root {
+        --ac: #4667ae;
+        --ac-r: 70; --ac-g: 103; --ac-b: 174;
+        --mx: 50%; --my: 35%;
+      }
+      /* Volumetric Ambient Lighting Layer */
+      .fx-ambient {
+        position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden;
+      }
+      .fx-orb {
+        position: absolute; border-radius: 50%; filter: blur(78px); opacity: 0.34;
+        animation: orbFloat 11s ease-in-out infinite alternate;
+      }
+      .fx-orb.o1 { width: 520px; height: 520px; top: -160px; right: -80px; background: radial-gradient(circle, rgba(70,103,174,0.9), transparent 70%); }
+      .fx-orb.o2 { width: 420px; height: 420px; bottom: -140px; left: -90px; background: radial-gradient(circle, rgba(70,103,174,0.65), transparent 72%); animation-delay: -4s; animation-duration: 14s; }
+      .fx-beam {
+        position: absolute; inset: -30% -20%;
+        background: conic-gradient(from 115deg at 72% 28%, transparent 0deg, rgba(70,103,174,0.16) 22deg, transparent 58deg, rgba(255,255,255,0.06) 76deg, transparent 120deg);
+        animation: beamSweep 18s linear infinite;
+      }
+      .fx-cursor-glow {
+        position: fixed; inset: 0; pointer-events: none; z-index: 1;
+        background: radial-gradient(460px circle at var(--mx) var(--my), rgba(70,103,174,0.16), transparent 65%);
+      }
+      body > *:not(.fx-ambient):not(.fx-cursor-glow):not(.fx-toast) { position: relative; z-index: 2; }
+
+      @keyframes orbFloat {
+        0% { transform: translate3d(0, 0, 0) scale(1); }
+        100% { transform: translate3d(-34px, 28px, 0) scale(1.14); }
+      }
+      @keyframes beamSweep {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      @keyframes sheenSweep {
+        0%, 62% { transform: translateX(-140%) skewX(-24deg); }
+        100% { transform: translateX(260%) skewX(-24deg); }
+      }
+      @keyframes pulseBeacon {
+        0% { box-shadow: 0 0 0 0 rgba(70,103,174,0.75); }
+        70% { box-shadow: 0 0 0 11px rgba(70,103,174,0); }
+        100% { box-shadow: 0 0 0 0 rgba(70,103,174,0); }
+      }
+      @keyframes borderGlow {
+        0%, 100% { border-color: rgba(70,103,174,0.45); }
+        50% { border-color: rgba(70,103,174,0.95); }
+      }
+
+      /* Live Pulsing Status Beacon */
+      .live-dot {
+        display: inline-block; width: 8px; height: 8px; border-radius: 50%;
+        background: var(--ac); margin-right: 7px; vertical-align: middle;
+        box-shadow: 0 0 10px var(--ac);
+        animation: pulseBeacon 2s infinite;
+      }
+
+      /* POPPING 3D TACTILE BUTTONS (Specular Bevel + Neon Rim Halo + Gloss Sweep + Magnetic Lift) */
+      .btn-pop, .call-pill, .btn-main, .tel-btn, .tel, .nav-call, .ht-call,
+      .dc-row button, .cb-form button, .est-cell button, .c-row button, .hc-form button {
+        position: relative !important;
+        overflow: hidden !important;
+        color: #ffffff !important;
+        background: linear-gradient(180deg, rgba(255,255,255,0.28) 0%, rgba(255,255,255,0) 48%, rgba(0,0,0,0.18) 100%), var(--ac) !important;
+        box-shadow:
+          0 1px 0 rgba(255,255,255,0.48) inset,
+          0 -2px 0 rgba(0,0,0,0.26) inset,
+          0 10px 26px -4px rgba(70,103,174,0.58),
+          0 0 0 1px rgba(70,103,174,0.55) !important;
+        transition: transform 0.22s cubic-bezier(0.22,1,0.36,1), box-shadow 0.22s ease, filter 0.22s ease !important;
+        will-change: transform;
+      }
+      .btn-pop::after, .call-pill::after, .btn-main::after, .tel-btn::after, .tel::after, .nav-call::after, .ht-call::after,
+      .dc-row button::after, .cb-form button::after, .est-cell button::after, .c-row button::after, .hc-form button::after {
+        content: "";
+        position: absolute; top: 0; left: 0; width: 46%; height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255,255,255,0.52), transparent);
+        transform: translateX(-140%) skewX(-24deg);
+        animation: sheenSweep 3.8s ease-in-out infinite;
+        pointer-events: none;
+      }
+      .btn-pop:hover, .call-pill:hover, .btn-main:hover, .tel-btn:hover, .tel:hover, .nav-call:hover, .ht-call:hover,
+      .dc-row button:hover, .cb-form button:hover, .est-cell button:hover, .c-row button:hover, .hc-form button:hover {
+        transform: translateY(-3px) scale(1.025) !important;
+        filter: brightness(1.09);
+        box-shadow:
+          0 1px 0 rgba(255,255,255,0.62) inset,
+          0 -2px 0 rgba(0,0,0,0.22) inset,
+          0 16px 36px -4px rgba(70,103,174,0.82),
+          0 0 22px rgba(70,103,174,0.55) !important;
+      }
+      .btn-pop:active, .call-pill:active, .btn-main:active, .dc-row button:active, .cb-form button:active, .est-cell button:active, .c-row button:active, .hc-form button:active {
+        transform: translateY(1px) scale(0.985) !important;
+      }
+      .btn-sec {
+        position: relative; overflow: hidden;
+        box-shadow: 0 1px 0 rgba(255,255,255,0.25) inset, 0 10px 26px rgba(0,0,0,0.45);
+        backdrop-filter: blur(12px);
+        transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+      }
+      .btn-sec:hover {
+        transform: translateY(-2px);
+        border-color: var(--ac) !important;
+        box-shadow: 0 0 24px rgba(70,103,174,0.38), 0 12px 28px rgba(0,0,0,0.5);
+      }
+
+      /* LUMINOUS GLASS & RIM-LIT INTERACTIVE CARDS */
+      .dispatch-card, .calc-box, .est-cell, .concierge, .hud-calc {
+        position: relative;
+        box-shadow:
+          0 1px 0 rgba(255,255,255,0.18) inset,
+          0 22px 54px -14px rgba(0,0,0,0.72),
+          0 0 36px -10px rgba(70,103,174,0.34) !important;
+        animation: borderGlow 4.5s ease-in-out infinite;
+        transition: transform 0.28s cubic-bezier(0.22,1,0.36,1), box-shadow 0.28s ease;
+      }
+      .dispatch-card:hover, .calc-box:hover, .est-cell:hover, .concierge:hover, .hud-calc:hover {
+        transform: translateY(-3px);
+        box-shadow:
+          0 1px 0 rgba(255,255,255,0.26) inset,
+          0 28px 64px -12px rgba(0,0,0,0.85),
+          0 0 46px -6px rgba(70,103,174,0.52) !important;
+      }
+
+      /* Luminous Price Readout Glow */
+      #cEst {
+        text-shadow: 0 0 24px rgba(70,103,174,0.55);
+        transition: transform 0.16s ease, color 0.16s ease;
+      }
+      #cEst.pop-tick { transform: scale(1.045); color: var(--ac); }
+
+      /* Custom Glowing Range Slider */
+      input[type=range] {
+        -webkit-appearance: none; appearance: none; height: 8px; border-radius: 999px;
+        background: linear-gradient(90deg, var(--ac) 0%, var(--ac) var(--pct, 42%), rgba(255,255,255,0.16) var(--pct, 42%));
+        outline: none; cursor: pointer;
+        box-shadow: 0 0 14px rgba(70,103,174,0.35);
+      }
+      input[type=range]::-webkit-slider-thumb {
+        -webkit-appearance: none; width: 22px; height: 22px; border-radius: 50%;
+        background: #ffffff; border: 3px solid var(--ac);
+        box-shadow: 0 0 0 4px rgba(70,103,174,0.28), 0 4px 14px rgba(0,0,0,0.45);
+        transition: transform 0.16s ease, box-shadow 0.16s ease;
+      }
+      input[type=range]::-webkit-slider-thumb:hover {
+        transform: scale(1.22);
+        box-shadow: 0 0 0 7px rgba(70,103,174,0.42), 0 6px 18px rgba(0,0,0,0.55);
+      }
+
+      /* Subtle Card Hover Elevation on Bottom Service Strips */
+      .bs-cell, .svc-item, .bf, .cb, .hb-c {
+        transition: background 0.25s ease, transform 0.25s ease;
+      }
+      .bs-cell:hover, .bf:hover, .hb-c:hover {
+        background: rgba(70,103,174,0.10);
+        transform: translateY(-2px);
+      }
+      .svc-item:hover, .cb:hover {
+        transform: translateY(-2px);
+      }
+
+      /* Glowing Photo Frames & 3D Stage Backlight */
+      .print-frame, .photo-cell, .arch-photo, .img-cell {
+        box-shadow: 0 24px 56px -14px rgba(0,0,0,0.68), 0 0 28px -8px rgba(70,103,174,0.28);
+        transition: transform 0.35s ease, box-shadow 0.35s ease;
+      }
+      .print-frame:hover, .photo-cell:hover, .arch-photo:hover {
+        transform: translateY(-4px) scale(1.012);
+        box-shadow: 0 30px 68px -12px rgba(0,0,0,0.82), 0 0 40px -4px rgba(70,103,174,0.46);
+      }
+
+      /* Headline Accent Luminescence */
+      h1 span, h1 em {
+        text-shadow: 0 0 34px rgba(70,103,174,0.52);
+      }
+
+      /* Live Dispatch Confirmation Toast */
+      .fx-toast {
+        position: fixed; bottom: 24px; right: 24px; z-index: 9999;
+        background: rgba(9, 14, 24, 0.94); color: #f8fafc;
+        border: 1px solid var(--ac); border-left: 4px solid var(--ac);
+        padding: 14px 20px; border-radius: 10px; font-size: 13.5px; font-weight: 700;
+        box-shadow: 0 18px 44px rgba(0,0,0,0.55), 0 0 26px rgba(70,103,174,0.45);
+        transform: translateY(120%); opacity: 0; pointer-events: none;
+        transition: transform 0.35s cubic-bezier(0.22,1,0.36,1), opacity 0.35s ease;
+      }
+      .fx-toast.show { transform: translateY(0); opacity: 1; }
+
+      /* RESPONSIVE FULL-WIDTH CENTERED SHELL (Fixes left-alignment on wide monitors + enables full scrollable site) */
+      html { scroll-behavior: smooth; width: 100%; }
+      body {
+        width: 100% !important;
+        min-height: 100vh !important;
+        height: auto !important;
+        overflow-x: hidden !important;
+        overflow-y: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+      .hero-fold-wrap {
+        width: 100%;
+        min-height: 860px;
+        position: relative;
+        display: flex;
+        justify-content: center;
+      }
+      .hero-fold-inner {
+        width: 100%;
+        max-width: 1280px;
+        min-height: 860px;
+        margin: 0 auto;
+        position: relative;
+      }
+      .hud-frame {
+        margin: 18px auto !important;
+      }
+
+      /* FULL-SITE BELOW-THE-FOLD SECTIONS (Centered max-width 1240px, theme-matched) */
+      .site-full-body {
+        width: 100%;
+        background: #070a10;
+        color: #f1f5f9;
+        border-top: 1px solid rgba(255,255,255,0.10);
+        padding: 72px 24px 0;
+        position: relative;
+        z-index: 3;
+      }
+      .sf-container {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+      .sf-info-strip {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 18px;
+        margin-bottom: 68px;
+      }
+      .sf-info-card {
+        background: rgba(15,21,34,0.88);
+        border: 1px solid rgba(148,163,184,0.18);
+        border-top: 3px solid var(--ac);
+        border-radius: 12px;
+        padding: 20px 22px;
+        box-shadow: 0 14px 36px -12px rgba(0,0,0,0.55);
+        transition: transform 0.22s ease, box-shadow 0.22s ease;
+      }
+      .sf-info-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 18px 42px -10px rgba(70,103,174,0.35);
+      }
+      .sf-info-lbl {
+        font-size: 11px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase;
+        color: var(--ac); margin-bottom: 6px;
+      }
+      .sf-info-val {
+        font-size: 15px; font-weight: 700; line-height: 1.45;
+        color: #f8fafc;
+        word-break: break-word;
+      }
+      .sf-info-val a { color: inherit; text-decoration: none; }
+      .sf-info-val a:hover { color: var(--ac); }
+
+      .sf-sec { margin-bottom: 72px; }
+      .sf-eyebrow {
+        font-size: 11.5px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase;
+        color: var(--ac); margin-bottom: 10px;
+      }
+      .sf-h2 {
+        font-size: 34px; font-weight: 800; letter-spacing: -0.7px; margin-bottom: 16px;
+        color: #ffffff;
+      }
+      .sf-about-grid {
+        display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 36px; align-items: start;
+      }
+      .sf-about-p {
+        font-size: 16px; line-height: 1.72;
+        color: #cbd5e1;
+        margin-bottom: 18px;
+      }
+      .sf-towns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+      .sf-town {
+        font-size: 12px; font-weight: 700; padding: 6px 12px; border-radius: 999px;
+        background: rgba(70,103,174,0.14);
+        color: #e2e8f0;
+        border: 1px solid rgba(70,103,174,0.32);
+      }
+      .sf-cred-box {
+        background: rgba(15,21,34,0.88);
+        border: 1px solid rgba(148,163,184,0.20);
+        border-radius: 14px; padding: 24px;
+        box-shadow: 0 18px 44px -14px rgba(0,0,0,0.60);
+      }
+      .sf-cred-item {
+        display: flex; align-items: flex-start; gap: 12px;
+        padding: 11px 0; border-bottom: 1px solid rgba(255,255,255,0.08);
+      }
+      .sf-cred-item:last-child { border-bottom: none; }
+      .sf-check {
+        width: 22px; height: 22px; border-radius: 50%; flex-shrink: 0;
+        background: var(--ac); color: #ffffff; font-weight: 900; font-size: 12px;
+        display: flex; align-items: center; justify-content: center; margin-top: 2px;
+      }
+
+      .sf-svc-grid {
+        display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 20px;
+      }
+      .sf-svc-card {
+        background: rgba(15,21,34,0.86);
+        border: 1px solid rgba(148,163,184,0.18);
+        border-radius: 14px; padding: 24px;
+        transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+      }
+      .sf-svc-card:hover {
+        transform: translateY(-4px);
+        border-color: var(--ac);
+        box-shadow: 0 20px 44px -12px rgba(70,103,174,0.34);
+      }
+      .sf-svc-card h3 { font-size: 18px; font-weight: 800; margin-bottom: 8px; color: #ffffff; }
+      .sf-svc-card p { font-size: 14px; line-height: 1.55; color: #94a3b8; margin-bottom: 14px; }
+      .sf-svc-link { font-size: 13px; font-weight: 800; color: var(--ac); text-decoration: none; }
+
+      .sf-faq-list { display: grid; gap: 12px; }
+      details.sf-faq {
+        background: rgba(15,21,34,0.88);
+        border: 1px solid rgba(148,163,184,0.18);
+        border-radius: 12px; padding: 18px 22px;
+      }
+      details.sf-faq[open] { border-color: var(--ac); box-shadow: 0 12px 30px -10px rgba(70,103,174,0.24); }
+      details.sf-faq summary {
+        cursor: pointer; font-weight: 800; font-size: 15.5px; list-style: none;
+        display: flex; justify-content: space-between; align-items: center;
+        color: #f8fafc;
+      }
+      details.sf-faq summary::after { content: "+"; font-size: 20px; color: var(--ac); font-weight: 700; }
+      details.sf-faq[open] summary::after { content: "−"; }
+      details.sf-faq p { margin-top: 12px; font-size: 14.5px; line-height: 1.62; color: #cbd5e1; }
+
+      .sf-footer {
+        margin-top: 24px;
+        border-top: 1px solid rgba(255,255,255,0.12);
+        padding: 44px 0 54px;
+        display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 32px; align-items: start;
+      }
+      .sf-footer h4 { font-size: 14px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; color: var(--ac); margin-bottom: 12px; }
+      .sf-footer p, .sf-footer a { font-size: 14px; line-height: 1.65; color: #94a3b8; text-decoration: none; display: block; }
+      .sf-footer a:hover { color: var(--ac); }
+      .sf-copy {
+        text-align: center; padding: 20px 0 34px; font-size: 12.5px;
+        color: #64748b;
+        border-top: 1px solid rgba(255,255,255,0.08);
+      }
+      @media (max-width: 960px) {
+        .sf-about-grid, .sf-footer { grid-template-columns: 1fr; }
+      }
+    </style>
+    
+</head>
+<body>
+  <div class="hero-fold-wrap">
+    <div class="hero-fold-inner">
+      
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap">
+        <style>
+          *{box-sizing:border-box;margin:0;padding:0;}
+          body{width:1280px;height:860px;overflow:hidden;background:#0b0d12;color:#f1f5f9;font-family:'Plus Jakarta Sans',sans-serif;padding:18px;}
+          .hud-frame{width:100%;height:824px;border:1px solid #262c38;display:grid;grid-template-rows:54px 646px 122px;overflow:hidden;}
+          .hud-top{display:grid;grid-template-columns:1.2fr 1fr auto;border-bottom:1px solid #262c38;align-items:center;}
+          .ht-cell{padding:0 22px;height:100%;display:flex;align-items:center;gap:11px;border-right:1px solid #262c38;font-weight:800;font-size:16px;}
+          .ht-mono{font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#94a3b8;}
+          .ht-call{background:#4667ae;color:#ffffff;height:100%;padding:0 26px;display:flex;align-items:center;text-decoration:none;font-family:'JetBrains Mono',monospace;font-weight:700;font-size:13px;}
+          .hud-mid{display:grid;grid-template-columns:1.22fr 0.78fr;height:646px;border-bottom:1px solid #262c38;overflow:hidden;}
+          .hm-left{padding:28px 34px;border-right:1px solid #262c38;display:flex;flex-direction:column;justify-content:space-between;}
+          .status{font-family:'JetBrains Mono',monospace;font-size:11px;color:#4667ae;letter-spacing:1.1px;margin-bottom:12px;}
+          h1{font-family:'Space Grotesk',sans-serif;font-size:50px;line-height:1.0;letter-spacing:-1.5px;margin-bottom:14px;}
+          h1 span{color:#4667ae;}
+          .hm-desc{font-size:14.5px;color:#94a3b8;max-width:540px;line-height:1.5;margin-bottom:16px;}
+          .hud-calc{border:1px solid #2c3444;background:#11151e;padding:16px 20px;}
+          .hc-top{display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:11px;color:#4667ae;}
+          .hc-val{font-family:'Space Grotesk',sans-serif;font-size:28px;font-weight:700;margin:4px 0 8px;}
+          input[type=range]{width:100%;accent-color:#4667ae;margin-bottom:10px;}
+          .hc-form{display:flex;gap:10px;}
+          .hc-form input{flex:1;background:#0b0d12;border:1px solid #2c3444;color:#fff;padding:9px 12px;font-size:13px;}
+          .hc-form button{background:#4667ae;color:#ffffff;border:none;padding:9px 18px;font-family:'JetBrains Mono',monospace;font-weight:700;font-size:12px;cursor:pointer;}
+          .hm-right{display:grid;grid-template-rows:346px 300px;height:646px;overflow:hidden;}
+          .cad-cell{border-bottom:1px solid #262c38;position:relative;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 50%, rgba(70,103,174,0.16), transparent 68%);}
+          .cad-cell span{position:absolute;top:12px;left:16px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#64748b;}
+          #glb-canvas{width:340px;height:280px;}
+          .img-cell{position:relative;overflow:hidden;}
+          .img-cell img{width:100%;height:100%;object-fit:cover;display:block;}
+          .img-tag{position:absolute;bottom:10px;left:12px;background:rgba(11,13,18,0.86);padding:5px 10px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#4667ae;border:1px solid #2c3444;}
+          .hud-bot{display:grid;grid-template-columns:repeat(3,1fr);}
+          .hb-c{padding:18px 26px;border-right:1px solid #262c38;}
+          .hb-c:last-child{border-right:none;}
+          .hb-c .k{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#4667ae;margin-bottom:4px;}
+          .hb-c strong{display:block;font-size:15px;margin-bottom:3px;}
+          .hb-c span{font-size:12px;color:#94a3b8;}
+        </style>
+        <div class="hud-frame">
+          <header class="hud-top">
+            <div class="ht-cell"><img src="data:image/png;base64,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" style="max-height:36px;max-width:130px;border-radius:6px;object-fit:contain;" alt="Custom Drapery Workroom logo"/><span>Custom Drapery Workroom</span></div>
+            <div class="ht-cell ht-mono">● BURR RIDGE, IL &nbsp;//&nbsp; SINCE 1999</div>
+            <a class="ht-call" href="tel:+16306529999">CALL +1-630-652-9999 ↗</a>
+          </header>
+          <main class="hud-mid">
+            <section class="hm-left">
+              <div>
+                <div class="status">SYS // 24H PLUMBING &amp; CLIMATE</div>
+                <h1>24/7 Flow &amp; Climate Rescue<br><span>Burr Ridge.</span></h1>
+                <p class="hm-desc">Custom Drapery Workroom — 1999 Unparalleled Design Dr. Stocked local trucks, upfront flat-rate scope, and 2027 AI-indexed local authority.</p>
+              </div>
+              <div class="hud-calc">
+                <div class="hc-top"><span>SERVICE / DIAGNOSTIC BALLPARK</span><span id="cVal">1 zones/lines</span></div>
+                <div class="hc-val" id="cEst">$255 – $318</div>
+                <input type="range" min="1" max="4" value="1" oninput="updCalc(this.value)">
+                <form class="hc-form" onsubmit="return false;">
+                  <input type="tel" placeholder="Mobile # for Immediate Technician Callback">
+                  <button type="submit">DISPATCH SERVICE TECH →</button>
+                </form>
+              </div>
+            </section>
+            <aside class="hm-right">
+              <div class="cad-cell"><span>3D // PROP_POWER_COIL.GLB</span><canvas id="glb-canvas"></canvas></div>
+              <div class="img-cell">
+                <img src="media/photo_1.jpg" alt="Custom Drapery Workroom"/>
+                <div class="img-tag">LOCAL VERIFIED // BURR RIDGE</div>
+              </div>
+            </aside>
+          </main>
+          <footer class="hud-bot">
+            <div class="hb-c"><div class="k">MOD // 01</div><strong>Sewer &amp; Leak Rescue</strong><span>HD camera rodding, hydro-jet &amp; pipe repair.</span></div><div class="hb-c"><div class="k">MOD // 02</div><strong>Boilers &amp; Water Heaters</strong><span>Same-day tankless, hydronic &amp; backup sumps.</span></div><div class="hb-c"><div class="k">MOD // 03</div><strong>Furnace &amp; A/C Care</strong><span>All-make heating &amp; cooling diagnostics.</span></div>
+          </footer>
+        </div>
+        
+    </div>
+  </div>
+  
+    <section class="site-full-body" id="about">
+      <div class="sf-container">
+        <div class="sf-info-strip">
+          <div class="sf-info-card">
+            <div class="sf-info-lbl">Direct Phone</div>
+            <div class="sf-info-val"><a href="tel:+16306529999">+1-630-652-9999</a></div>
+          </div>
+          <div class="sf-info-card">
+            <div class="sf-info-lbl">Location &amp; Office</div>
+            <div class="sf-info-val">1999 Unparalleled Design Dr</div>
+          </div>
+          <div class="sf-info-card">
+            <div class="sf-info-lbl">Hours &amp; Availability</div>
+            <div class="sf-info-val">Mon–Sat: 7:00 AM – 6:00 PM (Local Dispatch)</div>
+          </div>
+          <div class="sf-info-card">
+            <div class="sf-info-lbl">Direct Email</div>
+            <div class="sf-info-val"><a href="#">Direct Callback Online</a></div>
+          </div>
+        </div>
+
+        <div class="sf-sec">
+          <div class="sf-eyebrow">About Custom Drapery Workroom</div>
+          <h2 class="sf-h2">Trusted Interior Decoration in Burr Ridge, IL</h2>
+          <div class="sf-about-grid">
+            <div>
+              <p class="sf-about-p">Drapery Avenue is an online showcase of luxury projects made by Custom Drapery Workroom, Inc. located in Carol Stream, IL. The window treatments are crafted in-house with the finest fabrics and talent in the world.</p>
+              <p class="sf-about-p">Whether you need immediate dispatch or a scheduled walkthrough, our Burr Ridge crew arrives prepared, communicates clearly, and stands behind every job.</p>
+              <div class="sf-towns">
+                <span class="sf-town">Burr Ridge, IL</span><span class="sf-town">Riverside, IL</span><span class="sf-town">Berwyn, IL</span><span class="sf-town">La Grange, IL</span><span class="sf-town">Brookfield, IL</span><span class="sf-town">Oak Park, IL</span><span class="sf-town">Elmhurst, IL</span>
+              </div>
+            </div>
+            <div class="sf-cred-box">
+              <div class="sf-cred-item"><span class="sf-check">✓</span><div><strong>since 1999</strong><br><span style="font-size:13px;opacity:0.78;">Experienced local technicians serving Burr Ridge</span></div></div>
+              <div class="sf-cred-item"><span class="sf-check">✓</span><div><strong>Transparent Upfront Scope</strong><br><span style="font-size:13px;opacity:0.78;">Clear expectations before anything begins</span></div></div>
+              <div class="sf-cred-item"><span class="sf-check">✓</span><div><strong>1-Tap Mobile &amp; Fast Callback</strong><br><span style="font-size:13px;opacity:0.78;">Direct desk at +1-630-652-9999</span></div></div>
+              <div class="sf-cred-item"><span class="sf-check">✓</span><div><strong>2027 AI &amp; Maps Verified</strong><br><span style="font-size:13px;opacity:0.78;">Structured LocalBusiness &amp; FAQPage AEO Schema</span></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sf-sec" id="services">
+          <div class="sf-eyebrow">Complete Capabilities</div>
+          <h2 class="sf-h2">Services &amp; Specialties</h2>
+          <div class="sf-svc-grid">
+            <div class="sf-svc-card"><h3>Sewer &amp; Leak Rescue</h3><p>HD camera rodding, hydro-jet &amp; pipe repair.</p><a class="sf-svc-link" href="tel:+16306529999">Dispatch Service Tech →</a></div><div class="sf-svc-card"><h3>Boilers &amp; Water Heaters</h3><p>Same-day tankless, hydronic &amp; backup sumps.</p><a class="sf-svc-link" href="tel:+16306529999">Dispatch Service Tech →</a></div><div class="sf-svc-card"><h3>Furnace &amp; A/C Care</h3><p>All-make heating &amp; cooling diagnostics.</p><a class="sf-svc-link" href="tel:+16306529999">Dispatch Service Tech →</a></div><div class="sf-svc-card"><h3>Schedule a free consultation</h3><p>Dedicated local schedule a free consultation tailored for clients across Burr Ridge &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+16306529999">Dispatch Service Tech →</a></div><div class="sf-svc-card"><h3>Custom Drapery Workroom</h3><p>Dedicated local custom drapery workroom tailored for clients across Burr Ridge &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+16306529999">Dispatch Service Tech →</a></div><div class="sf-svc-card"><h3>est 1999</h3><p>Dedicated local est 1999 tailored for clients across Burr Ridge &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+16306529999">Dispatch Service Tech →</a></div>
+          </div>
+        </div>
+
+        <div class="sf-sec" id="faq">
+          <div class="sf-eyebrow">Frequently Asked Questions</div>
+          <h2 class="sf-h2">Quick Answers Before You Book</h2>
+          <div class="sf-faq-list">
+            <details class="sf-faq" open><summary>Do your trucks carry parts for same-day water heater or furnace repair?</summary><p>Yes — our stocked western-suburb service trucks resolve most calls on the first visit.</p></details><details class="sf-faq" ><summary>Which suburbs around Burr Ridge do you serve?</summary><p>We proudly serve clients across Burr Ridge, Riverside, Berwyn, La Grange, Brookfield, and surrounding western Chicagoland communities.</p></details><details class="sf-faq" ><summary>How do I schedule a consultation or quote?</summary><p>Use the interactive tool above, submit your mobile number for a rapid callback, or call +1-630-652-9999 directly.</p></details><details class="sf-faq" ><summary>Are your technicians licensed and established locally?</summary><p>Yes — Custom Drapery Workroom operates locally in Illinois with full credentials and direct partner-backed standards.</p></details>
+          </div>
+        </div>
+
+        <footer class="sf-footer" id="contact">
+          <div>
+            <h4>Custom Drapery Workroom</h4>
+            <p>1999 Unparalleled Design Dr</p>
+            <p style="margin-top:8px;">Mon–Sat: 7:00 AM – 6:00 PM (Local Dispatch)</p>
+          </div>
+          <div>
+            <h4>Direct Contact</h4>
+            <a href="tel:+16306529999">Phone: +1-630-652-9999</a>
+            
+            <a href="https://www.draperyavenue.com/" target="_blank" rel="noopener">Website: https://www.draperyavenue.com/</a>
+          </div>
+          <div>
+            <h4>Priority Callback</h4>
+            <form class="hc-form" onsubmit="return false;" style="display:flex;gap:8px;margin-top:6px;">
+              <input type="tel" placeholder="Your Mobile #" style="flex:1;padding:10px 12px;border-radius:6px;border:1px solid rgba(148,163,184,0.35);background:rgba(148,163,184,0.08);color:inherit;font-size:13px;">
+              <button type="submit" class="btn-pop" style="border:none;padding:10px 16px;border-radius:6px;font-weight:800;font-size:13px;cursor:pointer;">Call Me →</button>
+            </form>
+          </div>
+        </footer>
+        <div class="sf-copy">© Custom Drapery Workroom • Burr Ridge, IL • LocalBusiness &amp; FAQPage AEO Schema Ready</div>
+      </div>
+    </section>
+    
+  <script>
+    
+    function updCalc(v) {
+      const n = parseFloat(v);
+      document.getElementById('cVal').textContent = n + ' zones/lines';
+      const lo = Math.round(110 + n * 145);
+      const hi = Math.round(lo * 1.25);
+      document.getElementById('cEst').textContent = '$' + lo.toLocaleString() + ' – $' + hi.toLocaleString();
+    }
+    
+    
+    (function() {
+      const canvas = document.getElementById('glb-canvas');
+      if (!canvas || typeof THREE === 'undefined') return;
+      const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true, preserveDrawingBuffer: true });
+      const W = canvas.clientWidth || 360;
+      const H = canvas.clientHeight || 340;
+      renderer.setSize(W, H, false);
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      renderer.outputEncoding = THREE.sRGBEncoding;
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 0.96;
+
+      const scene = new THREE.Scene();
+      const camera = new THREE.PerspectiveCamera(34, W / H, 0.1, 100);
+      camera.position.set(0, 0.06, 5.4);
+
+      const accentInt = parseInt("4667ae", 16);
+      const accent2Int = parseInt("885ae0", 16);
+      const isLight = false;
+      const KIND = "precision_gyro";
+
+      scene.add(new THREE.AmbientLight(0xffffff, isLight ? 0.44 : 0.34));
+      const keyL = new THREE.DirectionalLight(0xffffff, 1.35);
+      keyL.position.set(4.2, 5.4, 5.5);
+      scene.add(keyL);
+      const rim1 = new THREE.PointLight(accentInt, isLight ? 2.2 : 3.4, 22);
+      rim1.position.set(-3.8, 2.2, 3.0);
+      scene.add(rim1);
+      const rim2 = new THREE.PointLight(accent2Int, isLight ? 1.6 : 2.4, 20);
+      rim2.position.set(3.8, -1.8, 2.8);
+      scene.add(rim2);
+
+      const rig = new THREE.Group();
+      scene.add(rig);
+
+      const matMain = new THREE.MeshStandardMaterial({ color: accentInt, metalness: 0.42, roughness: 0.28, emissive: accentInt, emissiveIntensity: isLight ? 0.10 : 0.22 });
+      const matSec  = new THREE.MeshStandardMaterial({ color: accent2Int, metalness: 0.55, roughness: 0.24, emissive: accent2Int, emissiveIntensity: isLight ? 0.08 : 0.18 });
+      const matPearl = new THREE.MeshStandardMaterial({ color: 0xf8fafc, metalness: 0.22, roughness: 0.22 });
+
+      const movers = [];
+      const pieces = [];
+
+      if (KIND === 'scales_of_justice') {
+        // Multi-Piece 3D Scales of Justice: Sculpted Gold Pillar + Gently Tipping Beam + Dual Hanging Balance Pans!
+        const pillar = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.14, 2.2, 24), matMain);
+        const base = new THREE.Mesh(new THREE.CylinderGeometry(0.56, 0.68, 0.16, 32), matMain);
+        base.position.y = -1.12;
+        const finial = new THREE.Mesh(new THREE.OctahedronGeometry(0.18, 0), matPearl);
+        finial.position.y = 1.18;
+        rig.add(pillar); rig.add(base); rig.add(finial);
+        const beamGrp = new THREE.Group(); beamGrp.position.y = 0.85; rig.add(beamGrp);
+        const beam = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.045, 2.15, 16), matSec);
+        beam.rotation.z = Math.PI / 2; beamGrp.add(beam);
+        [-1.02, 1.02].forEach((x) => {
+          const rod = new THREE.Mesh(new THREE.CylinderGeometry(0.015, 0.015, 0.72, 10), matPearl);
+          rod.position.set(x, -0.36, 0); beamGrp.add(rod);
+          const pan = new THREE.Mesh(new THREE.CylinderGeometry(0.36, 0.22, 0.10, 28), matMain);
+          pan.position.set(x, -0.74, 0); beamGrp.add(pan);
+        });
+        movers.push({ obj: beamGrp, rz: 0.0 }, { obj: finial, ry: 1.4 });
+        pieces.push({ obj: beamGrp, flutter: true, baseRx: 0, phase: 0 });
+      } else if (KIND === 'diamond_ring') {
+        // Multi-Piece 3D Brilliant-Cut Diamond + Spinning Gold Solitaire Band + 3 Orbiting Sparkle Facets!
+        const band = new THREE.Mesh(new THREE.TorusGeometry(0.95, 0.11, 24, 96), matMain);
+        band.position.y = -0.22;
+        rig.add(band);
+        const gemGrp = new THREE.Group(); gemGrp.position.y = 0.92; rig.add(gemGrp);
+        const crown = new THREE.Mesh(new THREE.CylinderGeometry(0.38, 0.56, 0.24, 8), matPearl);
+        crown.position.y = 0.14;
+        const pav = new THREE.Mesh(new THREE.ConeGeometry(0.56, 0.62, 8), matPearl);
+        pav.rotation.x = Math.PI; pav.position.y = -0.28;
+        gemGrp.add(crown); gemGrp.add(pav);
+        movers.push({ obj: band, ry: 0.65 }, { obj: gemGrp, ry: -1.15, bob: 0.08 });
+      } else if (KIND === 'equity_bars') {
+        // Multi-Piece 3D Ascending Executive Equity Bars + Orbiting Precision Calibration Ring!
+        const barGrp = new THREE.Group(); rig.add(barGrp);
+        [[-0.78, 0.75], [-0.26, 1.15], [0.26, 1.55], [0.78, 2.05]].forEach(([x, h], idx) => {
+          const bar = new THREE.Mesh(new THREE.BoxGeometry(0.34, h, 0.34), idx % 2 === 0 ? matMain : matSec);
+          bar.position.set(x, -1.05 + h / 2, 0);
+          barGrp.add(bar);
+          pieces.push({ obj: bar, baseY: -1.05 + h / 2, phase: idx * 0.75 });
+        });
+        const orbit = new THREE.Mesh(new THREE.TorusGeometry(1.42, 0.035, 16, 80), matPearl);
+        orbit.rotation.x = Math.PI / 2.6;
+        rig.add(orbit);
+        movers.push({ obj: barGrp, ry: 0.42 }, { obj: orbit, rz: 0.85, ry: -0.55 });
+      } else if (KIND === 'dental_tooth_stars') {
+        // Sculpted 3D Pearlescent Tooth Crown + 3 Orbiting 4-Point Crystal Stars + Dual Ribbons
+        const sh = new THREE.Shape();
+        sh.moveTo(-0.55, 0.85);
+        sh.bezierCurveTo(-1.05, 0.85, -1.18, 0.28, -0.95, -0.35);
+        sh.bezierCurveTo(-0.78, -0.82, -0.58, -1.12, -0.34, -1.08);
+        sh.bezierCurveTo(-0.16, -1.05, -0.10, -0.52, 0.0, -0.52);
+        sh.bezierCurveTo(0.10, -0.52, 0.16, -1.05, 0.34, -1.08);
+        sh.bezierCurveTo(0.58, -1.12, 0.78, -0.82, 0.95, -0.35);
+        sh.bezierCurveTo(1.18, 0.28, 1.05, 0.85, 0.55, 0.85);
+        sh.bezierCurveTo(0.28, 0.85, 0.14, 0.62, 0.0, 0.62);
+        sh.bezierCurveTo(-0.14, 0.62, -0.28, 0.85, -0.55, 0.85);
+        const toothGeo = new THREE.ExtrudeGeometry(sh, { depth: 0.36, bevelEnabled: true, bevelThickness: 0.16, bevelSize: 0.14, bevelSegments: 5 });
+        toothGeo.center();
+        const tooth = new THREE.Mesh(toothGeo, matMain);
+        tooth.scale.setScalar(0.86);
+        rig.add(tooth);
+        movers.push({ obj: tooth, ry: 0.55, bob: 0.09 });
+
+        // 3 Independent Orbiting 3D Crystal Gleam Stars
+        const starGeo = new THREE.OctahedronGeometry(0.18, 0);
+        for (let i = 0; i < 3; i++) {
+          const pivot = new THREE.Group();
+          const st = new THREE.Mesh(starGeo, i === 0 ? matPearl : matSec);
+          st.scale.set(0.65, 1.45, 0.65);
+          st.position.set(1.28 + i * 0.14, (i - 1) * 0.42, 0);
+          pivot.add(st);
+          pivot.rotation.z = i * 0.75;
+          rig.add(pivot);
+          movers.push({ obj: pivot, ry: (i % 2 === 0 ? 1.15 : -0.95), rz: 0.35 * (i - 1) });
+        }
+      } else if (KIND === 'pet_paw_constellation') {
+        // Sculpted Central Heart Pad + 4 Independent Floating Toe-Pad Orbs Oscillating in Wave
+        const hs = new THREE.Shape();
+        hs.moveTo(0, -0.62);
+        hs.bezierCurveTo(-0.78, -0.10, -0.82, 0.58, -0.35, 0.62);
+        hs.bezierCurveTo(-0.12, 0.64, 0, 0.42, 0, 0.42);
+        hs.bezierCurveTo(0, 0.42, 0.12, 0.64, 0.35, 0.62);
+        hs.bezierCurveTo(0.82, 0.58, 0.78, -0.10, 0, -0.62);
+        const hGeo = new THREE.ExtrudeGeometry(hs, { depth: 0.24, bevelEnabled: true, bevelThickness: 0.12, bevelSize: 0.10, bevelSegments: 4 });
+        hGeo.center();
+        const heart = new THREE.Mesh(hGeo, matMain);
+        heart.position.y = -0.38;
+        rig.add(heart);
+        movers.push({ obj: heart, ry: 0.62, pulse: true });
+
+        const toeOffsets = [[-0.92, 0.26, 0.24], [-0.36, 0.82, 0.10], [0.36, 0.82, -0.10], [0.92, 0.26, -0.24]];
+        toeOffsets.forEach(([x, y, rz], idx) => {
+          const toe = new THREE.Mesh(new THREE.SphereGeometry(0.26, 24, 24), idx % 2 === 0 ? matSec : matPearl);
+          toe.scale.set(0.85, 1.18, 0.72);
+          toe.position.set(x, y, 0);
+          toe.rotation.z = rz;
+          rig.add(toe);
+          pieces.push({ obj: toe, baseY: y, phase: idx * 0.9 });
+        });
+      } else if (KIND === 'botanical_bloom') {
+        // Multi-Piece 3D Blooming Botanical Leaf Canopy (Outer 10 leaves + Counter-Spinning Inner 8 leaves + Sun Core!)
+        function mkLeaf(l, w) {
+          const s = new THREE.Shape();
+          s.moveTo(0, 0);
+          s.bezierCurveTo(w, l * 0.3, w * 0.85, l * 0.82, 0, l);
+          s.bezierCurveTo(-w * 0.85, l * 0.82, -w, l * 0.3, 0, 0);
+          return new THREE.ExtrudeGeometry(s, { depth: 0.04, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.02, bevelSegments: 3 });
+        }
+        const gOut = mkLeaf(1.32, 0.34), gIn = mkLeaf(0.92, 0.24);
+        const cOut = new THREE.Group(), cIn = new THREE.Group();
+        cIn.position.z = 0.14;
+        rig.add(cOut); rig.add(cIn);
+        for (let i = 0; i < 10; i++) {
+          const hld = new THREE.Group(); hld.rotation.z = (i / 10) * Math.PI * 2;
+          const lf = new THREE.Mesh(gOut, matMain); lf.position.y = 0.22; lf.rotation.x = 0.18;
+          hld.add(lf); cOut.add(hld);
+          pieces.push({ obj: lf, flutter: true, phase: i * 0.62, baseRx: 0.18 });
+        }
+        for (let i = 0; i < 8; i++) {
+          const hld = new THREE.Group(); hld.rotation.z = (i / 8) * Math.PI * 2 + 0.3;
+          const lf = new THREE.Mesh(gIn, matSec); lf.position.y = 0.16; lf.rotation.x = -0.18;
+          hld.add(lf); cIn.add(hld);
+          pieces.push({ obj: lf, flutter: true, phase: i * 0.78, baseRx: -0.18 });
+        }
+        const core = new THREE.Mesh(new THREE.IcosahedronGeometry(0.34, 1), matPearl);
+        core.position.z = 0.22;
+        rig.add(core);
+        movers.push({ obj: cOut, rz: 0.34 }, { obj: cIn, rz: -0.62 }, { obj: core, ry: 1.2, rx: 0.7 });
+      } else if (KIND === 'kinetic_turbine') {
+        // Multi-Piece 3D Kinetic Turbine: 8 Sculpted Blades + Counter-Spinning Slotted Ring + Star Hub
+        const blades = new THREE.Group();
+        rig.add(blades);
+        const bGeo = new THREE.BoxGeometry(0.18, 0.92, 0.06);
+        for (let i = 0; i < 8; i++) {
+          const hld = new THREE.Group(); hld.rotation.z = (i / 8) * Math.PI * 2;
+          const b = new THREE.Mesh(bGeo, i % 2 === 0 ? matMain : matSec);
+          b.position.y = 0.64; b.rotation.y = 0.42;
+          hld.add(b); blades.add(hld);
+        }
+        const outerRing = new THREE.Mesh(new THREE.TorusGeometry(1.22, 0.075, 20, 64), matPearl);
+        const innerRing = new THREE.Mesh(new THREE.TorusGeometry(1.06, 0.032, 16, 64), matMain);
+        const hub = new THREE.Mesh(new THREE.OctahedronGeometry(0.32, 0), matSec);
+        rig.add(outerRing); rig.add(innerRing); rig.add(hub);
+        movers.push({ obj: blades, rz: 1.35 }, { obj: outerRing, ry: -0.55 }, { obj: innerRing, rx: 0.85 }, { obj: hub, ry: -1.4, rz: 0.6 });
+      } else if (KIND === 'kinetic_ribbons') {
+        // Dual Flowing 3D Helical Ribbons + 3 Pulsing Pearlescent Balance Spheres
+        const pts1 = [], pts2 = [];
+        for (let i = 0; i <= 44; i++) {
+          const u = i / 44, a = u * Math.PI * 2.8, y = (u - 0.5) * 2.5, r = 0.68;
+          pts1.push(new THREE.Vector3(Math.cos(a) * r, y, Math.sin(a) * r));
+          pts2.push(new THREE.Vector3(Math.cos(a + Math.PI) * r, y, Math.sin(a + Math.PI) * r));
+        }
+        const rib = new THREE.Group();
+        rib.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts1), 64, 0.08, 12, false), matMain));
+        rib.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts2), 64, 0.072, 12, false), matSec));
+        rig.add(rib);
+        movers.push({ obj: rib, ry: 0.92 });
+        [-0.75, 0, 0.75].forEach((y, idx) => {
+          const sp = new THREE.Mesh(new THREE.SphereGeometry(idx === 1 ? 0.24 : 0.16, 24, 24), matPearl);
+          sp.position.y = y;
+          rig.add(sp);
+          pieces.push({ obj: sp, baseY: y, phase: idx * 1.1 });
+        });
+      } else {
+        // Multi-Piece 3D Gyroscopic Artisan Sculpture (3 Counter-Tumbling Gimbal Rings + Faceted Core)
+        const r1 = new THREE.Mesh(new THREE.TorusGeometry(1.24, 0.062, 20, 80), matMain);
+        const r2 = new THREE.Mesh(new THREE.TorusGeometry(0.96, 0.048, 20, 80), matSec);
+        const r3 = new THREE.Mesh(new THREE.TorusGeometry(0.68, 0.036, 16, 64), matPearl);
+        const core = new THREE.Mesh(new THREE.OctahedronGeometry(0.38, 0), matMain);
+        r2.rotation.x = Math.PI / 3;
+        r3.rotation.y = Math.PI / 3;
+        rig.add(r1); rig.add(r2); rig.add(r3); rig.add(core);
+        movers.push({ obj: r1, ry: 0.55, rx: 0.22 }, { obj: r2, rx: -0.92, rz: 0.45 }, { obj: r3, ry: -1.25, rx: 0.65 }, { obj: core, ry: 1.4, rz: -0.7 });
+      }
+
+      // Dual Luminous Orbital Halo Rings + 52 Floating Sparkle Motes
+      const h1 = new THREE.Mesh(new THREE.TorusGeometry(1.62, 0.015, 16, 96), new THREE.MeshBasicMaterial({ color: accentInt, transparent: true, opacity: isLight ? 0.48 : 0.68 }));
+      h1.rotation.x = 1.18; scene.add(h1);
+      const h2 = new THREE.Mesh(new THREE.TorusGeometry(1.82, 0.010, 12, 96), new THREE.MeshBasicMaterial({ color: accent2Int, transparent: true, opacity: isLight ? 0.30 : 0.42 }));
+      h2.rotation.x = -1.06; h2.rotation.y = 0.42; scene.add(h2);
+
+      const pCount = 52;
+      const pPos = new Float32Array(pCount * 3);
+      for (let i = 0; i < pCount; i++) {
+        const ang = (i / pCount) * Math.PI * 2 + (i % 5) * 0.4;
+        const rad = 1.38 + (i % 7) * 0.18;
+        pPos[i * 3] = Math.cos(ang) * rad;
+        pPos[i * 3 + 1] = ((i % 9) - 4) * 0.34;
+        pPos[i * 3 + 2] = Math.sin(ang) * rad * 0.72;
+      }
+      const pGeo = new THREE.BufferGeometry();
+      pGeo.setAttribute('position', new THREE.BufferAttribute(pPos, 3));
+      const particles = new THREE.Points(pGeo, new THREE.PointsMaterial({ color: accentInt, size: isLight ? 0.064 : 0.078, transparent: true, opacity: isLight ? 0.65 : 0.85 }));
+      scene.add(particles);
+
+      let tx = 0, ty = 0, cx = 0, cy = 0;
+      window.addEventListener('mousemove', (e) => {
+        tx = (e.clientX / window.innerWidth - 0.5) * 1.15;
+        ty = (e.clientY / window.innerHeight - 0.5) * 0.8;
+      });
+
+      window.__renderAtTime = function(tSec) {
+        cx += (tx - cx) * 0.08;
+        cy += (ty - cy) * 0.08;
+        rig.rotation.y = Math.sin(tSec * 0.55) * 0.22 + cx;
+        rig.rotation.x = Math.cos(tSec * 0.48) * 0.12 + cy;
+        rig.position.y = Math.sin(tSec * 1.45) * 0.06;
+        for (const m of movers) {
+          if (m.ry) m.obj.rotation.y = tSec * m.ry;
+          if (m.rx) m.obj.rotation.x = tSec * m.rx;
+          if (m.rz) m.obj.rotation.z = tSec * m.rz;
+          if (m.bob) m.obj.position.y = Math.sin(tSec * 1.8) * m.bob;
+          if (m.pulse) { const s = 1.0 + Math.sin(tSec * 2.2) * 0.05; m.obj.scale.set(s, s, s); }
+        }
+        for (const pc of pieces) {
+          if (pc.flutter) pc.obj.rotation.x = pc.baseRx + Math.sin(tSec * 2.1 + pc.phase) * 0.16;
+          else if (typeof pc.baseY === 'number') pc.obj.position.y = pc.baseY + Math.sin(tSec * 2.4 + pc.phase) * 0.10;
+        }
+        h1.rotation.z = tSec * 0.52;
+        h2.rotation.z = -tSec * 0.36;
+        particles.rotation.y = tSec * 0.26;
+        renderer.render(scene, camera);
+      };
+
+      window.__renderAtTime(0.85);
+      let t0 = performance.now();
+      (function loop(now) {
+        if (!window.__hyperframesManual) window.__renderAtTime(0.85 + (now - t0) / 1000);
+        requestAnimationFrame(loop);
+      })(t0);
+    })();
+    
+    
+    (function() {
+      // Inject Volumetric Ambient Lighting + Cursor Spotlight + Live Toast
+      const amb = document.createElement('div');
+      amb.className = 'fx-ambient';
+      amb.innerHTML = '<div class="fx-orb o1"></div><div class="fx-orb o2"></div><div class="fx-beam"></div>';
+      document.body.prepend(amb);
+      const cg = document.createElement('div');
+      cg.className = 'fx-cursor-glow';
+      document.body.prepend(cg);
+      const toast = document.createElement('div');
+      toast.className = 'fx-toast';
+      toast.id = 'fxToast';
+      document.body.appendChild(toast);
+
+      // Live Cursor Spotlight Tracking
+      window.addEventListener('mousemove', (e) => {
+        document.documentElement.style.setProperty('--mx', e.clientX + 'px');
+        document.documentElement.style.setProperty('--my', e.clientY + 'px');
+      });
+
+      // Sync Glowing Range Slider Track Fill
+      function syncRange(inp) {
+        const mn = parseFloat(inp.min || 0), mx = parseFloat(inp.max || 100), vl = parseFloat(inp.value || 0);
+        const pct = ((vl - mn) / Math.max(1, mx - mn)) * 100;
+        inp.style.setProperty('--pct', pct.toFixed(1) + '%');
+      }
+      document.querySelectorAll('input[type=range]').forEach((inp) => {
+        syncRange(inp);
+        inp.addEventListener('input', () => {
+          syncRange(inp);
+          const est = document.getElementById('cEst');
+          if (est) {
+            est.classList.remove('pop-tick');
+            void est.offsetWidth;
+            est.classList.add('pop-tick');
+            setTimeout(() => est.classList.remove('pop-tick'), 180);
+          }
+        });
+      });
+
+      // Interactive Tactile Form Submission Toast
+      document.querySelectorAll('form').forEach((fm) => {
+        fm.addEventListener('submit', (ev) => {
+          ev.preventDefault();
+          const inp = fm.querySelector('input[type=tel], input[type=text]');
+          const val = inp && inp.value.trim() ? inp.value.trim() : 'your number';
+          toast.innerHTML = '<span class="live-dot"></span> Priority Request Confirmed — Local Dispatch Texting ' + val.replace(/</g,'');
+          toast.classList.add('show');
+          setTimeout(() => toast.classList.remove('show'), 4200);
+        });
+      });
+
+      // Inject Live Pulsing Beacon Dot on Kicker/Status tags
+      document.querySelectorAll('.tag, .eyebrow, .idx, .pill-tag, .status').forEach((el) => {
+        if (!el.querySelector('.live-dot')) {
+          el.innerHTML = '<span class="live-dot"></span>' + el.innerHTML.replace(/^●\s*/, '');
+        }
+      });
+
+      // GSAP Staggered Kinetic Entrance (skipped only in headless screenshot snapshot mode if __skipIntro)
+      if (typeof gsap !== 'undefined' && !window.__hyperframesManual) {
+        const targets = document.querySelectorAll('header, h1, .sub, .lead, .desc, .hm-desc, .acts, .dispatch-card, .calc-box, .est-cell, .concierge, .hud-calc, .print-frame, .photo-cell, .arch-photo, .trust-pill, footer > *');
+        gsap.from(targets, {
+          y: 20,
+          opacity: 0,
+          duration: 0.65,
+          stagger: 0.045,
+          ease: 'power3.out',
+          clearProps: 'transform,opacity',
+        });
+      }
+    })();
+    
+  </script>
+
+<a href="mailto:creedon1983@gmail.com" style="position:fixed;left:12px;bottom:12px;z-index:9999;font:600 11px/1 system-ui,sans-serif;
+letter-spacing:.04em;padding:8px 11px;border-radius:999px;background:rgba(15,17,21,.82);color:#fff;text-decoration:none;
+backdrop-filter:blur(6px)">Concept preview · SiteUpgrade Studio</a>
+</body>
+</html>

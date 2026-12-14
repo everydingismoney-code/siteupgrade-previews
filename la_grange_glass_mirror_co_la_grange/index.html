@@ -1,0 +1,899 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La Grange Glass &amp; Mirror Co — Window Construction in La Grange, IL</title>
+  <meta name="description" content="La Grange Glass &amp; Mirror Co delivers trusted window construction in La Grange, IL. Call 708-352-4685 for instant upfront estimates.">
+  <link rel="canonical" href="https://lagrangeglassandmirrorco.com/">
+  <meta property="og:title" content="La Grange Glass &amp; Mirror Co — La Grange, IL">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "La Grange Glass & Mirror Co", "telephone": "708-352-4685", "email": "contact@lagrangeglass.com", "url": "https://lagrangeglassandmirrorco.com/", "address": {"@type": "PostalAddress", "streetAddress": "621 S. La Grange Rd", "addressLocality": "La Grange", "addressRegion": "IL", "addressCountry": "US"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do your trucks carry parts for same-day water heater or furnace repair?", "acceptedAnswer": {"@type": "Answer", "text": "Yes \u2014 our stocked western-suburb service trucks resolve most calls on the first visit."}}]}]</script>
+  <script src="../assets/three.min.js"></script>
+  <script src="../assets/GLTFLoader.js"></script>
+  <script src="../assets/gsap.min.js"></script>
+  
+    <style id="v4-kinetic-fx">
+      :root {
+        --ac: #10738c;
+        --ac-r: 16; --ac-g: 115; --ac-b: 140;
+        --mx: 50%; --my: 35%;
+      }
+      /* Volumetric Ambient Lighting Layer */
+      .fx-ambient {
+        position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden;
+      }
+      .fx-orb {
+        position: absolute; border-radius: 50%; filter: blur(78px); opacity: 0.34;
+        animation: orbFloat 11s ease-in-out infinite alternate;
+      }
+      .fx-orb.o1 { width: 520px; height: 520px; top: -160px; right: -80px; background: radial-gradient(circle, rgba(16,115,140,0.9), transparent 70%); }
+      .fx-orb.o2 { width: 420px; height: 420px; bottom: -140px; left: -90px; background: radial-gradient(circle, rgba(16,115,140,0.65), transparent 72%); animation-delay: -4s; animation-duration: 14s; }
+      .fx-beam {
+        position: absolute; inset: -30% -20%;
+        background: conic-gradient(from 115deg at 72% 28%, transparent 0deg, rgba(16,115,140,0.16) 22deg, transparent 58deg, rgba(255,255,255,0.06) 76deg, transparent 120deg);
+        animation: beamSweep 18s linear infinite;
+      }
+      .fx-cursor-glow {
+        position: fixed; inset: 0; pointer-events: none; z-index: 1;
+        background: radial-gradient(460px circle at var(--mx) var(--my), rgba(16,115,140,0.16), transparent 65%);
+      }
+      body > *:not(.fx-ambient):not(.fx-cursor-glow):not(.fx-toast) { position: relative; z-index: 2; }
+
+      @keyframes orbFloat {
+        0% { transform: translate3d(0, 0, 0) scale(1); }
+        100% { transform: translate3d(-34px, 28px, 0) scale(1.14); }
+      }
+      @keyframes beamSweep {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      @keyframes sheenSweep {
+        0%, 62% { transform: translateX(-140%) skewX(-24deg); }
+        100% { transform: translateX(260%) skewX(-24deg); }
+      }
+      @keyframes pulseBeacon {
+        0% { box-shadow: 0 0 0 0 rgba(16,115,140,0.75); }
+        70% { box-shadow: 0 0 0 11px rgba(16,115,140,0); }
+        100% { box-shadow: 0 0 0 0 rgba(16,115,140,0); }
+      }
+      @keyframes borderGlow {
+        0%, 100% { border-color: rgba(16,115,140,0.45); }
+        50% { border-color: rgba(16,115,140,0.95); }
+      }
+
+      /* Live Pulsing Status Beacon */
+      .live-dot {
+        display: inline-block; width: 8px; height: 8px; border-radius: 50%;
+        background: var(--ac); margin-right: 7px; vertical-align: middle;
+        box-shadow: 0 0 10px var(--ac);
+        animation: pulseBeacon 2s infinite;
+      }
+
+      /* POPPING 3D TACTILE BUTTONS (Specular Bevel + Neon Rim Halo + Gloss Sweep + Magnetic Lift) */
+      .btn-pop, .call-pill, .btn-main, .tel-btn, .tel, .nav-call, .ht-call,
+      .dc-row button, .cb-form button, .est-cell button, .c-row button, .hc-form button {
+        position: relative !important;
+        overflow: hidden !important;
+        color: #ffffff !important;
+        background: linear-gradient(180deg, rgba(255,255,255,0.28) 0%, rgba(255,255,255,0) 48%, rgba(0,0,0,0.18) 100%), var(--ac) !important;
+        box-shadow:
+          0 1px 0 rgba(255,255,255,0.48) inset,
+          0 -2px 0 rgba(0,0,0,0.26) inset,
+          0 10px 26px -4px rgba(16,115,140,0.58),
+          0 0 0 1px rgba(16,115,140,0.55) !important;
+        transition: transform 0.22s cubic-bezier(0.22,1,0.36,1), box-shadow 0.22s ease, filter 0.22s ease !important;
+        will-change: transform;
+      }
+      .btn-pop::after, .call-pill::after, .btn-main::after, .tel-btn::after, .tel::after, .nav-call::after, .ht-call::after,
+      .dc-row button::after, .cb-form button::after, .est-cell button::after, .c-row button::after, .hc-form button::after {
+        content: "";
+        position: absolute; top: 0; left: 0; width: 46%; height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255,255,255,0.52), transparent);
+        transform: translateX(-140%) skewX(-24deg);
+        animation: sheenSweep 3.8s ease-in-out infinite;
+        pointer-events: none;
+      }
+      .btn-pop:hover, .call-pill:hover, .btn-main:hover, .tel-btn:hover, .tel:hover, .nav-call:hover, .ht-call:hover,
+      .dc-row button:hover, .cb-form button:hover, .est-cell button:hover, .c-row button:hover, .hc-form button:hover {
+        transform: translateY(-3px) scale(1.025) !important;
+        filter: brightness(1.09);
+        box-shadow:
+          0 1px 0 rgba(255,255,255,0.62) inset,
+          0 -2px 0 rgba(0,0,0,0.22) inset,
+          0 16px 36px -4px rgba(16,115,140,0.82),
+          0 0 22px rgba(16,115,140,0.55) !important;
+      }
+      .btn-pop:active, .call-pill:active, .btn-main:active, .dc-row button:active, .cb-form button:active, .est-cell button:active, .c-row button:active, .hc-form button:active {
+        transform: translateY(1px) scale(0.985) !important;
+      }
+      .btn-sec {
+        position: relative; overflow: hidden;
+        box-shadow: 0 1px 0 rgba(255,255,255,0.25) inset, 0 10px 26px rgba(0,0,0,0.45);
+        backdrop-filter: blur(12px);
+        transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+      }
+      .btn-sec:hover {
+        transform: translateY(-2px);
+        border-color: var(--ac) !important;
+        box-shadow: 0 0 24px rgba(16,115,140,0.38), 0 12px 28px rgba(0,0,0,0.5);
+      }
+
+      /* LUMINOUS GLASS & RIM-LIT INTERACTIVE CARDS */
+      .dispatch-card, .calc-box, .est-cell, .concierge, .hud-calc {
+        position: relative;
+        box-shadow:
+          0 1px 0 rgba(255,255,255,0.18) inset,
+          0 22px 54px -14px rgba(0,0,0,0.72),
+          0 0 36px -10px rgba(16,115,140,0.34) !important;
+        animation: borderGlow 4.5s ease-in-out infinite;
+        transition: transform 0.28s cubic-bezier(0.22,1,0.36,1), box-shadow 0.28s ease;
+      }
+      .dispatch-card:hover, .calc-box:hover, .est-cell:hover, .concierge:hover, .hud-calc:hover {
+        transform: translateY(-3px);
+        box-shadow:
+          0 1px 0 rgba(255,255,255,0.26) inset,
+          0 28px 64px -12px rgba(0,0,0,0.85),
+          0 0 46px -6px rgba(16,115,140,0.52) !important;
+      }
+
+      /* Luminous Price Readout Glow */
+      #cEst {
+        text-shadow: 0 0 24px rgba(16,115,140,0.55);
+        transition: transform 0.16s ease, color 0.16s ease;
+      }
+      #cEst.pop-tick { transform: scale(1.045); color: var(--ac); }
+
+      /* Custom Glowing Range Slider */
+      input[type=range] {
+        -webkit-appearance: none; appearance: none; height: 8px; border-radius: 999px;
+        background: linear-gradient(90deg, var(--ac) 0%, var(--ac) var(--pct, 42%), rgba(255,255,255,0.16) var(--pct, 42%));
+        outline: none; cursor: pointer;
+        box-shadow: 0 0 14px rgba(16,115,140,0.35);
+      }
+      input[type=range]::-webkit-slider-thumb {
+        -webkit-appearance: none; width: 22px; height: 22px; border-radius: 50%;
+        background: #ffffff; border: 3px solid var(--ac);
+        box-shadow: 0 0 0 4px rgba(16,115,140,0.28), 0 4px 14px rgba(0,0,0,0.45);
+        transition: transform 0.16s ease, box-shadow 0.16s ease;
+      }
+      input[type=range]::-webkit-slider-thumb:hover {
+        transform: scale(1.22);
+        box-shadow: 0 0 0 7px rgba(16,115,140,0.42), 0 6px 18px rgba(0,0,0,0.55);
+      }
+
+      /* Subtle Card Hover Elevation on Bottom Service Strips */
+      .bs-cell, .svc-item, .bf, .cb, .hb-c {
+        transition: background 0.25s ease, transform 0.25s ease;
+      }
+      .bs-cell:hover, .bf:hover, .hb-c:hover {
+        background: rgba(16,115,140,0.10);
+        transform: translateY(-2px);
+      }
+      .svc-item:hover, .cb:hover {
+        transform: translateY(-2px);
+      }
+
+      /* Glowing Photo Frames & 3D Stage Backlight */
+      .print-frame, .photo-cell, .arch-photo, .img-cell {
+        box-shadow: 0 24px 56px -14px rgba(0,0,0,0.68), 0 0 28px -8px rgba(16,115,140,0.28);
+        transition: transform 0.35s ease, box-shadow 0.35s ease;
+      }
+      .print-frame:hover, .photo-cell:hover, .arch-photo:hover {
+        transform: translateY(-4px) scale(1.012);
+        box-shadow: 0 30px 68px -12px rgba(0,0,0,0.82), 0 0 40px -4px rgba(16,115,140,0.46);
+      }
+
+      /* Headline Accent Luminescence */
+      h1 span, h1 em {
+        text-shadow: 0 0 34px rgba(16,115,140,0.52);
+      }
+
+      /* Live Dispatch Confirmation Toast */
+      .fx-toast {
+        position: fixed; bottom: 24px; right: 24px; z-index: 9999;
+        background: rgba(9, 14, 24, 0.94); color: #f8fafc;
+        border: 1px solid var(--ac); border-left: 4px solid var(--ac);
+        padding: 14px 20px; border-radius: 10px; font-size: 13.5px; font-weight: 700;
+        box-shadow: 0 18px 44px rgba(0,0,0,0.55), 0 0 26px rgba(16,115,140,0.45);
+        transform: translateY(120%); opacity: 0; pointer-events: none;
+        transition: transform 0.35s cubic-bezier(0.22,1,0.36,1), opacity 0.35s ease;
+      }
+      .fx-toast.show { transform: translateY(0); opacity: 1; }
+
+      /* RESPONSIVE FULL-WIDTH CENTERED SHELL (Fixes left-alignment on wide monitors + enables full scrollable site) */
+      html { scroll-behavior: smooth; width: 100%; }
+      body {
+        width: 100% !important;
+        min-height: 100vh !important;
+        height: auto !important;
+        overflow-x: hidden !important;
+        overflow-y: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+      .hero-fold-wrap {
+        width: 100%;
+        min-height: 860px;
+        position: relative;
+        display: flex;
+        justify-content: center;
+      }
+      .hero-fold-inner {
+        width: 100%;
+        max-width: 1280px;
+        min-height: 860px;
+        margin: 0 auto;
+        position: relative;
+      }
+      .hud-frame {
+        margin: 18px auto !important;
+      }
+
+      /* FULL-SITE BELOW-THE-FOLD SECTIONS (Centered max-width 1240px, theme-matched) */
+      .site-full-body {
+        width: 100%;
+        background: #070a10;
+        color: #f1f5f9;
+        border-top: 1px solid rgba(255,255,255,0.10);
+        padding: 72px 24px 0;
+        position: relative;
+        z-index: 3;
+      }
+      .sf-container {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+      .sf-info-strip {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 18px;
+        margin-bottom: 68px;
+      }
+      .sf-info-card {
+        background: rgba(15,21,34,0.88);
+        border: 1px solid rgba(148,163,184,0.18);
+        border-top: 3px solid var(--ac);
+        border-radius: 12px;
+        padding: 20px 22px;
+        box-shadow: 0 14px 36px -12px rgba(0,0,0,0.55);
+        transition: transform 0.22s ease, box-shadow 0.22s ease;
+      }
+      .sf-info-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 18px 42px -10px rgba(16,115,140,0.35);
+      }
+      .sf-info-lbl {
+        font-size: 11px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase;
+        color: var(--ac); margin-bottom: 6px;
+      }
+      .sf-info-val {
+        font-size: 15px; font-weight: 700; line-height: 1.45;
+        color: #f8fafc;
+        word-break: break-word;
+      }
+      .sf-info-val a { color: inherit; text-decoration: none; }
+      .sf-info-val a:hover { color: var(--ac); }
+
+      .sf-sec { margin-bottom: 72px; }
+      .sf-eyebrow {
+        font-size: 11.5px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase;
+        color: var(--ac); margin-bottom: 10px;
+      }
+      .sf-h2 {
+        font-size: 34px; font-weight: 800; letter-spacing: -0.7px; margin-bottom: 16px;
+        color: #ffffff;
+      }
+      .sf-about-grid {
+        display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 36px; align-items: start;
+      }
+      .sf-about-p {
+        font-size: 16px; line-height: 1.72;
+        color: #cbd5e1;
+        margin-bottom: 18px;
+      }
+      .sf-towns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+      .sf-town {
+        font-size: 12px; font-weight: 700; padding: 6px 12px; border-radius: 999px;
+        background: rgba(16,115,140,0.14);
+        color: #e2e8f0;
+        border: 1px solid rgba(16,115,140,0.32);
+      }
+      .sf-cred-box {
+        background: rgba(15,21,34,0.88);
+        border: 1px solid rgba(148,163,184,0.20);
+        border-radius: 14px; padding: 24px;
+        box-shadow: 0 18px 44px -14px rgba(0,0,0,0.60);
+      }
+      .sf-cred-item {
+        display: flex; align-items: flex-start; gap: 12px;
+        padding: 11px 0; border-bottom: 1px solid rgba(255,255,255,0.08);
+      }
+      .sf-cred-item:last-child { border-bottom: none; }
+      .sf-check {
+        width: 22px; height: 22px; border-radius: 50%; flex-shrink: 0;
+        background: var(--ac); color: #ffffff; font-weight: 900; font-size: 12px;
+        display: flex; align-items: center; justify-content: center; margin-top: 2px;
+      }
+
+      .sf-svc-grid {
+        display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 20px;
+      }
+      .sf-svc-card {
+        background: rgba(15,21,34,0.86);
+        border: 1px solid rgba(148,163,184,0.18);
+        border-radius: 14px; padding: 24px;
+        transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+      }
+      .sf-svc-card:hover {
+        transform: translateY(-4px);
+        border-color: var(--ac);
+        box-shadow: 0 20px 44px -12px rgba(16,115,140,0.34);
+      }
+      .sf-svc-card h3 { font-size: 18px; font-weight: 800; margin-bottom: 8px; color: #ffffff; }
+      .sf-svc-card p { font-size: 14px; line-height: 1.55; color: #94a3b8; margin-bottom: 14px; }
+      .sf-svc-link { font-size: 13px; font-weight: 800; color: var(--ac); text-decoration: none; }
+
+      .sf-faq-list { display: grid; gap: 12px; }
+      details.sf-faq {
+        background: rgba(15,21,34,0.88);
+        border: 1px solid rgba(148,163,184,0.18);
+        border-radius: 12px; padding: 18px 22px;
+      }
+      details.sf-faq[open] { border-color: var(--ac); box-shadow: 0 12px 30px -10px rgba(16,115,140,0.24); }
+      details.sf-faq summary {
+        cursor: pointer; font-weight: 800; font-size: 15.5px; list-style: none;
+        display: flex; justify-content: space-between; align-items: center;
+        color: #f8fafc;
+      }
+      details.sf-faq summary::after { content: "+"; font-size: 20px; color: var(--ac); font-weight: 700; }
+      details.sf-faq[open] summary::after { content: "−"; }
+      details.sf-faq p { margin-top: 12px; font-size: 14.5px; line-height: 1.62; color: #cbd5e1; }
+
+      .sf-footer {
+        margin-top: 24px;
+        border-top: 1px solid rgba(255,255,255,0.12);
+        padding: 44px 0 54px;
+        display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 32px; align-items: start;
+      }
+      .sf-footer h4 { font-size: 14px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; color: var(--ac); margin-bottom: 12px; }
+      .sf-footer p, .sf-footer a { font-size: 14px; line-height: 1.65; color: #94a3b8; text-decoration: none; display: block; }
+      .sf-footer a:hover { color: var(--ac); }
+      .sf-copy {
+        text-align: center; padding: 20px 0 34px; font-size: 12.5px;
+        color: #64748b;
+        border-top: 1px solid rgba(255,255,255,0.08);
+      }
+      @media (max-width: 960px) {
+        .sf-about-grid, .sf-footer { grid-template-columns: 1fr; }
+      }
+    </style>
+    
+</head>
+<body>
+  <div class="hero-fold-wrap">
+    <div class="hero-fold-inner">
+      
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap">
+        <style>
+          *{box-sizing:border-box;margin:0;padding:0;}
+          body{width:1280px;height:860px;overflow:hidden;background:#0b0d12;color:#f1f5f9;font-family:'Plus Jakarta Sans',sans-serif;padding:18px;}
+          .hud-frame{width:100%;height:824px;border:1px solid #262c38;display:grid;grid-template-rows:54px 646px 122px;overflow:hidden;}
+          .hud-top{display:grid;grid-template-columns:1.2fr 1fr auto;border-bottom:1px solid #262c38;align-items:center;}
+          .ht-cell{padding:0 22px;height:100%;display:flex;align-items:center;gap:11px;border-right:1px solid #262c38;font-weight:800;font-size:16px;}
+          .ht-mono{font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#94a3b8;}
+          .ht-call{background:#10738c;color:#ffffff;height:100%;padding:0 26px;display:flex;align-items:center;text-decoration:none;font-family:'JetBrains Mono',monospace;font-weight:700;font-size:13px;}
+          .hud-mid{display:grid;grid-template-columns:1.22fr 0.78fr;height:646px;border-bottom:1px solid #262c38;overflow:hidden;}
+          .hm-left{padding:28px 34px;border-right:1px solid #262c38;display:flex;flex-direction:column;justify-content:space-between;}
+          .status{font-family:'JetBrains Mono',monospace;font-size:11px;color:#10738c;letter-spacing:1.1px;margin-bottom:12px;}
+          h1{font-family:'Space Grotesk',sans-serif;font-size:50px;line-height:1.0;letter-spacing:-1.5px;margin-bottom:14px;}
+          h1 span{color:#10738c;}
+          .hm-desc{font-size:14.5px;color:#94a3b8;max-width:540px;line-height:1.5;margin-bottom:16px;}
+          .hud-calc{border:1px solid #2c3444;background:#11151e;padding:16px 20px;}
+          .hc-top{display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:11px;color:#10738c;}
+          .hc-val{font-family:'Space Grotesk',sans-serif;font-size:28px;font-weight:700;margin:4px 0 8px;}
+          input[type=range]{width:100%;accent-color:#10738c;margin-bottom:10px;}
+          .hc-form{display:flex;gap:10px;}
+          .hc-form input{flex:1;background:#0b0d12;border:1px solid #2c3444;color:#fff;padding:9px 12px;font-size:13px;}
+          .hc-form button{background:#10738c;color:#ffffff;border:none;padding:9px 18px;font-family:'JetBrains Mono',monospace;font-weight:700;font-size:12px;cursor:pointer;}
+          .hm-right{display:grid;grid-template-rows:346px 300px;height:646px;overflow:hidden;}
+          .cad-cell{border-bottom:1px solid #262c38;position:relative;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 50%, rgba(16,115,140,0.16), transparent 68%);}
+          .cad-cell span{position:absolute;top:12px;left:16px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#64748b;}
+          #glb-canvas{width:340px;height:280px;}
+          .img-cell{position:relative;overflow:hidden;}
+          .img-cell img{width:100%;height:100%;object-fit:cover;display:block;}
+          .img-tag{position:absolute;bottom:10px;left:12px;background:rgba(11,13,18,0.86);padding:5px 10px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#10738c;border:1px solid #2c3444;}
+          .hud-bot{display:grid;grid-template-columns:repeat(3,1fr);}
+          .hb-c{padding:18px 26px;border-right:1px solid #262c38;}
+          .hb-c:last-child{border-right:none;}
+          .hb-c .k{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#10738c;margin-bottom:4px;}
+          .hb-c strong{display:block;font-size:15px;margin-bottom:3px;}
+          .hb-c span{font-size:12px;color:#94a3b8;}
+        </style>
+        <div class="hud-frame">
+          <header class="hud-top">
+            <div class="ht-cell"><img src="data:image/png;base64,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" style="max-height:36px;max-width:130px;border-radius:6px;object-fit:contain;" alt="La Grange Glass &amp; Mirror Co logo"/><span>La Grange Glass &amp; Mirror Co</span></div>
+            <div class="ht-cell ht-mono">● LA GRANGE, IL &nbsp;//&nbsp; 50 YEARS</div>
+            <a class="ht-call" href="tel:+17083524685">CALL 708-352-4685 ↗</a>
+          </header>
+          <main class="hud-mid">
+            <section class="hm-left">
+              <div>
+                <div class="status">SYS // 24H PLUMBING &amp; CLIMATE</div>
+                <h1>24/7 Flow &amp; Climate Rescue<br><span>La Grange.</span></h1>
+                <p class="hm-desc">La Grange Glass &amp; Mirror Co — 621 S. La Grange Rd. Stocked local trucks, upfront flat-rate scope, and 2027 AI-indexed local authority.</p>
+              </div>
+              <div class="hud-calc">
+                <div class="hc-top"><span>SERVICE / DIAGNOSTIC BALLPARK</span><span id="cVal">1 zones/lines</span></div>
+                <div class="hc-val" id="cEst">$255 – $318</div>
+                <input type="range" min="1" max="4" value="1" oninput="updCalc(this.value)">
+                <form class="hc-form" onsubmit="return false;">
+                  <input type="tel" placeholder="Mobile # for Immediate Technician Callback">
+                  <button type="submit">DISPATCH SERVICE TECH →</button>
+                </form>
+              </div>
+            </section>
+            <aside class="hm-right">
+              <div class="cad-cell"><span>3D // PROP_POWER_COIL.GLB</span><canvas id="glb-canvas"></canvas></div>
+              <div class="img-cell">
+                <img src="media/photo_1.jpg" alt="La Grange Glass &amp; Mirror Co"/>
+                <div class="img-tag">LOCAL VERIFIED // LA GRANGE</div>
+              </div>
+            </aside>
+          </main>
+          <footer class="hud-bot">
+            <div class="hb-c"><div class="k">MOD // 01</div><strong>Sewer &amp; Leak Rescue</strong><span>HD camera rodding, hydro-jet &amp; pipe repair.</span></div><div class="hb-c"><div class="k">MOD // 02</div><strong>Boilers &amp; Water Heaters</strong><span>Same-day tankless, hydronic &amp; backup sumps.</span></div><div class="hb-c"><div class="k">MOD // 03</div><strong>Furnace &amp; A/C Care</strong><span>All-make heating &amp; cooling diagnostics.</span></div>
+          </footer>
+        </div>
+        
+    </div>
+  </div>
+  
+    <section class="site-full-body" id="about">
+      <div class="sf-container">
+        <div class="sf-info-strip">
+          <div class="sf-info-card">
+            <div class="sf-info-lbl">Direct Phone</div>
+            <div class="sf-info-val"><a href="tel:+17083524685">708-352-4685</a></div>
+          </div>
+          <div class="sf-info-card">
+            <div class="sf-info-lbl">Location &amp; Office</div>
+            <div class="sf-info-val">621 S. La Grange Rd</div>
+          </div>
+          <div class="sf-info-card">
+            <div class="sf-info-lbl">Hours &amp; Availability</div>
+            <div class="sf-info-val">Mon–Sat: 7:00 AM – 6:00 PM (Local Dispatch)</div>
+          </div>
+          <div class="sf-info-card">
+            <div class="sf-info-lbl">Direct Email</div>
+            <div class="sf-info-val"><a href="mailto:contact@lagrangeglass.com">contact@lagrangeglass.com</a></div>
+          </div>
+        </div>
+
+        <div class="sf-sec">
+          <div class="sf-eyebrow">About La Grange Glass &amp; Mirror Co</div>
+          <h2 class="sf-h2">Trusted Window Construction in La Grange, IL</h2>
+          <div class="sf-about-grid">
+            <div>
+              <p class="sf-about-p">La Grange Glass &amp; Mirror Co. is a family-owned and operated business providing many years of professional service.</p>
+              <p class="sf-about-p">Whether you need immediate dispatch or a scheduled walkthrough, our La Grange crew arrives prepared, communicates clearly, and stands behind every job.</p>
+              <div class="sf-towns">
+                <span class="sf-town">La Grange, IL</span><span class="sf-town">Riverside, IL</span><span class="sf-town">Berwyn, IL</span><span class="sf-town">Brookfield, IL</span><span class="sf-town">Oak Park, IL</span><span class="sf-town">Elmhurst, IL</span><span class="sf-town">Hinsdale, IL</span>
+              </div>
+            </div>
+            <div class="sf-cred-box">
+              <div class="sf-cred-item"><span class="sf-check">✓</span><div><strong>50 Years</strong><br><span style="font-size:13px;opacity:0.78;">Experienced local technicians serving La Grange</span></div></div>
+              <div class="sf-cred-item"><span class="sf-check">✓</span><div><strong>Transparent Upfront Scope</strong><br><span style="font-size:13px;opacity:0.78;">Clear expectations before anything begins</span></div></div>
+              <div class="sf-cred-item"><span class="sf-check">✓</span><div><strong>1-Tap Mobile &amp; Fast Callback</strong><br><span style="font-size:13px;opacity:0.78;">Direct desk at 708-352-4685</span></div></div>
+              <div class="sf-cred-item"><span class="sf-check">✓</span><div><strong>2027 AI &amp; Maps Verified</strong><br><span style="font-size:13px;opacity:0.78;">Structured LocalBusiness &amp; FAQPage AEO Schema</span></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sf-sec" id="services">
+          <div class="sf-eyebrow">Complete Capabilities</div>
+          <h2 class="sf-h2">Services &amp; Specialties</h2>
+          <div class="sf-svc-grid">
+            <div class="sf-svc-card"><h3>Sewer &amp; Leak Rescue</h3><p>HD camera rodding, hydro-jet &amp; pipe repair.</p><a class="sf-svc-link" href="tel:+17083524685">Dispatch Service Tech →</a></div><div class="sf-svc-card"><h3>Boilers &amp; Water Heaters</h3><p>Same-day tankless, hydronic &amp; backup sumps.</p><a class="sf-svc-link" href="tel:+17083524685">Dispatch Service Tech →</a></div><div class="sf-svc-card"><h3>Furnace &amp; A/C Care</h3><p>All-make heating &amp; cooling diagnostics.</p><a class="sf-svc-link" href="tel:+17083524685">Dispatch Service Tech →</a></div><div class="sf-svc-card"><h3>Serving your glass needs for more than</h3><p>Dedicated local serving your glass needs for more than tailored for clients across La Grange &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+17083524685">Dispatch Service Tech →</a></div><div class="sf-svc-card"><h3>50 Years</h3><p>Dedicated local 50 years tailored for clients across La Grange &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+17083524685">Dispatch Service Tech →</a></div><div class="sf-svc-card"><h3>Serving your glass needs for more than 50 Years</h3><p>Dedicated local serving your glass needs for more than 50 years tailored for clients across La Grange &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+17083524685">Dispatch Service Tech →</a></div>
+          </div>
+        </div>
+
+        <div class="sf-sec" id="faq">
+          <div class="sf-eyebrow">Frequently Asked Questions</div>
+          <h2 class="sf-h2">Quick Answers Before You Book</h2>
+          <div class="sf-faq-list">
+            <details class="sf-faq" open><summary>Do your trucks carry parts for same-day water heater or furnace repair?</summary><p>Yes — our stocked western-suburb service trucks resolve most calls on the first visit.</p></details><details class="sf-faq" ><summary>Which suburbs around La Grange do you serve?</summary><p>We proudly serve clients across La Grange, Riverside, Berwyn, Brookfield, Oak Park, and surrounding western Chicagoland communities.</p></details><details class="sf-faq" ><summary>How do I schedule a consultation or quote?</summary><p>Use the interactive tool above, submit your mobile number for a rapid callback, or call 708-352-4685 directly.</p></details><details class="sf-faq" ><summary>Are your technicians licensed and established locally?</summary><p>Yes — La Grange Glass &amp; Mirror Co operates locally in Illinois with full credentials and direct partner-backed standards.</p></details>
+          </div>
+        </div>
+
+        <footer class="sf-footer" id="contact">
+          <div>
+            <h4>La Grange Glass &amp; Mirror Co</h4>
+            <p>621 S. La Grange Rd</p>
+            <p style="margin-top:8px;">Mon–Sat: 7:00 AM – 6:00 PM (Local Dispatch)</p>
+          </div>
+          <div>
+            <h4>Direct Contact</h4>
+            <a href="tel:+17083524685">Phone: 708-352-4685</a>
+            <a href="mailto:contact@lagrangeglass.com">Email: contact@lagrangeglass.com</a>
+            <a href="https://lagrangeglassandmirrorco.com/" target="_blank" rel="noopener">Website: https://lagrangeglassandmirrorco.com/</a>
+          </div>
+          <div>
+            <h4>Priority Callback</h4>
+            <form class="hc-form" onsubmit="return false;" style="display:flex;gap:8px;margin-top:6px;">
+              <input type="tel" placeholder="Your Mobile #" style="flex:1;padding:10px 12px;border-radius:6px;border:1px solid rgba(148,163,184,0.35);background:rgba(148,163,184,0.08);color:inherit;font-size:13px;">
+              <button type="submit" class="btn-pop" style="border:none;padding:10px 16px;border-radius:6px;font-weight:800;font-size:13px;cursor:pointer;">Call Me →</button>
+            </form>
+          </div>
+        </footer>
+        <div class="sf-copy">© La Grange Glass &amp; Mirror Co • La Grange, IL • LocalBusiness &amp; FAQPage AEO Schema Ready</div>
+      </div>
+    </section>
+    
+  <script>
+    
+    function updCalc(v) {
+      const n = parseFloat(v);
+      document.getElementById('cVal').textContent = n + ' zones/lines';
+      const lo = Math.round(110 + n * 145);
+      const hi = Math.round(lo * 1.25);
+      document.getElementById('cEst').textContent = '$' + lo.toLocaleString() + ' – $' + hi.toLocaleString();
+    }
+    
+    
+    (function() {
+      const canvas = document.getElementById('glb-canvas');
+      if (!canvas || typeof THREE === 'undefined') return;
+      const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true, preserveDrawingBuffer: true });
+      const W = canvas.clientWidth || 360;
+      const H = canvas.clientHeight || 340;
+      renderer.setSize(W, H, false);
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      renderer.outputEncoding = THREE.sRGBEncoding;
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 0.96;
+
+      const scene = new THREE.Scene();
+      const camera = new THREE.PerspectiveCamera(34, W / H, 0.1, 100);
+      camera.position.set(0, 0.06, 5.4);
+
+      const accentInt = parseInt("10738c", 16);
+      const accent2Int = parseInt("213ce0", 16);
+      const isLight = false;
+      const KIND = "precision_gyro";
+
+      scene.add(new THREE.AmbientLight(0xffffff, isLight ? 0.44 : 0.34));
+      const keyL = new THREE.DirectionalLight(0xffffff, 1.35);
+      keyL.position.set(4.2, 5.4, 5.5);
+      scene.add(keyL);
+      const rim1 = new THREE.PointLight(accentInt, isLight ? 2.2 : 3.4, 22);
+      rim1.position.set(-3.8, 2.2, 3.0);
+      scene.add(rim1);
+      const rim2 = new THREE.PointLight(accent2Int, isLight ? 1.6 : 2.4, 20);
+      rim2.position.set(3.8, -1.8, 2.8);
+      scene.add(rim2);
+
+      const rig = new THREE.Group();
+      scene.add(rig);
+
+      const matMain = new THREE.MeshStandardMaterial({ color: accentInt, metalness: 0.42, roughness: 0.28, emissive: accentInt, emissiveIntensity: isLight ? 0.10 : 0.22 });
+      const matSec  = new THREE.MeshStandardMaterial({ color: accent2Int, metalness: 0.55, roughness: 0.24, emissive: accent2Int, emissiveIntensity: isLight ? 0.08 : 0.18 });
+      const matPearl = new THREE.MeshStandardMaterial({ color: 0xf8fafc, metalness: 0.22, roughness: 0.22 });
+
+      const movers = [];
+      const pieces = [];
+
+      if (KIND === 'scales_of_justice') {
+        // Multi-Piece 3D Scales of Justice: Sculpted Gold Pillar + Gently Tipping Beam + Dual Hanging Balance Pans!
+        const pillar = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.14, 2.2, 24), matMain);
+        const base = new THREE.Mesh(new THREE.CylinderGeometry(0.56, 0.68, 0.16, 32), matMain);
+        base.position.y = -1.12;
+        const finial = new THREE.Mesh(new THREE.OctahedronGeometry(0.18, 0), matPearl);
+        finial.position.y = 1.18;
+        rig.add(pillar); rig.add(base); rig.add(finial);
+        const beamGrp = new THREE.Group(); beamGrp.position.y = 0.85; rig.add(beamGrp);
+        const beam = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.045, 2.15, 16), matSec);
+        beam.rotation.z = Math.PI / 2; beamGrp.add(beam);
+        [-1.02, 1.02].forEach((x) => {
+          const rod = new THREE.Mesh(new THREE.CylinderGeometry(0.015, 0.015, 0.72, 10), matPearl);
+          rod.position.set(x, -0.36, 0); beamGrp.add(rod);
+          const pan = new THREE.Mesh(new THREE.CylinderGeometry(0.36, 0.22, 0.10, 28), matMain);
+          pan.position.set(x, -0.74, 0); beamGrp.add(pan);
+        });
+        movers.push({ obj: beamGrp, rz: 0.0 }, { obj: finial, ry: 1.4 });
+        pieces.push({ obj: beamGrp, flutter: true, baseRx: 0, phase: 0 });
+      } else if (KIND === 'diamond_ring') {
+        // Multi-Piece 3D Brilliant-Cut Diamond + Spinning Gold Solitaire Band + 3 Orbiting Sparkle Facets!
+        const band = new THREE.Mesh(new THREE.TorusGeometry(0.95, 0.11, 24, 96), matMain);
+        band.position.y = -0.22;
+        rig.add(band);
+        const gemGrp = new THREE.Group(); gemGrp.position.y = 0.92; rig.add(gemGrp);
+        const crown = new THREE.Mesh(new THREE.CylinderGeometry(0.38, 0.56, 0.24, 8), matPearl);
+        crown.position.y = 0.14;
+        const pav = new THREE.Mesh(new THREE.ConeGeometry(0.56, 0.62, 8), matPearl);
+        pav.rotation.x = Math.PI; pav.position.y = -0.28;
+        gemGrp.add(crown); gemGrp.add(pav);
+        movers.push({ obj: band, ry: 0.65 }, { obj: gemGrp, ry: -1.15, bob: 0.08 });
+      } else if (KIND === 'equity_bars') {
+        // Multi-Piece 3D Ascending Executive Equity Bars + Orbiting Precision Calibration Ring!
+        const barGrp = new THREE.Group(); rig.add(barGrp);
+        [[-0.78, 0.75], [-0.26, 1.15], [0.26, 1.55], [0.78, 2.05]].forEach(([x, h], idx) => {
+          const bar = new THREE.Mesh(new THREE.BoxGeometry(0.34, h, 0.34), idx % 2 === 0 ? matMain : matSec);
+          bar.position.set(x, -1.05 + h / 2, 0);
+          barGrp.add(bar);
+          pieces.push({ obj: bar, baseY: -1.05 + h / 2, phase: idx * 0.75 });
+        });
+        const orbit = new THREE.Mesh(new THREE.TorusGeometry(1.42, 0.035, 16, 80), matPearl);
+        orbit.rotation.x = Math.PI / 2.6;
+        rig.add(orbit);
+        movers.push({ obj: barGrp, ry: 0.42 }, { obj: orbit, rz: 0.85, ry: -0.55 });
+      } else if (KIND === 'dental_tooth_stars') {
+        // Sculpted 3D Pearlescent Tooth Crown + 3 Orbiting 4-Point Crystal Stars + Dual Ribbons
+        const sh = new THREE.Shape();
+        sh.moveTo(-0.55, 0.85);
+        sh.bezierCurveTo(-1.05, 0.85, -1.18, 0.28, -0.95, -0.35);
+        sh.bezierCurveTo(-0.78, -0.82, -0.58, -1.12, -0.34, -1.08);
+        sh.bezierCurveTo(-0.16, -1.05, -0.10, -0.52, 0.0, -0.52);
+        sh.bezierCurveTo(0.10, -0.52, 0.16, -1.05, 0.34, -1.08);
+        sh.bezierCurveTo(0.58, -1.12, 0.78, -0.82, 0.95, -0.35);
+        sh.bezierCurveTo(1.18, 0.28, 1.05, 0.85, 0.55, 0.85);
+        sh.bezierCurveTo(0.28, 0.85, 0.14, 0.62, 0.0, 0.62);
+        sh.bezierCurveTo(-0.14, 0.62, -0.28, 0.85, -0.55, 0.85);
+        const toothGeo = new THREE.ExtrudeGeometry(sh, { depth: 0.36, bevelEnabled: true, bevelThickness: 0.16, bevelSize: 0.14, bevelSegments: 5 });
+        toothGeo.center();
+        const tooth = new THREE.Mesh(toothGeo, matMain);
+        tooth.scale.setScalar(0.86);
+        rig.add(tooth);
+        movers.push({ obj: tooth, ry: 0.55, bob: 0.09 });
+
+        // 3 Independent Orbiting 3D Crystal Gleam Stars
+        const starGeo = new THREE.OctahedronGeometry(0.18, 0);
+        for (let i = 0; i < 3; i++) {
+          const pivot = new THREE.Group();
+          const st = new THREE.Mesh(starGeo, i === 0 ? matPearl : matSec);
+          st.scale.set(0.65, 1.45, 0.65);
+          st.position.set(1.28 + i * 0.14, (i - 1) * 0.42, 0);
+          pivot.add(st);
+          pivot.rotation.z = i * 0.75;
+          rig.add(pivot);
+          movers.push({ obj: pivot, ry: (i % 2 === 0 ? 1.15 : -0.95), rz: 0.35 * (i - 1) });
+        }
+      } else if (KIND === 'pet_paw_constellation') {
+        // Sculpted Central Heart Pad + 4 Independent Floating Toe-Pad Orbs Oscillating in Wave
+        const hs = new THREE.Shape();
+        hs.moveTo(0, -0.62);
+        hs.bezierCurveTo(-0.78, -0.10, -0.82, 0.58, -0.35, 0.62);
+        hs.bezierCurveTo(-0.12, 0.64, 0, 0.42, 0, 0.42);
+        hs.bezierCurveTo(0, 0.42, 0.12, 0.64, 0.35, 0.62);
+        hs.bezierCurveTo(0.82, 0.58, 0.78, -0.10, 0, -0.62);
+        const hGeo = new THREE.ExtrudeGeometry(hs, { depth: 0.24, bevelEnabled: true, bevelThickness: 0.12, bevelSize: 0.10, bevelSegments: 4 });
+        hGeo.center();
+        const heart = new THREE.Mesh(hGeo, matMain);
+        heart.position.y = -0.38;
+        rig.add(heart);
+        movers.push({ obj: heart, ry: 0.62, pulse: true });
+
+        const toeOffsets = [[-0.92, 0.26, 0.24], [-0.36, 0.82, 0.10], [0.36, 0.82, -0.10], [0.92, 0.26, -0.24]];
+        toeOffsets.forEach(([x, y, rz], idx) => {
+          const toe = new THREE.Mesh(new THREE.SphereGeometry(0.26, 24, 24), idx % 2 === 0 ? matSec : matPearl);
+          toe.scale.set(0.85, 1.18, 0.72);
+          toe.position.set(x, y, 0);
+          toe.rotation.z = rz;
+          rig.add(toe);
+          pieces.push({ obj: toe, baseY: y, phase: idx * 0.9 });
+        });
+      } else if (KIND === 'botanical_bloom') {
+        // Multi-Piece 3D Blooming Botanical Leaf Canopy (Outer 10 leaves + Counter-Spinning Inner 8 leaves + Sun Core!)
+        function mkLeaf(l, w) {
+          const s = new THREE.Shape();
+          s.moveTo(0, 0);
+          s.bezierCurveTo(w, l * 0.3, w * 0.85, l * 0.82, 0, l);
+          s.bezierCurveTo(-w * 0.85, l * 0.82, -w, l * 0.3, 0, 0);
+          return new THREE.ExtrudeGeometry(s, { depth: 0.04, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.02, bevelSegments: 3 });
+        }
+        const gOut = mkLeaf(1.32, 0.34), gIn = mkLeaf(0.92, 0.24);
+        const cOut = new THREE.Group(), cIn = new THREE.Group();
+        cIn.position.z = 0.14;
+        rig.add(cOut); rig.add(cIn);
+        for (let i = 0; i < 10; i++) {
+          const hld = new THREE.Group(); hld.rotation.z = (i / 10) * Math.PI * 2;
+          const lf = new THREE.Mesh(gOut, matMain); lf.position.y = 0.22; lf.rotation.x = 0.18;
+          hld.add(lf); cOut.add(hld);
+          pieces.push({ obj: lf, flutter: true, phase: i * 0.62, baseRx: 0.18 });
+        }
+        for (let i = 0; i < 8; i++) {
+          const hld = new THREE.Group(); hld.rotation.z = (i / 8) * Math.PI * 2 + 0.3;
+          const lf = new THREE.Mesh(gIn, matSec); lf.position.y = 0.16; lf.rotation.x = -0.18;
+          hld.add(lf); cIn.add(hld);
+          pieces.push({ obj: lf, flutter: true, phase: i * 0.78, baseRx: -0.18 });
+        }
+        const core = new THREE.Mesh(new THREE.IcosahedronGeometry(0.34, 1), matPearl);
+        core.position.z = 0.22;
+        rig.add(core);
+        movers.push({ obj: cOut, rz: 0.34 }, { obj: cIn, rz: -0.62 }, { obj: core, ry: 1.2, rx: 0.7 });
+      } else if (KIND === 'kinetic_turbine') {
+        // Multi-Piece 3D Kinetic Turbine: 8 Sculpted Blades + Counter-Spinning Slotted Ring + Star Hub
+        const blades = new THREE.Group();
+        rig.add(blades);
+        const bGeo = new THREE.BoxGeometry(0.18, 0.92, 0.06);
+        for (let i = 0; i < 8; i++) {
+          const hld = new THREE.Group(); hld.rotation.z = (i / 8) * Math.PI * 2;
+          const b = new THREE.Mesh(bGeo, i % 2 === 0 ? matMain : matSec);
+          b.position.y = 0.64; b.rotation.y = 0.42;
+          hld.add(b); blades.add(hld);
+        }
+        const outerRing = new THREE.Mesh(new THREE.TorusGeometry(1.22, 0.075, 20, 64), matPearl);
+        const innerRing = new THREE.Mesh(new THREE.TorusGeometry(1.06, 0.032, 16, 64), matMain);
+        const hub = new THREE.Mesh(new THREE.OctahedronGeometry(0.32, 0), matSec);
+        rig.add(outerRing); rig.add(innerRing); rig.add(hub);
+        movers.push({ obj: blades, rz: 1.35 }, { obj: outerRing, ry: -0.55 }, { obj: innerRing, rx: 0.85 }, { obj: hub, ry: -1.4, rz: 0.6 });
+      } else if (KIND === 'kinetic_ribbons') {
+        // Dual Flowing 3D Helical Ribbons + 3 Pulsing Pearlescent Balance Spheres
+        const pts1 = [], pts2 = [];
+        for (let i = 0; i <= 44; i++) {
+          const u = i / 44, a = u * Math.PI * 2.8, y = (u - 0.5) * 2.5, r = 0.68;
+          pts1.push(new THREE.Vector3(Math.cos(a) * r, y, Math.sin(a) * r));
+          pts2.push(new THREE.Vector3(Math.cos(a + Math.PI) * r, y, Math.sin(a + Math.PI) * r));
+        }
+        const rib = new THREE.Group();
+        rib.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts1), 64, 0.08, 12, false), matMain));
+        rib.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts2), 64, 0.072, 12, false), matSec));
+        rig.add(rib);
+        movers.push({ obj: rib, ry: 0.92 });
+        [-0.75, 0, 0.75].forEach((y, idx) => {
+          const sp = new THREE.Mesh(new THREE.SphereGeometry(idx === 1 ? 0.24 : 0.16, 24, 24), matPearl);
+          sp.position.y = y;
+          rig.add(sp);
+          pieces.push({ obj: sp, baseY: y, phase: idx * 1.1 });
+        });
+      } else {
+        // Multi-Piece 3D Gyroscopic Artisan Sculpture (3 Counter-Tumbling Gimbal Rings + Faceted Core)
+        const r1 = new THREE.Mesh(new THREE.TorusGeometry(1.24, 0.062, 20, 80), matMain);
+        const r2 = new THREE.Mesh(new THREE.TorusGeometry(0.96, 0.048, 20, 80), matSec);
+        const r3 = new THREE.Mesh(new THREE.TorusGeometry(0.68, 0.036, 16, 64), matPearl);
+        const core = new THREE.Mesh(new THREE.OctahedronGeometry(0.38, 0), matMain);
+        r2.rotation.x = Math.PI / 3;
+        r3.rotation.y = Math.PI / 3;
+        rig.add(r1); rig.add(r2); rig.add(r3); rig.add(core);
+        movers.push({ obj: r1, ry: 0.55, rx: 0.22 }, { obj: r2, rx: -0.92, rz: 0.45 }, { obj: r3, ry: -1.25, rx: 0.65 }, { obj: core, ry: 1.4, rz: -0.7 });
+      }
+
+      // Dual Luminous Orbital Halo Rings + 52 Floating Sparkle Motes
+      const h1 = new THREE.Mesh(new THREE.TorusGeometry(1.62, 0.015, 16, 96), new THREE.MeshBasicMaterial({ color: accentInt, transparent: true, opacity: isLight ? 0.48 : 0.68 }));
+      h1.rotation.x = 1.18; scene.add(h1);
+      const h2 = new THREE.Mesh(new THREE.TorusGeometry(1.82, 0.010, 12, 96), new THREE.MeshBasicMaterial({ color: accent2Int, transparent: true, opacity: isLight ? 0.30 : 0.42 }));
+      h2.rotation.x = -1.06; h2.rotation.y = 0.42; scene.add(h2);
+
+      const pCount = 52;
+      const pPos = new Float32Array(pCount * 3);
+      for (let i = 0; i < pCount; i++) {
+        const ang = (i / pCount) * Math.PI * 2 + (i % 5) * 0.4;
+        const rad = 1.38 + (i % 7) * 0.18;
+        pPos[i * 3] = Math.cos(ang) * rad;
+        pPos[i * 3 + 1] = ((i % 9) - 4) * 0.34;
+        pPos[i * 3 + 2] = Math.sin(ang) * rad * 0.72;
+      }
+      const pGeo = new THREE.BufferGeometry();
+      pGeo.setAttribute('position', new THREE.BufferAttribute(pPos, 3));
+      const particles = new THREE.Points(pGeo, new THREE.PointsMaterial({ color: accentInt, size: isLight ? 0.064 : 0.078, transparent: true, opacity: isLight ? 0.65 : 0.85 }));
+      scene.add(particles);
+
+      let tx = 0, ty = 0, cx = 0, cy = 0;
+      window.addEventListener('mousemove', (e) => {
+        tx = (e.clientX / window.innerWidth - 0.5) * 1.15;
+        ty = (e.clientY / window.innerHeight - 0.5) * 0.8;
+      });
+
+      window.__renderAtTime = function(tSec) {
+        cx += (tx - cx) * 0.08;
+        cy += (ty - cy) * 0.08;
+        rig.rotation.y = Math.sin(tSec * 0.55) * 0.22 + cx;
+        rig.rotation.x = Math.cos(tSec * 0.48) * 0.12 + cy;
+        rig.position.y = Math.sin(tSec * 1.45) * 0.06;
+        for (const m of movers) {
+          if (m.ry) m.obj.rotation.y = tSec * m.ry;
+          if (m.rx) m.obj.rotation.x = tSec * m.rx;
+          if (m.rz) m.obj.rotation.z = tSec * m.rz;
+          if (m.bob) m.obj.position.y = Math.sin(tSec * 1.8) * m.bob;
+          if (m.pulse) { const s = 1.0 + Math.sin(tSec * 2.2) * 0.05; m.obj.scale.set(s, s, s); }
+        }
+        for (const pc of pieces) {
+          if (pc.flutter) pc.obj.rotation.x = pc.baseRx + Math.sin(tSec * 2.1 + pc.phase) * 0.16;
+          else if (typeof pc.baseY === 'number') pc.obj.position.y = pc.baseY + Math.sin(tSec * 2.4 + pc.phase) * 0.10;
+        }
+        h1.rotation.z = tSec * 0.52;
+        h2.rotation.z = -tSec * 0.36;
+        particles.rotation.y = tSec * 0.26;
+        renderer.render(scene, camera);
+      };
+
+      window.__renderAtTime(0.85);
+      let t0 = performance.now();
+      (function loop(now) {
+        if (!window.__hyperframesManual) window.__renderAtTime(0.85 + (now - t0) / 1000);
+        requestAnimationFrame(loop);
+      })(t0);
+    })();
+    
+    
+    (function() {
+      // Inject Volumetric Ambient Lighting + Cursor Spotlight + Live Toast
+      const amb = document.createElement('div');
+      amb.className = 'fx-ambient';
+      amb.innerHTML = '<div class="fx-orb o1"></div><div class="fx-orb o2"></div><div class="fx-beam"></div>';
+      document.body.prepend(amb);
+      const cg = document.createElement('div');
+      cg.className = 'fx-cursor-glow';
+      document.body.prepend(cg);
+      const toast = document.createElement('div');
+      toast.className = 'fx-toast';
+      toast.id = 'fxToast';
+      document.body.appendChild(toast);
+
+      // Live Cursor Spotlight Tracking
+      window.addEventListener('mousemove', (e) => {
+        document.documentElement.style.setProperty('--mx', e.clientX + 'px');
+        document.documentElement.style.setProperty('--my', e.clientY + 'px');
+      });
+
+      // Sync Glowing Range Slider Track Fill
+      function syncRange(inp) {
+        const mn = parseFloat(inp.min || 0), mx = parseFloat(inp.max || 100), vl = parseFloat(inp.value || 0);
+        const pct = ((vl - mn) / Math.max(1, mx - mn)) * 100;
+        inp.style.setProperty('--pct', pct.toFixed(1) + '%');
+      }
+      document.querySelectorAll('input[type=range]').forEach((inp) => {
+        syncRange(inp);
+        inp.addEventListener('input', () => {
+          syncRange(inp);
+          const est = document.getElementById('cEst');
+          if (est) {
+            est.classList.remove('pop-tick');
+            void est.offsetWidth;
+            est.classList.add('pop-tick');
+            setTimeout(() => est.classList.remove('pop-tick'), 180);
+          }
+        });
+      });
+
+      // Interactive Tactile Form Submission Toast
+      document.querySelectorAll('form').forEach((fm) => {
+        fm.addEventListener('submit', (ev) => {
+          ev.preventDefault();
+          const inp = fm.querySelector('input[type=tel], input[type=text]');
+          const val = inp && inp.value.trim() ? inp.value.trim() : 'your number';
+          toast.innerHTML = '<span class="live-dot"></span> Priority Request Confirmed — Local Dispatch Texting ' + val.replace(/</g,'');
+          toast.classList.add('show');
+          setTimeout(() => toast.classList.remove('show'), 4200);
+        });
+      });
+
+      // Inject Live Pulsing Beacon Dot on Kicker/Status tags
+      document.querySelectorAll('.tag, .eyebrow, .idx, .pill-tag, .status').forEach((el) => {
+        if (!el.querySelector('.live-dot')) {
+          el.innerHTML = '<span class="live-dot"></span>' + el.innerHTML.replace(/^●\s*/, '');
+        }
+      });
+
+      // GSAP Staggered Kinetic Entrance (skipped only in headless screenshot snapshot mode if __skipIntro)
+      if (typeof gsap !== 'undefined' && !window.__hyperframesManual) {
+        const targets = document.querySelectorAll('header, h1, .sub, .lead, .desc, .hm-desc, .acts, .dispatch-card, .calc-box, .est-cell, .concierge, .hud-calc, .print-frame, .photo-cell, .arch-photo, .trust-pill, footer > *');
+        gsap.from(targets, {
+          y: 20,
+          opacity: 0,
+          duration: 0.65,
+          stagger: 0.045,
+          ease: 'power3.out',
+          clearProps: 'transform,opacity',
+        });
+      }
+    })();
+    
+  </script>
+
+<a href="mailto:creedon1983@gmail.com" style="position:fixed;left:12px;bottom:12px;z-index:9999;font:600 11px/1 system-ui,sans-serif;
+letter-spacing:.04em;padding:8px 11px;border-radius:999px;background:rgba(15,17,21,.82);color:#fff;text-decoration:none;
+backdrop-filter:blur(6px)">Concept preview · SiteUpgrade Studio</a>
+</body>
+</html>

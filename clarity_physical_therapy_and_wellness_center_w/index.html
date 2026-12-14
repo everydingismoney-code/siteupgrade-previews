@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clarity Physical Therapy and Wellness Center — Physical Therapy Clinic in Western Springs, IL</title>
+  <meta name="description" content="Clarity Physical Therapy and Wellness Center delivers trusted physical therapy clinic in Western Springs, IL. Call +17085053900 for instant upfront estimates.">
+  <link rel="canonical" href="https://claritypt.com/">
+  <meta property="og:title" content="Clarity Physical Therapy and Wellness Center — Western Springs, IL">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Clarity Physical Therapy and Wellness Center", "telephone": "+17085053900", "email": "info@ClarityPT.com", "url": "https://claritypt.com/", "address": {"@type": "PostalAddress", "streetAddress": "814 Hillgrove Ave, Western Springs, IL 60558", "addressLocality": "Western Springs", "addressRegion": "IL", "addressCountry": "US"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I be seen this week for acute back or neck pain?", "acceptedAnswer": {"@type": "Answer", "text": "Yes \u2014 we hold same-week openings for acute pain and new-patient evaluations."}}]}]</script>
+  <script src="../assets/three.min.js"></script>
+  <script src="../assets/GLTFLoader.js"></script>
+  <script src="../assets/gsap.min.js"></script>
+  
+    <style id="v4-kinetic-fx">
+      :root {
+        --ac: #e5881b;
+        --ac-r: 229; --ac-g: 136; --ac-b: 27;
+        --mx: 50%; --my: 35%;
+      }
+      /* Volumetric Ambient Lighting Layer */
+      .fx-ambient {
+        position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden;
+      }
+      .fx-orb {
+        position: absolute; border-radius: 50%; filter: blur(78px); opacity: 0.24;
+        animation: orbFloat 11s ease-in-out infinite alternate;
+      }
+      .fx-orb.o1 { width: 520px; height: 520px; top: -160px; right: -80px; background: radial-gradient(circle, rgba(229,136,27,0.9), transparent 70%); }
+      .fx-orb.o2 { width: 420px; height: 420px; bottom: -140px; left: -90px; background: radial-gradient(circle, rgba(229,136,27,0.65), transparent 72%); animation-delay: -4s; animation-duration: 14s; }
+      .fx-beam {
+        position: absolute; inset: -30% -20%;
+        background: conic-gradient(from 115deg at 72% 28%, transparent 0deg, rgba(229,136,27,0.10) 22deg, transparent 58deg, rgba(255,255,255,0.14) 76deg, transparent 120deg);
+        animation: beamSweep 18s linear infinite;
+      }
+      .fx-cursor-glow {
+        position: fixed; inset: 0; pointer-events: none; z-index: 1;
+        background: radial-gradient(460px circle at var(--mx) var(--my), rgba(229,136,27,0.11), transparent 65%);
+      }
+      body > *:not(.fx-ambient):not(.fx-cursor-glow):not(.fx-toast) { position: relative; z-index: 2; }
+
+      @keyframes orbFloat {
+        0% { transform: translate3d(0, 0, 0) scale(1); }
+        100% { transform: translate3d(-34px, 28px, 0) scale(1.14); }
+      }
+      @keyframes beamSweep {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      @keyframes sheenSweep {
+        0%, 62% { transform: translateX(-140%) skewX(-24deg); }
+        100% { transform: translateX(260%) skewX(-24deg); }
+      }
+      @keyframes pulseBeacon {
+        0% { box-shadow: 0 0 0 0 rgba(229,136,27,0.75); }
+        70% { box-shadow: 0 0 0 11px rgba(229,136,27,0); }
+        100% { box-shadow: 0 0 0 0 rgba(229,136,27,0); }
+      }
+      @keyframes borderGlow {
+        0%, 100% { border-color: rgba(229,136,27,0.45); }
+        50% { border-color: rgba(229,136,27,0.95); }
+      }
+
+      /* Live Pulsing Status Beacon */
+      .live-dot {
+        display: inline-block; width: 8px; height: 8px; border-radius: 50%;
+        background: var(--ac); margin-right: 7px; vertical-align: middle;
+        box-shadow: 0 0 10px var(--ac);
+        animation: pulseBeacon 2s infinite;
+      }
+
+      /* POPPING 3D TACTILE BUTTONS (Specular Bevel + Neon Rim Halo + Gloss Sweep + Magnetic Lift) */
+      .btn-pop, .call-pill, .btn-main, .tel-btn, .tel, .nav-call, .ht-call,
+      .dc-row button, .cb-form button, .est-cell button, .c-row button, .hc-form button {
+        position: relative !important;
+        overflow: hidden !important;
+        color: #090c12 !important;
+        background: linear-gradient(180deg, rgba(255,255,255,0.28) 0%, rgba(255,255,255,0) 48%, rgba(0,0,0,0.18) 100%), var(--ac) !important;
+        box-shadow:
+          0 1px 0 rgba(255,255,255,0.48) inset,
+          0 -2px 0 rgba(0,0,0,0.26) inset,
+          0 10px 26px -4px rgba(229,136,27,0.58),
+          0 0 0 1px rgba(229,136,27,0.55) !important;
+        transition: transform 0.22s cubic-bezier(0.22,1,0.36,1), box-shadow 0.22s ease, filter 0.22s ease !important;
+        will-change: transform;
+      }
+      .btn-pop::after, .call-pill::after, .btn-main::after, .tel-btn::after, .tel::after, .nav-call::after, .ht-call::after,
+      .dc-row button::after, .cb-form button::after, .est-cell button::after, .c-row button::after, .hc-form button::after {
+        content: "";
+        position: absolute; top: 0; left: 0; width: 46%; height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255,255,255,0.52), transparent);
+        transform: translateX(-140%) skewX(-24deg);
+        animation: sheenSweep 3.8s ease-in-out infinite;
+        pointer-events: none;
+      }
+      .btn-pop:hover, .call-pill:hover, .btn-main:hover, .tel-btn:hover, .tel:hover, .nav-call:hover, .ht-call:hover,
+      .dc-row button:hover, .cb-form button:hover, .est-cell button:hover, .c-row button:hover, .hc-form button:hover {
+        transform: translateY(-3px) scale(1.025) !important;
+        filter: brightness(1.09);
+        box-shadow:
+          0 1px 0 rgba(255,255,255,0.62) inset,
+          0 -2px 0 rgba(0,0,0,0.22) inset,
+          0 16px 36px -4px rgba(229,136,27,0.82),
+          0 0 22px rgba(229,136,27,0.55) !important;
+      }
+      .btn-pop:active, .call-pill:active, .btn-main:active, .dc-row button:active, .cb-form button:active, .est-cell button:active, .c-row button:active, .hc-form button:active {
+        transform: translateY(1px) scale(0.985) !important;
+      }
+      .btn-sec {
+        position: relative; overflow: hidden;
+        box-shadow: 0 1px 0 rgba(255,255,255,0.25) inset, 0 10px 26px rgba(0,0,0,0.45);
+        backdrop-filter: blur(12px);
+        transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+      }
+      .btn-sec:hover {
+        transform: translateY(-2px);
+        border-color: var(--ac) !important;
+        box-shadow: 0 0 24px rgba(229,136,27,0.38), 0 12px 28px rgba(0,0,0,0.5);
+      }
+
+      /* LUMINOUS GLASS & RIM-LIT INTERACTIVE CARDS */
+      .dispatch-card, .calc-box, .est-cell, .concierge, .hud-calc {
+        position: relative;
+        box-shadow:
+          0 1px 0 rgba(255,255,255,0.85) inset,
+          0 22px 54px -14px rgba(0,0,0,0.16),
+          0 0 36px -10px rgba(229,136,27,0.22) !important;
+        animation: borderGlow 4.5s ease-in-out infinite;
+        transition: transform 0.28s cubic-bezier(0.22,1,0.36,1), box-shadow 0.28s ease;
+      }
+      .dispatch-card:hover, .calc-box:hover, .est-cell:hover, .concierge:hover, .hud-calc:hover {
+        transform: translateY(-3px);
+        box-shadow:
+          0 1px 0 rgba(255,255,255,0.95) inset,
+          0 28px 64px -12px rgba(0,0,0,0.22),
+          0 0 46px -6px rgba(229,136,27,0.34) !important;
+      }
+
+      /* Luminous Price Readout Glow */
+      #cEst {
+        text-shadow: 0 0 24px rgba(229,136,27,0.24);
+        transition: transform 0.16s ease, color 0.16s ease;
+      }
+      #cEst.pop-tick { transform: scale(1.045); color: var(--ac); }
+
+      /* Custom Glowing Range Slider */
+      input[type=range] {
+        -webkit-appearance: none; appearance: none; height: 8px; border-radius: 999px;
+        background: linear-gradient(90deg, var(--ac) 0%, var(--ac) var(--pct, 42%), #d6d1c6 var(--pct, 42%));
+        outline: none; cursor: pointer;
+        box-shadow: 0 0 14px rgba(229,136,27,0.35);
+      }
+      input[type=range]::-webkit-slider-thumb {
+        -webkit-appearance: none; width: 22px; height: 22px; border-radius: 50%;
+        background: #ffffff; border: 3px solid var(--ac);
+        box-shadow: 0 0 0 4px rgba(229,136,27,0.28), 0 4px 14px rgba(0,0,0,0.45);
+        transition: transform 0.16s ease, box-shadow 0.16s ease;
+      }
+      input[type=range]::-webkit-slider-thumb:hover {
+        transform: scale(1.22);
+        box-shadow: 0 0 0 7px rgba(229,136,27,0.42), 0 6px 18px rgba(0,0,0,0.55);
+      }
+
+      /* Subtle Card Hover Elevation on Bottom Service Strips */
+      .bs-cell, .svc-item, .bf, .cb, .hb-c {
+        transition: background 0.25s ease, transform 0.25s ease;
+      }
+      .bs-cell:hover, .bf:hover, .hb-c:hover {
+        background: rgba(229,136,27,0.10);
+        transform: translateY(-2px);
+      }
+      .svc-item:hover, .cb:hover {
+        transform: translateY(-2px);
+      }
+
+      /* Glowing Photo Frames & 3D Stage Backlight */
+      .print-frame, .photo-cell, .arch-photo, .img-cell {
+        box-shadow: 0 24px 56px -14px rgba(0,0,0,0.24), 0 0 28px -8px rgba(229,136,27,0.28);
+        transition: transform 0.35s ease, box-shadow 0.35s ease;
+      }
+      .print-frame:hover, .photo-cell:hover, .arch-photo:hover {
+        transform: translateY(-4px) scale(1.012);
+        box-shadow: 0 30px 68px -12px rgba(0,0,0,0.30), 0 0 40px -4px rgba(229,136,27,0.46);
+      }
+
+      /* Headline Accent Luminescence */
+      h1 span, h1 em {
+        text-shadow: 0 0 34px rgba(229,136,27,0.22);
+      }
+
+      /* Live Dispatch Confirmation Toast */
+      .fx-toast {
+        position: fixed; bottom: 24px; right: 24px; z-index: 9999;
+        background: rgba(9, 14, 24, 0.94); color: #f8fafc;
+        border: 1px solid var(--ac); border-left: 4px solid var(--ac);
+        padding: 14px 20px; border-radius: 10px; font-size: 13.5px; font-weight: 700;
+        box-shadow: 0 18px 44px rgba(0,0,0,0.55), 0 0 26px rgba(229,136,27,0.45);
+        transform: translateY(120%); opacity: 0; pointer-events: none;
+        transition: transform 0.35s cubic-bezier(0.22,1,0.36,1), opacity 0.35s ease;
+      }
+      .fx-toast.show { transform: translateY(0); opacity: 1; }
+
+      /* RESPONSIVE FULL-WIDTH CENTERED SHELL (Fixes left-alignment on wide monitors + enables full scrollable site) */
+      html { scroll-behavior: smooth; width: 100%; }
+      body {
+        width: 100% !important;
+        min-height: 100vh !important;
+        height: auto !important;
+        overflow-x: hidden !important;
+        overflow-y: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+      .hero-fold-wrap {
+        width: 100%;
+        min-height: 860px;
+        position: relative;
+        display: flex;
+        justify-content: center;
+      }
+      .hero-fold-inner {
+        width: 100%;
+        max-width: 1280px;
+        min-height: 860px;
+        margin: 0 auto;
+        position: relative;
+      }
+      .hud-frame {
+        margin: 18px auto !important;
+      }
+
+      /* FULL-SITE BELOW-THE-FOLD SECTIONS (Centered max-width 1240px, theme-matched) */
+      .site-full-body {
+        width: 100%;
+        background: #f6f4ef;
+        color: #162328;
+        border-top: 1px solid rgba(22,35,40,0.12);
+        padding: 72px 24px 0;
+        position: relative;
+        z-index: 3;
+      }
+      .sf-container {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+      .sf-info-strip {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 18px;
+        margin-bottom: 68px;
+      }
+      .sf-info-card {
+        background: #ffffff;
+        border: 1px solid rgba(22,35,40,0.12);
+        border-top: 3px solid var(--ac);
+        border-radius: 12px;
+        padding: 20px 22px;
+        box-shadow: 0 14px 36px -12px rgba(0,0,0,0.10);
+        transition: transform 0.22s ease, box-shadow 0.22s ease;
+      }
+      .sf-info-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 18px 42px -10px rgba(229,136,27,0.22);
+      }
+      .sf-info-lbl {
+        font-size: 11px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase;
+        color: var(--ac); margin-bottom: 6px;
+      }
+      .sf-info-val {
+        font-size: 15px; font-weight: 700; line-height: 1.45;
+        color: #132026;
+        word-break: break-word;
+      }
+      .sf-info-val a { color: inherit; text-decoration: none; }
+      .sf-info-val a:hover { color: var(--ac); }
+
+      .sf-sec { margin-bottom: 72px; }
+      .sf-eyebrow {
+        font-size: 11.5px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase;
+        color: var(--ac); margin-bottom: 10px;
+      }
+      .sf-h2 {
+        font-size: 34px; font-weight: 800; letter-spacing: -0.7px; margin-bottom: 16px;
+        color: #132026;
+      }
+      .sf-about-grid {
+        display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 36px; align-items: start;
+      }
+      .sf-about-p {
+        font-size: 16px; line-height: 1.72;
+        color: #44555e;
+        margin-bottom: 18px;
+      }
+      .sf-towns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+      .sf-town {
+        font-size: 12px; font-weight: 700; padding: 6px 12px; border-radius: 999px;
+        background: rgba(229,136,27,0.11);
+        color: #132026;
+        border: 1px solid rgba(229,136,27,0.32);
+      }
+      .sf-cred-box {
+        background: #ffffff;
+        border: 1px solid rgba(22,35,40,0.12);
+        border-radius: 14px; padding: 24px;
+        box-shadow: 0 18px 44px -14px rgba(0,0,0,0.10);
+      }
+      .sf-cred-item {
+        display: flex; align-items: flex-start; gap: 12px;
+        padding: 11px 0; border-bottom: 1px solid rgba(22,35,40,0.08);
+      }
+      .sf-cred-item:last-child { border-bottom: none; }
+      .sf-check {
+        width: 22px; height: 22px; border-radius: 50%; flex-shrink: 0;
+        background: var(--ac); color: #090c12; font-weight: 900; font-size: 12px;
+        display: flex; align-items: center; justify-content: center; margin-top: 2px;
+      }
+
+      .sf-svc-grid {
+        display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 20px;
+      }
+      .sf-svc-card {
+        background: #ffffff;
+        border: 1px solid rgba(22,35,40,0.12);
+        border-radius: 14px; padding: 24px;
+        transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+      }
+      .sf-svc-card:hover {
+        transform: translateY(-4px);
+        border-color: var(--ac);
+        box-shadow: 0 20px 44px -12px rgba(229,136,27,0.22);
+      }
+      .sf-svc-card h3 { font-size: 18px; font-weight: 800; margin-bottom: 8px; color: #132026; }
+      .sf-svc-card p { font-size: 14px; line-height: 1.55; color: #52636c; margin-bottom: 14px; }
+      .sf-svc-link { font-size: 13px; font-weight: 800; color: var(--ac); text-decoration: none; }
+
+      .sf-faq-list { display: grid; gap: 12px; }
+      details.sf-faq {
+        background: #ffffff;
+        border: 1px solid rgba(22,35,40,0.12);
+        border-radius: 12px; padding: 18px 22px;
+      }
+      details.sf-faq[open] { border-color: var(--ac); box-shadow: 0 12px 30px -10px rgba(229,136,27,0.24); }
+      details.sf-faq summary {
+        cursor: pointer; font-weight: 800; font-size: 15.5px; list-style: none;
+        display: flex; justify-content: space-between; align-items: center;
+        color: #132026;
+      }
+      details.sf-faq summary::after { content: "+"; font-size: 20px; color: var(--ac); font-weight: 700; }
+      details.sf-faq[open] summary::after { content: "−"; }
+      details.sf-faq p { margin-top: 12px; font-size: 14.5px; line-height: 1.62; color: #52636c; }
+
+      .sf-footer {
+        margin-top: 24px;
+        border-top: 1px solid rgba(22,35,40,0.12);
+        padding: 44px 0 54px;
+        display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 32px; align-items: start;
+      }
+      .sf-footer h4 { font-size: 14px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; color: var(--ac); margin-bottom: 12px; }
+      .sf-footer p, .sf-footer a { font-size: 14px; line-height: 1.65; color: #475861; text-decoration: none; display: block; }
+      .sf-footer a:hover { color: var(--ac); }
+      .sf-copy {
+        text-align: center; padding: 20px 0 34px; font-size: 12.5px;
+        color: #64748b;
+        border-top: 1px solid rgba(22,35,40,0.08);
+      }
+      @media (max-width: 960px) {
+        .sf-about-grid, .sf-footer { grid-template-columns: 1fr; }
+      }
+    </style>
+    
+</head>
+<body>
+  <div class="hero-fold-wrap">
+    <div class="hero-fold-inner">
+      
+        
+        <svg width="0" height="0" style="position:absolute;pointer-events:none;" aria-hidden="true">
+          <defs>
+            <clipPath id="clipTooth" clipPathUnits="objectBoundingBox">
+              <path d="M0.27,0.06 C0.11,0.06 0.03,0.20 0.06,0.40 C0.10,0.61 0.17,0.92 0.30,0.95 C0.39,0.97 0.43,0.74 0.50,0.74 C0.57,0.74 0.61,0.97 0.70,0.95 C0.83,0.92 0.90,0.61 0.94,0.40 C0.97,0.20 0.89,0.06 0.73,0.06 C0.62,0.06 0.56,0.14 0.50,0.14 C0.44,0.14 0.38,0.06 0.27,0.06 Z"/>
+            </clipPath>
+            <clipPath id="clipCloud" clipPathUnits="objectBoundingBox">
+              <path d="M0.25,0.88 C0.10,0.88 0.02,0.76 0.04,0.60 C0.06,0.47 0.14,0.39 0.22,0.37 C0.22,0.18 0.36,0.05 0.53,0.07 C0.66,0.08 0.76,0.18 0.79,0.31 C0.90,0.33 0.98,0.45 0.97,0.60 C0.96,0.77 0.85,0.88 0.70,0.88 Z"/>
+            </clipPath>
+            <clipPath id="clipPetal" clipPathUnits="objectBoundingBox">
+              <path d="M0.50,0.04 C0.79,0.08 0.96,0.34 0.93,0.64 C0.90,0.86 0.72,0.96 0.48,0.96 C0.22,0.96 0.06,0.80 0.06,0.54 C0.06,0.26 0.24,0.04 0.50,0.04 Z"/>
+            </clipPath>
+            <clipPath id="clipBlob" clipPathUnits="objectBoundingBox">
+              <path d="M0.48,0.05 C0.72,0.03 0.93,0.17 0.95,0.41 C0.97,0.65 0.84,0.91 0.59,0.95 C0.34,0.99 0.08,0.86 0.05,0.61 C0.02,0.36 0.22,0.07 0.48,0.05 Z"/>
+            </clipPath>
+          </defs>
+        </svg>
+        
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
+        <style>
+          *{box-sizing:border-box;margin:0;padding:0;}
+          body{width:1280px;height:860px;overflow:hidden;background:radial-gradient(circle at 78% 68%, rgba(229,136,27,0.24), transparent 50%), radial-gradient(circle at 18% 22%, rgba(234,244,110,0.30), transparent 48%), linear-gradient(160deg, #fafaf9 0%, #f1f6fa 100%);color:#162328;font-family:'Plus Jakarta Sans',sans-serif;}
+          .nav{display:flex;justify-content:space-between;align-items:center;padding:22px 48px;}
+          .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:18px;color:#162328;}
+          .nav-links{display:flex;gap:26px;font-size:13.5px;color:#54656e;font-weight:600;background:rgba(255,255,255,0.62);backdrop-filter:blur(12px);padding:9px 22px;border-radius:999px;border:1px solid rgba(255,255,255,0.85);}
+          .nav-call{background:linear-gradient(135deg,#e5881b,#eaf46e);color:#090c12;text-decoration:none;padding:11px 24px;border-radius:999px;font-weight:800;font-size:13.5px;}
+          .stage{display:grid;grid-template-columns:1.06fr 0.94fr;gap:38px;align-items:center;padding:14px 48px 20px;height:616px;}
+          .pill-tag{display:inline-block;padding:7px 16px;border-radius:999px;background:linear-gradient(90deg,rgba(229,136,27,0.14),rgba(234,244,110,0.16));border:1px solid rgba(229,136,27,0.24);color:#e5881b;font-size:11.5px;font-weight:800;letter-spacing:0.9px;margin-bottom:16px;}
+          h1{font-family:'Fraunces',Georgia,serif;font-size:52px;line-height:1.06;letter-spacing:-0.8px;margin-bottom:16px;color:#132026;}
+          h1 em{font-style:italic;background:linear-gradient(120deg,#e5881b 0%,#eaf46e 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+          .lead{font-size:15px;color:#4b5e68;line-height:1.64;max-width:500px;margin-bottom:22px;}
+          .concierge{background:rgba(255,255,255,0.84);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,0.95);border-radius:26px;padding:18px 22px;box-shadow:0 22px 50px -14px rgba(229,136,27,0.22);}
+          .c-top{display:flex;justify-content:space-between;font-size:12px;font-weight:700;color:#54656e;margin-bottom:10px;}
+          .c-row{display:flex;gap:10px;}
+          .c-row input,.c-row select{flex:1;padding:12px 15px;border:1px solid rgba(229,136,27,0.18);border-radius:999px;background:rgba(255,255,255,0.92);font-size:13px;}
+          .c-row button{background:linear-gradient(135deg,#e5881b,#eaf46e);color:#090c12;border:none;padding:12px 22px;border-radius:999px;font-weight:800;font-size:13.5px;cursor:pointer;white-space:nowrap;}
+          .arch-stage{position:relative;height:500px;display:flex;align-items:center;justify-content:center;}
+          .shape-aura{position:absolute;width:390px;height:410px;border-radius:50%;background:radial-gradient(circle,rgba(229,136,27,0.30) 0%,rgba(234,244,110,0.22) 48%,transparent 72%);filter:blur(26px);z-index:1;}
+          .shaped-photo{width:375px;height:425px;clip-path:url(#clipPetal);-webkit-clip-path:url(#clipPetal);position:relative;z-index:2;filter:drop-shadow(0 24px 40px rgba(229,136,27,0.28));transition:transform 0.4s cubic-bezier(0.22,1,0.36,1);}
+          .shaped-photo:hover{transform:translateY(-6px) scale(1.025);}
+          .shaped-photo img{width:100%;height:100%;object-fit:cover;display:block;}
+          #glb-canvas{position:absolute;right:-28px;top:18px;width:224px;height:224px;z-index:3;pointer-events:none;}
+          .trust-pill{position:absolute;bottom:14px;right:8px;z-index:4;background:rgba(255,255,255,0.88);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,0.95);border-radius:22px;padding:13px 20px;box-shadow:0 18px 38px -10px rgba(229,136,27,0.22);}
+          .trust-pill strong{display:block;font-size:13.5px;color:#132026;}
+          .trust-pill span{font-size:12px;color:#e5881b;font-weight:800;}
+          .care-bar{margin:0 48px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+          .cb{background:rgba(255,255,255,0.72);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,0.92);border-radius:22px;padding:16px 20px;box-shadow:0 14px 32px -14px rgba(229,136,27,0.16);}
+          .cb h3{font-family:'Fraunces',Georgia,serif;font-size:17.5px;margin-bottom:4px;color:#132026;}
+          .cb p{font-size:12.2px;color:#54656e;line-height:1.45;}
+        </style>
+        <header class="nav">
+          <div class="brand"><img src="data:image/png;base64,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" style="max-height:36px;max-width:130px;border-radius:6px;object-fit:contain;" alt="Clarity Physical Therapy and Wellness Center logo"/><span>Clarity Physical Therapy and Wellness Center</span></div>
+          <nav class="nav-links"><span>Care &amp; Services</span><span>PPO Insurance</span><span>Western Springs, IL</span></nav>
+          <a class="nav-call" href="tel:+17085053900">Call +17085053900</a>
+        </header>
+        <main class="stage">
+          
+          <div class="copy-col">
+            <div class="pill-tag">BIOMECHANICS &amp; PAIN RELIEF CLINIC</div>
+            <h1>Precision Movement &amp; Relief<br>in <em>Western Springs.</em></h1>
+            <p class="lead">Clarity Physical Therapy and Wellness Center pairs warm, unhurried local care with modern digital comfort, transparent PPO insurance verification, and same-week urgent openings.</p>
+            <div class="concierge">
+              <div class="c-top"><span>Instant New & Returning Patient Request</span><span style="color:#e5881b;">Most PPO Insurance Accepted</span></div>
+              <form class="c-row" onsubmit="return false;">
+                <input type="text" placeholder="Patient Name">
+                <input type="tel" placeholder="Mobile Phone">
+                <button type="submit">Book Clinical Evaluation →</button>
+              </form>
+            </div>
+          </div>
+        
+          <div class="arch-stage">
+            <div class="shape-aura"></div>
+            <div class="shaped-photo">
+              <img src="media/photo_1.jpg" alt="Clarity Physical Therapy and Wellness Center"/>
+            </div>
+            <canvas id="glb-canvas"></canvas>
+            <div class="trust-pill">
+              <strong>814 Hillgrove Ave, Western Sprin</strong>
+              <span>1-Tap Direct Desk: +17085053900</span>
+            </div>
+          </div>
+        
+        </main>
+        <footer class="care-bar">
+          <div class="cb"><h3>Root-Cause Evaluation</h3><p>1-on-1 postural &amp; joint biomechanics exam.</p></div><div class="cb"><h3>Targeted Pain Relief</h3><p>Gentle adjustments &amp; decompression therapy.</p></div><div class="cb"><h3>Active Rehab Plans</h3><p>Lasting mobility built around your daily work.</p></div>
+        </footer>
+        
+    </div>
+  </div>
+  
+    <section class="site-full-body" id="about">
+      <div class="sf-container">
+        <div class="sf-info-strip">
+          <div class="sf-info-card">
+            <div class="sf-info-lbl">Direct Phone</div>
+            <div class="sf-info-val"><a href="tel:+17085053900">+17085053900</a></div>
+          </div>
+          <div class="sf-info-card">
+            <div class="sf-info-lbl">Location &amp; Office</div>
+            <div class="sf-info-val">814 Hillgrove Ave, Western Springs, IL 60558</div>
+          </div>
+          <div class="sf-info-card">
+            <div class="sf-info-lbl">Hours &amp; Availability</div>
+            <div class="sf-info-val">Mon–Fri: 9:00 AM – 5:30 PM (By Appointment)</div>
+          </div>
+          <div class="sf-info-card">
+            <div class="sf-info-lbl">Direct Email</div>
+            <div class="sf-info-val"><a href="mailto:info@ClarityPT.com">info@ClarityPT.com</a></div>
+          </div>
+        </div>
+
+        <div class="sf-sec">
+          <div class="sf-eyebrow">About Clarity Physical Therapy and Wellness Center</div>
+          <h2 class="sf-h2">Trusted Physical Therapy Clinic in Western Springs, IL</h2>
+          <div class="sf-about-grid">
+            <div>
+              <p class="sf-about-p">We work to improve your physical health and quality of life through evidence-based therapies delivered in a professional and compassionate atmosphere.</p>
+              <p class="sf-about-p">Whether you're scheduling a private consultation or need direct guidance, our Western Springs team communicates clearly and stands behind every detail.</p>
+              <div class="sf-towns">
+                <span class="sf-town">Western Springs, IL</span><span class="sf-town">Riverside, IL</span><span class="sf-town">Berwyn, IL</span><span class="sf-town">La Grange, IL</span><span class="sf-town">Brookfield, IL</span><span class="sf-town">Oak Park, IL</span><span class="sf-town">Elmhurst, IL</span>
+              </div>
+            </div>
+            <div class="sf-cred-box">
+              <div class="sf-cred-item"><span class="sf-check">✓</span><div><strong>Locally Owned &amp; Operated</strong><br><span style="font-size:13px;opacity:0.78;">Experienced local professionals serving Western Springs</span></div></div>
+              <div class="sf-cred-item"><span class="sf-check">✓</span><div><strong>Transparent Upfront Scope</strong><br><span style="font-size:13px;opacity:0.78;">Clear expectations before anything begins</span></div></div>
+              <div class="sf-cred-item"><span class="sf-check">✓</span><div><strong>1-Tap Mobile &amp; Fast Callback</strong><br><span style="font-size:13px;opacity:0.78;">Direct desk at +17085053900</span></div></div>
+              <div class="sf-cred-item"><span class="sf-check">✓</span><div><strong>2027 AI &amp; Maps Verified</strong><br><span style="font-size:13px;opacity:0.78;">Structured LocalBusiness &amp; FAQPage AEO Schema</span></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sf-sec" id="services">
+          <div class="sf-eyebrow">Complete Capabilities</div>
+          <h2 class="sf-h2">Services &amp; Specialties</h2>
+          <div class="sf-svc-grid">
+            <div class="sf-svc-card"><h3>Root-Cause Evaluation</h3><p>1-on-1 postural &amp; joint biomechanics exam.</p><a class="sf-svc-link" href="tel:+17085053900">Book Clinical Evaluation →</a></div><div class="sf-svc-card"><h3>Targeted Pain Relief</h3><p>Gentle adjustments &amp; decompression therapy.</p><a class="sf-svc-link" href="tel:+17085053900">Book Clinical Evaluation →</a></div><div class="sf-svc-card"><h3>Active Rehab Plans</h3><p>Lasting mobility built around your daily work.</p><a class="sf-svc-link" href="tel:+17085053900">Book Clinical Evaluation →</a></div><div class="sf-svc-card"><h3>We Work To Restore Your Body Back To Health</h3><p>Dedicated local we work to restore your body back to health tailored for clients across Western Springs &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+17085053900">Book Clinical Evaluation →</a></div><div class="sf-svc-card"><h3>At Clarity Our Goal Is Simple</h3><p>Dedicated local at clarity our goal is simple tailored for clients across Western Springs &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+17085053900">Book Clinical Evaluation →</a></div><div class="sf-svc-card"><h3>Western Springs, IL</h3><p>Dedicated local western springs, il tailored for clients across Western Springs &amp; nearby suburbs.</p><a class="sf-svc-link" href="tel:+17085053900">Book Clinical Evaluation →</a></div>
+          </div>
+        </div>
+
+        <div class="sf-sec" id="faq">
+          <div class="sf-eyebrow">Frequently Asked Questions</div>
+          <h2 class="sf-h2">Quick Answers Before You Book</h2>
+          <div class="sf-faq-list">
+            <details class="sf-faq" open><summary>Can I be seen this week for acute back or neck pain?</summary><p>Yes — we hold same-week openings for acute pain and new-patient evaluations.</p></details><details class="sf-faq" ><summary>Which suburbs around Western Springs do you serve?</summary><p>We proudly serve clients across Western Springs, Riverside, Berwyn, La Grange, Brookfield, and surrounding western Chicagoland communities.</p></details><details class="sf-faq" ><summary>How do I schedule a consultation or quote?</summary><p>Use the interactive tool above, submit your mobile number for a rapid callback, or call +17085053900 directly.</p></details><details class="sf-faq" ><summary>Are your professionals licensed and established locally?</summary><p>Yes — Clarity Physical Therapy and Wellness Center operates locally in Illinois with full credentials and direct partner-backed standards.</p></details>
+          </div>
+        </div>
+
+        <footer class="sf-footer" id="contact">
+          <div>
+            <h4>Clarity Physical Therapy and Wellness Center</h4>
+            <p>814 Hillgrove Ave, Western Springs, IL 60558</p>
+            <p style="margin-top:8px;">Mon–Fri: 9:00 AM – 5:30 PM (By Appointment)</p>
+          </div>
+          <div>
+            <h4>Direct Contact</h4>
+            <a href="tel:+17085053900">Phone: +17085053900</a>
+            <a href="mailto:info@ClarityPT.com">Email: info@ClarityPT.com</a>
+            <a href="https://claritypt.com/" target="_blank" rel="noopener">Website: https://claritypt.com/</a>
+          </div>
+          <div>
+            <h4>Priority Callback</h4>
+            <form class="hc-form" onsubmit="return false;" style="display:flex;gap:8px;margin-top:6px;">
+              <input type="tel" placeholder="Your Mobile #" style="flex:1;padding:10px 12px;border-radius:6px;border:1px solid rgba(148,163,184,0.35);background:rgba(148,163,184,0.08);color:inherit;font-size:13px;">
+              <button type="submit" class="btn-pop" style="border:none;padding:10px 16px;border-radius:6px;font-weight:800;font-size:13px;cursor:pointer;">Call Me →</button>
+            </form>
+          </div>
+        </footer>
+        <div class="sf-copy">© Clarity Physical Therapy and Wellness Center • Western Springs, IL • LocalBusiness &amp; FAQPage AEO Schema Ready</div>
+      </div>
+    </section>
+    
+  <script>
+    
+    function updCalc(v) {
+      const n = parseFloat(v);
+      document.getElementById('cVal').textContent = n + ' sessions';
+      const lo = Math.round(0 + n * 85);
+      const hi = Math.round(lo * 1.25);
+      document.getElementById('cEst').textContent = '$' + lo.toLocaleString() + ' – $' + hi.toLocaleString();
+    }
+    
+    
+    (function() {
+      const canvas = document.getElementById('glb-canvas');
+      if (!canvas || typeof THREE === 'undefined') return;
+      const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true, preserveDrawingBuffer: true });
+      const W = canvas.clientWidth || 360;
+      const H = canvas.clientHeight || 340;
+      renderer.setSize(W, H, false);
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      renderer.outputEncoding = THREE.sRGBEncoding;
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 0.88;
+
+      const scene = new THREE.Scene();
+      const camera = new THREE.PerspectiveCamera(34, W / H, 0.1, 100);
+      camera.position.set(0, 0.06, 5.4);
+
+      const accentInt = parseInt("e5881b", 16);
+      const accent2Int = parseInt("bae021", 16);
+      const isLight = true;
+      const KIND = "kinetic_ribbons";
+
+      scene.add(new THREE.AmbientLight(0xffffff, isLight ? 0.44 : 0.34));
+      const keyL = new THREE.DirectionalLight(0xffffff, 1.35);
+      keyL.position.set(4.2, 5.4, 5.5);
+      scene.add(keyL);
+      const rim1 = new THREE.PointLight(accentInt, isLight ? 2.2 : 3.4, 22);
+      rim1.position.set(-3.8, 2.2, 3.0);
+      scene.add(rim1);
+      const rim2 = new THREE.PointLight(accent2Int, isLight ? 1.6 : 2.4, 20);
+      rim2.position.set(3.8, -1.8, 2.8);
+      scene.add(rim2);
+
+      const rig = new THREE.Group();
+      scene.add(rig);
+
+      const matMain = new THREE.MeshStandardMaterial({ color: accentInt, metalness: 0.42, roughness: 0.28, emissive: accentInt, emissiveIntensity: isLight ? 0.10 : 0.22 });
+      const matSec  = new THREE.MeshStandardMaterial({ color: accent2Int, metalness: 0.55, roughness: 0.24, emissive: accent2Int, emissiveIntensity: isLight ? 0.08 : 0.18 });
+      const matPearl = new THREE.MeshStandardMaterial({ color: 0xf8fafc, metalness: 0.22, roughness: 0.22 });
+
+      const movers = [];
+      const pieces = [];
+
+      if (KIND === 'scales_of_justice') {
+        // Multi-Piece 3D Scales of Justice: Sculpted Gold Pillar + Gently Tipping Beam + Dual Hanging Balance Pans!
+        const pillar = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.14, 2.2, 24), matMain);
+        const base = new THREE.Mesh(new THREE.CylinderGeometry(0.56, 0.68, 0.16, 32), matMain);
+        base.position.y = -1.12;
+        const finial = new THREE.Mesh(new THREE.OctahedronGeometry(0.18, 0), matPearl);
+        finial.position.y = 1.18;
+        rig.add(pillar); rig.add(base); rig.add(finial);
+        const beamGrp = new THREE.Group(); beamGrp.position.y = 0.85; rig.add(beamGrp);
+        const beam = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.045, 2.15, 16), matSec);
+        beam.rotation.z = Math.PI / 2; beamGrp.add(beam);
+        [-1.02, 1.02].forEach((x) => {
+          const rod = new THREE.Mesh(new THREE.CylinderGeometry(0.015, 0.015, 0.72, 10), matPearl);
+          rod.position.set(x, -0.36, 0); beamGrp.add(rod);
+          const pan = new THREE.Mesh(new THREE.CylinderGeometry(0.36, 0.22, 0.10, 28), matMain);
+          pan.position.set(x, -0.74, 0); beamGrp.add(pan);
+        });
+        movers.push({ obj: beamGrp, rz: 0.0 }, { obj: finial, ry: 1.4 });
+        pieces.push({ obj: beamGrp, flutter: true, baseRx: 0, phase: 0 });
+      } else if (KIND === 'diamond_ring') {
+        // Multi-Piece 3D Brilliant-Cut Diamond + Spinning Gold Solitaire Band + 3 Orbiting Sparkle Facets!
+        const band = new THREE.Mesh(new THREE.TorusGeometry(0.95, 0.11, 24, 96), matMain);
+        band.position.y = -0.22;
+        rig.add(band);
+        const gemGrp = new THREE.Group(); gemGrp.position.y = 0.92; rig.add(gemGrp);
+        const crown = new THREE.Mesh(new THREE.CylinderGeometry(0.38, 0.56, 0.24, 8), matPearl);
+        crown.position.y = 0.14;
+        const pav = new THREE.Mesh(new THREE.ConeGeometry(0.56, 0.62, 8), matPearl);
+        pav.rotation.x = Math.PI; pav.position.y = -0.28;
+        gemGrp.add(crown); gemGrp.add(pav);
+        movers.push({ obj: band, ry: 0.65 }, { obj: gemGrp, ry: -1.15, bob: 0.08 });
+      } else if (KIND === 'equity_bars') {
+        // Multi-Piece 3D Ascending Executive Equity Bars + Orbiting Precision Calibration Ring!
+        const barGrp = new THREE.Group(); rig.add(barGrp);
+        [[-0.78, 0.75], [-0.26, 1.15], [0.26, 1.55], [0.78, 2.05]].forEach(([x, h], idx) => {
+          const bar = new THREE.Mesh(new THREE.BoxGeometry(0.34, h, 0.34), idx % 2 === 0 ? matMain : matSec);
+          bar.position.set(x, -1.05 + h / 2, 0);
+          barGrp.add(bar);
+          pieces.push({ obj: bar, baseY: -1.05 + h / 2, phase: idx * 0.75 });
+        });
+        const orbit = new THREE.Mesh(new THREE.TorusGeometry(1.42, 0.035, 16, 80), matPearl);
+        orbit.rotation.x = Math.PI / 2.6;
+        rig.add(orbit);
+        movers.push({ obj: barGrp, ry: 0.42 }, { obj: orbit, rz: 0.85, ry: -0.55 });
+      } else if (KIND === 'dental_tooth_stars') {
+        // Sculpted 3D Pearlescent Tooth Crown + 3 Orbiting 4-Point Crystal Stars + Dual Ribbons
+        const sh = new THREE.Shape();
+        sh.moveTo(-0.55, 0.85);
+        sh.bezierCurveTo(-1.05, 0.85, -1.18, 0.28, -0.95, -0.35);
+        sh.bezierCurveTo(-0.78, -0.82, -0.58, -1.12, -0.34, -1.08);
+        sh.bezierCurveTo(-0.16, -1.05, -0.10, -0.52, 0.0, -0.52);
+        sh.bezierCurveTo(0.10, -0.52, 0.16, -1.05, 0.34, -1.08);
+        sh.bezierCurveTo(0.58, -1.12, 0.78, -0.82, 0.95, -0.35);
+        sh.bezierCurveTo(1.18, 0.28, 1.05, 0.85, 0.55, 0.85);
+        sh.bezierCurveTo(0.28, 0.85, 0.14, 0.62, 0.0, 0.62);
+        sh.bezierCurveTo(-0.14, 0.62, -0.28, 0.85, -0.55, 0.85);
+        const toothGeo = new THREE.ExtrudeGeometry(sh, { depth: 0.36, bevelEnabled: true, bevelThickness: 0.16, bevelSize: 0.14, bevelSegments: 5 });
+        toothGeo.center();
+        const tooth = new THREE.Mesh(toothGeo, matMain);
+        tooth.scale.setScalar(0.86);
+        rig.add(tooth);
+        movers.push({ obj: tooth, ry: 0.55, bob: 0.09 });
+
+        // 3 Independent Orbiting 3D Crystal Gleam Stars
+        const starGeo = new THREE.OctahedronGeometry(0.18, 0);
+        for (let i = 0; i < 3; i++) {
+          const pivot = new THREE.Group();
+          const st = new THREE.Mesh(starGeo, i === 0 ? matPearl : matSec);
+          st.scale.set(0.65, 1.45, 0.65);
+          st.position.set(1.28 + i * 0.14, (i - 1) * 0.42, 0);
+          pivot.add(st);
+          pivot.rotation.z = i * 0.75;
+          rig.add(pivot);
+          movers.push({ obj: pivot, ry: (i % 2 === 0 ? 1.15 : -0.95), rz: 0.35 * (i - 1) });
+        }
+      } else if (KIND === 'pet_paw_constellation') {
+        // Sculpted Central Heart Pad + 4 Independent Floating Toe-Pad Orbs Oscillating in Wave
+        const hs = new THREE.Shape();
+        hs.moveTo(0, -0.62);
+        hs.bezierCurveTo(-0.78, -0.10, -0.82, 0.58, -0.35, 0.62);
+        hs.bezierCurveTo(-0.12, 0.64, 0, 0.42, 0, 0.42);
+        hs.bezierCurveTo(0, 0.42, 0.12, 0.64, 0.35, 0.62);
+        hs.bezierCurveTo(0.82, 0.58, 0.78, -0.10, 0, -0.62);
+        const hGeo = new THREE.ExtrudeGeometry(hs, { depth: 0.24, bevelEnabled: true, bevelThickness: 0.12, bevelSize: 0.10, bevelSegments: 4 });
+        hGeo.center();
+        const heart = new THREE.Mesh(hGeo, matMain);
+        heart.position.y = -0.38;
+        rig.add(heart);
+        movers.push({ obj: heart, ry: 0.62, pulse: true });
+
+        const toeOffsets = [[-0.92, 0.26, 0.24], [-0.36, 0.82, 0.10], [0.36, 0.82, -0.10], [0.92, 0.26, -0.24]];
+        toeOffsets.forEach(([x, y, rz], idx) => {
+          const toe = new THREE.Mesh(new THREE.SphereGeometry(0.26, 24, 24), idx % 2 === 0 ? matSec : matPearl);
+          toe.scale.set(0.85, 1.18, 0.72);
+          toe.position.set(x, y, 0);
+          toe.rotation.z = rz;
+          rig.add(toe);
+          pieces.push({ obj: toe, baseY: y, phase: idx * 0.9 });
+        });
+      } else if (KIND === 'botanical_bloom') {
+        // Multi-Piece 3D Blooming Botanical Leaf Canopy (Outer 10 leaves + Counter-Spinning Inner 8 leaves + Sun Core!)
+        function mkLeaf(l, w) {
+          const s = new THREE.Shape();
+          s.moveTo(0, 0);
+          s.bezierCurveTo(w, l * 0.3, w * 0.85, l * 0.82, 0, l);
+          s.bezierCurveTo(-w * 0.85, l * 0.82, -w, l * 0.3, 0, 0);
+          return new THREE.ExtrudeGeometry(s, { depth: 0.04, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.02, bevelSegments: 3 });
+        }
+        const gOut = mkLeaf(1.32, 0.34), gIn = mkLeaf(0.92, 0.24);
+        const cOut = new THREE.Group(), cIn = new THREE.Group();
+        cIn.position.z = 0.14;
+        rig.add(cOut); rig.add(cIn);
+        for (let i = 0; i < 10; i++) {
+          const hld = new THREE.Group(); hld.rotation.z = (i / 10) * Math.PI * 2;
+          const lf = new THREE.Mesh(gOut, matMain); lf.position.y = 0.22; lf.rotation.x = 0.18;
+          hld.add(lf); cOut.add(hld);
+          pieces.push({ obj: lf, flutter: true, phase: i * 0.62, baseRx: 0.18 });
+        }
+        for (let i = 0; i < 8; i++) {
+          const hld = new THREE.Group(); hld.rotation.z = (i / 8) * Math.PI * 2 + 0.3;
+          const lf = new THREE.Mesh(gIn, matSec); lf.position.y = 0.16; lf.rotation.x = -0.18;
+          hld.add(lf); cIn.add(hld);
+          pieces.push({ obj: lf, flutter: true, phase: i * 0.78, baseRx: -0.18 });
+        }
+        const core = new THREE.Mesh(new THREE.IcosahedronGeometry(0.34, 1), matPearl);
+        core.position.z = 0.22;
+        rig.add(core);
+        movers.push({ obj: cOut, rz: 0.34 }, { obj: cIn, rz: -0.62 }, { obj: core, ry: 1.2, rx: 0.7 });
+      } else if (KIND === 'kinetic_turbine') {
+        // Multi-Piece 3D Kinetic Turbine: 8 Sculpted Blades + Counter-Spinning Slotted Ring + Star Hub
+        const blades = new THREE.Group();
+        rig.add(blades);
+        const bGeo = new THREE.BoxGeometry(0.18, 0.92, 0.06);
+        for (let i = 0; i < 8; i++) {
+          const hld = new THREE.Group(); hld.rotation.z = (i / 8) * Math.PI * 2;
+          const b = new THREE.Mesh(bGeo, i % 2 === 0 ? matMain : matSec);
+          b.position.y = 0.64; b.rotation.y = 0.42;
+          hld.add(b); blades.add(hld);
+        }
+        const outerRing = new THREE.Mesh(new THREE.TorusGeometry(1.22, 0.075, 20, 64), matPearl);
+        const innerRing = new THREE.Mesh(new THREE.TorusGeometry(1.06, 0.032, 16, 64), matMain);
+        const hub = new THREE.Mesh(new THREE.OctahedronGeometry(0.32, 0), matSec);
+        rig.add(outerRing); rig.add(innerRing); rig.add(hub);
+        movers.push({ obj: blades, rz: 1.35 }, { obj: outerRing, ry: -0.55 }, { obj: innerRing, rx: 0.85 }, { obj: hub, ry: -1.4, rz: 0.6 });
+      } else if (KIND === 'kinetic_ribbons') {
+        // Dual Flowing 3D Helical Ribbons + 3 Pulsing Pearlescent Balance Spheres
+        const pts1 = [], pts2 = [];
+        for (let i = 0; i <= 44; i++) {
+          const u = i / 44, a = u * Math.PI * 2.8, y = (u - 0.5) * 2.5, r = 0.68;
+          pts1.push(new THREE.Vector3(Math.cos(a) * r, y, Math.sin(a) * r));
+          pts2.push(new THREE.Vector3(Math.cos(a + Math.PI) * r, y, Math.sin(a + Math.PI) * r));
+        }
+        const rib = new THREE.Group();
+        rib.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts1), 64, 0.08, 12, false), matMain));
+        rib.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts2), 64, 0.072, 12, false), matSec));
+        rig.add(rib);
+        movers.push({ obj: rib, ry: 0.92 });
+        [-0.75, 0, 0.75].forEach((y, idx) => {
+          const sp = new THREE.Mesh(new THREE.SphereGeometry(idx === 1 ? 0.24 : 0.16, 24, 24), matPearl);
+          sp.position.y = y;
+          rig.add(sp);
+          pieces.push({ obj: sp, baseY: y, phase: idx * 1.1 });
+        });
+      } else {
+        // Multi-Piece 3D Gyroscopic Artisan Sculpture (3 Counter-Tumbling Gimbal Rings + Faceted Core)
+        const r1 = new THREE.Mesh(new THREE.TorusGeometry(1.24, 0.062, 20, 80), matMain);
+        const r2 = new THREE.Mesh(new THREE.TorusGeometry(0.96, 0.048, 20, 80), matSec);
+        const r3 = new THREE.Mesh(new THREE.TorusGeometry(0.68, 0.036, 16, 64), matPearl);
+        const core = new THREE.Mesh(new THREE.OctahedronGeometry(0.38, 0), matMain);
+        r2.rotation.x = Math.PI / 3;
+        r3.rotation.y = Math.PI / 3;
+        rig.add(r1); rig.add(r2); rig.add(r3); rig.add(core);
+        movers.push({ obj: r1, ry: 0.55, rx: 0.22 }, { obj: r2, rx: -0.92, rz: 0.45 }, { obj: r3, ry: -1.25, rx: 0.65 }, { obj: core, ry: 1.4, rz: -0.7 });
+      }
+
+      // Dual Luminous Orbital Halo Rings + 52 Floating Sparkle Motes
+      const h1 = new THREE.Mesh(new THREE.TorusGeometry(1.62, 0.015, 16, 96), new THREE.MeshBasicMaterial({ color: accentInt, transparent: true, opacity: isLight ? 0.48 : 0.68 }));
+      h1.rotation.x = 1.18; scene.add(h1);
+      const h2 = new THREE.Mesh(new THREE.TorusGeometry(1.82, 0.010, 12, 96), new THREE.MeshBasicMaterial({ color: accent2Int, transparent: true, opacity: isLight ? 0.30 : 0.42 }));
+      h2.rotation.x = -1.06; h2.rotation.y = 0.42; scene.add(h2);
+
+      const pCount = 52;
+      const pPos = new Float32Array(pCount * 3);
+      for (let i = 0; i < pCount; i++) {
+        const ang = (i / pCount) * Math.PI * 2 + (i % 5) * 0.4;
+        const rad = 1.38 + (i % 7) * 0.18;
+        pPos[i * 3] = Math.cos(ang) * rad;
+        pPos[i * 3 + 1] = ((i % 9) - 4) * 0.34;
+        pPos[i * 3 + 2] = Math.sin(ang) * rad * 0.72;
+      }
+      const pGeo = new THREE.BufferGeometry();
+      pGeo.setAttribute('position', new THREE.BufferAttribute(pPos, 3));
+      const particles = new THREE.Points(pGeo, new THREE.PointsMaterial({ color: accentInt, size: isLight ? 0.064 : 0.078, transparent: true, opacity: isLight ? 0.65 : 0.85 }));
+      scene.add(particles);
+
+      let tx = 0, ty = 0, cx = 0, cy = 0;
+      window.addEventListener('mousemove', (e) => {
+        tx = (e.clientX / window.innerWidth - 0.5) * 1.15;
+        ty = (e.clientY / window.innerHeight - 0.5) * 0.8;
+      });
+
+      window.__renderAtTime = function(tSec) {
+        cx += (tx - cx) * 0.08;
+        cy += (ty - cy) * 0.08;
+        rig.rotation.y = Math.sin(tSec * 0.55) * 0.22 + cx;
+        rig.rotation.x = Math.cos(tSec * 0.48) * 0.12 + cy;
+        rig.position.y = Math.sin(tSec * 1.45) * 0.06;
+        for (const m of movers) {
+          if (m.ry) m.obj.rotation.y = tSec * m.ry;
+          if (m.rx) m.obj.rotation.x = tSec * m.rx;
+          if (m.rz) m.obj.rotation.z = tSec * m.rz;
+          if (m.bob) m.obj.position.y = Math.sin(tSec * 1.8) * m.bob;
+          if (m.pulse) { const s = 1.0 + Math.sin(tSec * 2.2) * 0.05; m.obj.scale.set(s, s, s); }
+        }
+        for (const pc of pieces) {
+          if (pc.flutter) pc.obj.rotation.x = pc.baseRx + Math.sin(tSec * 2.1 + pc.phase) * 0.16;
+          else if (typeof pc.baseY === 'number') pc.obj.position.y = pc.baseY + Math.sin(tSec * 2.4 + pc.phase) * 0.10;
+        }
+        h1.rotation.z = tSec * 0.52;
+        h2.rotation.z = -tSec * 0.36;
+        particles.rotation.y = tSec * 0.26;
+        renderer.render(scene, camera);
+      };
+
+      window.__renderAtTime(0.85);
+      let t0 = performance.now();
+      (function loop(now) {
+        if (!window.__hyperframesManual) window.__renderAtTime(0.85 + (now - t0) / 1000);
+        requestAnimationFrame(loop);
+      })(t0);
+    })();
+    
+    
+    (function() {
+      // Inject Volumetric Ambient Lighting + Cursor Spotlight + Live Toast
+      const amb = document.createElement('div');
+      amb.className = 'fx-ambient';
+      amb.innerHTML = '<div class="fx-orb o1"></div><div class="fx-orb o2"></div><div class="fx-beam"></div>';
+      document.body.prepend(amb);
+      const cg = document.createElement('div');
+      cg.className = 'fx-cursor-glow';
+      document.body.prepend(cg);
+      const toast = document.createElement('div');
+      toast.className = 'fx-toast';
+      toast.id = 'fxToast';
+      document.body.appendChild(toast);
+
+      // Live Cursor Spotlight Tracking
+      window.addEventListener('mousemove', (e) => {
+        document.documentElement.style.setProperty('--mx', e.clientX + 'px');
+        document.documentElement.style.setProperty('--my', e.clientY + 'px');
+      });
+
+      // Sync Glowing Range Slider Track Fill
+      function syncRange(inp) {
+        const mn = parseFloat(inp.min || 0), mx = parseFloat(inp.max || 100), vl = parseFloat(inp.value || 0);
+        const pct = ((vl - mn) / Math.max(1, mx - mn)) * 100;
+        inp.style.setProperty('--pct', pct.toFixed(1) + '%');
+      }
+      document.querySelectorAll('input[type=range]').forEach((inp) => {
+        syncRange(inp);
+        inp.addEventListener('input', () => {
+          syncRange(inp);
+          const est = document.getElementById('cEst');
+          if (est) {
+            est.classList.remove('pop-tick');
+            void est.offsetWidth;
+            est.classList.add('pop-tick');
+            setTimeout(() => est.classList.remove('pop-tick'), 180);
+          }
+        });
+      });
+
+      // Interactive Tactile Form Submission Toast
+      document.querySelectorAll('form').forEach((fm) => {
+        fm.addEventListener('submit', (ev) => {
+          ev.preventDefault();
+          const inp = fm.querySelector('input[type=tel], input[type=text]');
+          const val = inp && inp.value.trim() ? inp.value.trim() : 'your number';
+          toast.innerHTML = '<span class="live-dot"></span> Priority Request Confirmed — Local Dispatch Texting ' + val.replace(/</g,'');
+          toast.classList.add('show');
+          setTimeout(() => toast.classList.remove('show'), 4200);
+        });
+      });
+
+      // Inject Live Pulsing Beacon Dot on Kicker/Status tags
+      document.querySelectorAll('.tag, .eyebrow, .idx, .pill-tag, .status').forEach((el) => {
+        if (!el.querySelector('.live-dot')) {
+          el.innerHTML = '<span class="live-dot"></span>' + el.innerHTML.replace(/^●\s*/, '');
+        }
+      });
+
+      // GSAP Staggered Kinetic Entrance (skipped only in headless screenshot snapshot mode if __skipIntro)
+      if (typeof gsap !== 'undefined' && !window.__hyperframesManual) {
+        const targets = document.querySelectorAll('header, h1, .sub, .lead, .desc, .hm-desc, .acts, .dispatch-card, .calc-box, .est-cell, .concierge, .hud-calc, .print-frame, .photo-cell, .arch-photo, .trust-pill, footer > *');
+        gsap.from(targets, {
+          y: 20,
+          opacity: 0,
+          duration: 0.65,
+          stagger: 0.045,
+          ease: 'power3.out',
+          clearProps: 'transform,opacity',
+        });
+      }
+    })();
+    
+  </script>
+
+<a href="mailto:creedon1983@gmail.com" style="position:fixed;left:12px;bottom:12px;z-index:9999;font:600 11px/1 system-ui,sans-serif;
+letter-spacing:.04em;padding:8px 11px;border-radius:999px;background:rgba(15,17,21,.82);color:#fff;text-decoration:none;
+backdrop-filter:blur(6px)">Concept preview · SiteUpgrade Studio</a>
+</body>
+</html>
